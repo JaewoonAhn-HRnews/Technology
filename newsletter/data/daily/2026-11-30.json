@@ -1,0 +1,167 @@
+{
+ "id": "2026-11-30",
+ "date": "2026-11-30",
+ "title": "국방·항공·우주 뉴스레터 2026.11.30",
+ "key_theme": "미 해군 TACAMO 11.3억 달러 계약과 유럽 방산·우주 업계의 EU 예산 우려가 주요 이슈.",
+ "headline": "핵 지휘통제기 계약과 유럽 예산 우려",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "전략 C2 항공기",
+   "body": "노스럽그러먼 TACAMO 시험기단 확대 계약으로 플랫폼 개조형 특수임무기 시장이 커지고 있음."
+  },
+  {
+   "sector": "우주",
+   "title": "유럽 예산 경쟁",
+   "body": "차기 EU 다년도 예산을 두고 방산·우주 업계가 공동으로 투자 확대를 요구."
+  }
+ ],
+ "sources": [
+  "Aviation Week"
+ ],
+ "articles": [
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "Ryanair's €500 Million Engine MRO Bet",
+   "title_kr": "라이언에어, 5억 유로 규모 엔진 정비 투자",
+   "summary": "저비용항공사 라이언에어가 엔진 정비 역량에 대규모로 투자(헤드라인 기준).",
+   "keywords": [
+    "엔진 MRO",
+    "라이언에어"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Ryanair%27s%20%E2%82%AC500%20Million%20Engine%20MRO%20Bet%22",
+   "brief": true,
+   "id": "20261130-1",
+   "date": "2026-11-30"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "핵 지휘통제기",
+   "title": "Northrop Grumman Gets $1.1B Tacamo Deal",
+   "title_kr": "노스럽그러먼, 11.3억 달러 차세대 TACAMO 계약",
+   "summary": "미 해군이 11월 25일 노스럽그러먼에 차세대 핵 지휘통제 항공기(TACAMO) 시험기단 확대 계약 11.3억 달러를 발주.",
+   "keywords": [
+    "TACAMO",
+    "핵 C2",
+    "노스럽그러먼",
+    "해군"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Northrop%20Grumman%20Gets%20%241.1B%20Tacamo%20Deal%22",
+   "brief": false,
+   "id": "20261130-2",
+   "date": "2026-11-30"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 개발",
+   "title": "Podcast: Where Is The Boeing 777X?",
+   "title_kr": "보잉 777X는 어디쯤 왔나",
+   "summary": "777X 인증·인도 지연 현황을 다룬 팟캐스트(헤드라인 기준).",
+   "keywords": [
+    "777X",
+    "보잉",
+    "인증"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Podcast%3A%20Where%20Is%20The%20Boeing%20777X%3F%22",
+   "brief": true,
+   "id": "20261130-3",
+   "date": "2026-11-30"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "우주"
+   ],
+   "topic_kr": "정책·예산",
+   "title": "European Defense, Space Leaders Voice Concern Over Next EU Budget",
+   "title_kr": "유럽 방산·우주 업계, 차기 EU 예산안에 우려",
+   "summary": "차기 EU 다년도 예산에서 방산·우주 투자 규모를 두고 업계가 우려 표명(헤드라인 기준).",
+   "keywords": [
+    "EU 예산",
+    "유럽 방산",
+    "우주"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22European%20Defense%2C%20Space%20Leaders%20Voice%20Concern%20Over%20Next%20EU%20Budget%22",
+   "brief": true,
+   "id": "20261130-4",
+   "date": "2026-11-30"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 시장",
+   "title": "New PIA CEO Outlines Aircraft Order Plan",
+   "title_kr": "파키스탄항공 신임 CEO, 항공기 발주 계획 제시",
+   "summary": "민영화된 PIA의 기단 확충 계획(헤드라인 기준).",
+   "keywords": [
+    "PIA",
+    "항공기 발주"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22New%20PIA%20CEO%20Outlines%20Aircraft%20Order%20Plan%22",
+   "brief": true,
+   "id": "20261130-5",
+   "date": "2026-11-30"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "해외 공군 획득",
+   "title": "Air Forces In Focus: Black Sea Threats Shape Romanian Procurement",
+   "title_kr": "흑해 위협이 루마니아 공군 획득을 좌우",
+   "summary": "흑해 안보 위협이 루마니아 공군 전력 획득 방향에 미치는 영향 분석(헤드라인 기준). 경전투기·훈련기 수요국 동향.",
+   "keywords": [
+    "루마니아",
+    "공군 획득",
+    "흑해"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Air%20Forces%20In%20Focus%3A%20Black%20Sea%20Threats%20Shape%20Romanian%20Procurement%22",
+   "brief": true,
+   "id": "20261130-6",
+   "date": "2026-11-30"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "회전익 시장",
+   "title": "Data: Forecasting The Top Five Helos Over The Next Decade",
+   "title_kr": "향후 10년 생산 상위 5개 헬기 전망",
+   "summary": "향후 10년 헬기 생산·인도 전망 데이터(헤드라인 기준). 수리온·LAH 수출 시장 참고.",
+   "keywords": [
+    "헬기 시장",
+    "전망"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Data%3A%20Forecasting%20The%20Top%20Five%20Helos%20Over%20The%20Next%20Decade%22",
+   "brief": true,
+   "id": "20261130-7",
+   "date": "2026-11-30"
+  }
+ ],
+ "backfill": true
+}

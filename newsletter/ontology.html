@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>온톨로지 · 국방·항공·우주 뉴스레터</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <div class="brand"><b>국방·항공·우주 뉴스레터</b><span>매일 수집·한국어 요약 아카이브</span></div>
+  <nav class="tabs"><a href="index.html">기사 아카이브</a><a href="ontology.html" aria-current="page">온톨로지</a><a href="../">국방기술 아틀라스</a></nav>
+</div></header>
+<main>
+  <section class="hero">
+    <h1>기사에 함께 등장하는 기술·사업·기관·국가를 잇습니다</h1>
+    <p class="lede">모든 기사를 개체 사전(data/entities.json)으로 태깅하고, 같은 기사에 함께 나온 개체끼리 선으로 이었습니다. 원 크기는 언급 기사 수, 선 굵기는 함께 나온 횟수입니다. 노드를 누르면 오른쪽에 관련 기사가 나옵니다.</p>
+    <div class="searchbar">
+      <div class="field grow"><label for="oq">개체 찾기</label><input id="oq" type="search" placeholder="예: 무인기, 스페이스X, 엔진"></div>
+      <div class="field"><label for="period">기간</label><select id="period"><option value="0">전체</option><option value="7">최근 7일</option><option value="30">최근 30일</option></select></div>
+      <div class="field"><label for="minw">최소 동시출현</label><select id="minw"><option>1</option><option selected>2</option><option>3</option></select></div>
+    </div>
+    <div class="chips" id="types"></div>
+  </section>
+  <div id="boot" class="loading">데이터를 불러오는 중…</div>
+  <div class="onto" id="body" hidden>
+    <div class="panel"><div class="legend" id="legend"></div><svg id="graph" role="img" aria-label="개체 연계망"></svg></div>
+    <aside class="panel" id="side" style="max-height:700px;overflow-y:auto"><h2>개체를 선택하세요</h2><p class="note">노드를 누르거나 위에서 검색하면 개체의 언급 추이, 함께 나온 개체, 관련 기사가 표시됩니다.</p><div id="toplist"></div></aside>
+  </div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="common.js"></script>
+<script src="onto.js"></script>
+</body>
+</html>

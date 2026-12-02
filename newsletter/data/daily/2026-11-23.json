@@ -1,0 +1,74 @@
+{
+ "id": "2026-11-23",
+ "date": "2026-11-23",
+ "title": "국방·항공·우주 뉴스레터 2026.11.23",
+ "key_theme": "",
+ "headline": "",
+ "insights": [],
+ "sources": [
+  "Aviation Week"
+ ],
+ "articles": [
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "How Geography Shapes Australasia's MRO Market",
+   "title_kr": "지리 여건이 호주·뉴질랜드 MRO 시장에 미치는 영향",
+   "summary": "넓은 거리와 분산된 수요가 오세아니아 MRO 시장 구조를 결정한다는 분석(헤드라인 기준).",
+   "keywords": [
+    "MRO",
+    "오세아니아"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22How%20Geography%20Shapes%20Australasia%27s%20MRO%20Market%22",
+   "brief": true,
+   "id": "20261123-1",
+   "date": "2026-11-23"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "초음속기 엔진",
+   "title": "Boom Fires Up First Superpower Engine Core Prototype",
+   "title_kr": "붐 슈퍼소닉, 자체 엔진 \"슈퍼파워\" 코어 시제품 첫 시운전",
+   "summary": "초음속 여객기 오버추어용 자체 엔진의 코어 시제품 시험을 시작(헤드라인 기준). 항공엔진 독자 개발 사례로 국내 첨단엔진 사업과 비교할 만함.",
+   "keywords": [
+    "붐 슈퍼소닉",
+    "항공엔진",
+    "초음속"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Boom%20Fires%20Up%20First%20Superpower%20Engine%20Core%20Prototype%22",
+   "brief": true,
+   "id": "20261123-2",
+   "date": "2026-11-23"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "위성 사이버보안",
+   "title": "Estonia Offers Satellite Cybersecurity Test Range",
+   "title_kr": "에스토니아, 위성 사이버보안 시험장 개방",
+   "summary": "위성·지상국 사이버 공격 대응을 시험할 수 있는 시험장을 에스토니아가 제공(헤드라인 기준).",
+   "keywords": [
+    "위성 사이버보안",
+    "에스토니아",
+    "시험장"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Estonia%20Offers%20Satellite%20Cybersecurity%20Test%20Range%22",
+   "brief": true,
+   "id": "20261123-3",
+   "date": "2026-11-23"
+  }
+ ],
+ "backfill": true
+}

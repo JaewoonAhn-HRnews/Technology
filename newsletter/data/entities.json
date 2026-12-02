@@ -1,0 +1,311 @@
+{
+ "types": {
+  "sector": "부문",
+  "tech": "기술",
+  "program": "사업·체계",
+  "org": "기관·기업",
+  "region": "국가·지역"
+ },
+ "entities": [
+  {
+   "id": "s-def",
+   "type": "sector",
+   "name": "국방",
+   "rx": "__sector:국방"
+  },
+  {
+   "id": "s-air",
+   "type": "sector",
+   "name": "항공",
+   "rx": "__sector:항공"
+  },
+  {
+   "id": "s-spc",
+   "type": "sector",
+   "name": "우주",
+   "rx": "__sector:우주"
+  },
+  {
+   "id": "t-ai",
+   "type": "tech",
+   "name": "인공지능·자율",
+   "rx": "인공지능|자율|autonom|orchestrat|오케스트레이션|\\bAI\\b"
+  },
+  {
+   "id": "t-uas",
+   "type": "tech",
+   "name": "무인기·드론",
+   "rx": "무인|드론|drone|UAS|UAV|MQ-25|U145|소모형"
+  },
+  {
+   "id": "t-cuas",
+   "type": "tech",
+   "name": "대드론",
+   "rx": "대드론|C-UAS|counter-small|드론 대 드론"
+  },
+  {
+   "id": "t-usv",
+   "type": "tech",
+   "name": "해상 무인체계",
+   "rx": "해상 드론|sea drone|USV|무인수상"
+  },
+  {
+   "id": "t-engine",
+   "type": "tech",
+   "name": "항공엔진·추진",
+   "rx": "엔진|engine|BE-4|터보팬|추진"
+  },
+  {
+   "id": "t-mro",
+   "type": "tech",
+   "name": "MRO·정비",
+   "rx": "MRO|정비|teardown|해체|time-on-wing|장착수명|예지정비"
+  },
+  {
+   "id": "t-launch",
+   "type": "tech",
+   "name": "우주발사체",
+   "rx": "발사체|발사|launch|Vulcan|벌컨|Starship|스타십|H3|누리호"
+  },
+  {
+   "id": "t-sat",
+   "type": "tech",
+   "name": "위성·군집",
+   "rx": "위성|satellite|군집|constellation|Leo|레오"
+  },
+  {
+   "id": "t-isr",
+   "type": "tech",
+   "name": "정찰·신호정보",
+   "rx": "SIGINT|신호정보|Sigint|ISR|정찰"
+  },
+  {
+   "id": "t-cyber",
+   "type": "tech",
+   "name": "사이버보안",
+   "rx": "사이버|cyber|보안|비밀관리|classification"
+  },
+  {
+   "id": "t-c2",
+   "type": "tech",
+   "name": "지휘통제",
+   "rx": "지휘통제|C2|TACAMO|Tacamo|command and control"
+  },
+  {
+   "id": "t-dc",
+   "type": "tech",
+   "name": "우주 데이터센터",
+   "rx": "데이터센터|data center"
+  },
+  {
+   "id": "t-hyper",
+   "type": "tech",
+   "name": "초음속·극초음속",
+   "rx": "초음속|supersonic|극초음속|hypersonic"
+  },
+  {
+   "id": "t-heli",
+   "type": "tech",
+   "name": "회전익",
+   "rx": "헬기|helicopter|Helo|H145|회전익|LAH|수리온"
+  },
+  {
+   "id": "t-fighter",
+   "type": "tech",
+   "name": "전투기·훈련기",
+   "rx": "전투기|fighter|Tejas|테자스|AMCA|M-346|훈련기|KF-21|T-50|FA-50|GCAP"
+  },
+  {
+   "id": "t-atc",
+   "type": "tech",
+   "name": "항공교통·안전",
+   "rx": "ATC|항공교통|항공안전|FAA"
+  },
+  {
+   "id": "t-explore",
+   "type": "tech",
+   "name": "우주탐사·과학",
+   "rx": "탐사|DART|HERA|소행성|달 |lunar|Moon"
+  },
+  {
+   "id": "t-crew",
+   "type": "tech",
+   "name": "유인우주",
+   "rx": "우주인|astronaut|선저우|Shenzhou|정거장"
+  },
+  {
+   "id": "p-kf21",
+   "type": "program",
+   "name": "KF-21",
+   "rx": "KF-21|보라매"
+  },
+  {
+   "id": "p-avo",
+   "type": "program",
+   "name": "AVO",
+   "rx": "AVO|Autonomous Vehicle Orchestrator"
+  },
+  {
+   "id": "p-tacamo",
+   "type": "program",
+   "name": "TACAMO",
+   "rx": "TACAMO|Tacamo"
+  },
+  {
+   "id": "p-mq25",
+   "type": "program",
+   "name": "MQ-25",
+   "rx": "MQ-25"
+  },
+  {
+   "id": "p-777x",
+   "type": "program",
+   "name": "777X",
+   "rx": "777X"
+  },
+  {
+   "id": "p-vulcan",
+   "type": "program",
+   "name": "벌컨",
+   "rx": "Vulcan|벌컨"
+  },
+  {
+   "id": "p-starship",
+   "type": "program",
+   "name": "스타십",
+   "rx": "Starship|스타십"
+  },
+  {
+   "id": "p-leo",
+   "type": "program",
+   "name": "아마존 레오",
+   "rx": "Amazon Leo|아마존 레오"
+  },
+  {
+   "id": "o-dow",
+   "type": "org",
+   "name": "미 전쟁부",
+   "rx": "__source:미 전쟁부(war.gov)|전쟁부|Department of War|Hegseth|헤그세스"
+  },
+  {
+   "id": "o-usn",
+   "type": "org",
+   "name": "미 해군",
+   "rx": "해군|Navy"
+  },
+  {
+   "id": "o-usa",
+   "type": "org",
+   "name": "미 육군",
+   "rx": "육군|Army"
+  },
+  {
+   "id": "o-usaf",
+   "type": "org",
+   "name": "미 공군",
+   "rx": "공군|Air Force|USAF"
+  },
+  {
+   "id": "o-spacex",
+   "type": "org",
+   "name": "스페이스X",
+   "rx": "SpaceX|스페이스X"
+  },
+  {
+   "id": "o-ula",
+   "type": "org",
+   "name": "ULA",
+   "rx": "ULA"
+  },
+  {
+   "id": "o-boeing",
+   "type": "org",
+   "name": "보잉",
+   "rx": "Boeing|보잉"
+  },
+  {
+   "id": "o-airbus",
+   "type": "org",
+   "name": "에어버스",
+   "rx": "Airbus|에어버스"
+  },
+  {
+   "id": "o-ng",
+   "type": "org",
+   "name": "노스럽그러먼",
+   "rx": "Northrop|노스럽"
+  },
+  {
+   "id": "o-pw",
+   "type": "org",
+   "name": "프랫앤휘트니",
+   "rx": "Pratt|P&W"
+  },
+  {
+   "id": "o-leonardo",
+   "type": "org",
+   "name": "레오나르도",
+   "rx": "Leonardo|레오나르도"
+  },
+  {
+   "id": "o-fcc",
+   "type": "org",
+   "name": "FCC",
+   "rx": "FCC"
+  },
+  {
+   "id": "o-kasa",
+   "type": "org",
+   "name": "우주항공청",
+   "rx": "우주항공청|KASA"
+  },
+  {
+   "id": "o-kai",
+   "type": "org",
+   "name": "KAI",
+   "rx": "KAI|한국항공우주산업"
+  },
+  {
+   "id": "r-us",
+   "type": "region",
+   "name": "미국",
+   "rx": "__source:미 전쟁부(war.gov)|미국|미 |U\\.S\\.|America|FAA|FCC"
+  },
+  {
+   "id": "r-eu",
+   "type": "region",
+   "name": "유럽",
+   "rx": "유럽|Europe|EU |NATO|에스토니아|Estonia|루마니아|Romania|독일|이탈리아|Italy"
+  },
+  {
+   "id": "r-cn",
+   "type": "region",
+   "name": "중국",
+   "rx": "중국|China|Chinese"
+  },
+  {
+   "id": "r-in",
+   "type": "region",
+   "name": "인도",
+   "rx": "인도|India"
+  },
+  {
+   "id": "r-jp",
+   "type": "region",
+   "name": "일본",
+   "rx": "일본|Japan|Mitsubishi|미쓰비시"
+  },
+  {
+   "id": "r-me",
+   "type": "region",
+   "name": "중동",
+   "rx": "이란|Iran|호르무즈|Hormuz|튀르키예|Turkey"
+  },
+  {
+   "id": "r-kr",
+   "type": "region",
+   "name": "한국",
+   "rx": "한국|Korea|국내|누리호|KF-21"
+  }
+ ]
+}

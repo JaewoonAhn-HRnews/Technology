@@ -1,0 +1,165 @@
+{
+ "id": "2026-11-20",
+ "date": "2026-11-20",
+ "title": "국방·항공·우주 뉴스레터 2026.11.20",
+ "key_theme": "미 전쟁부 AVO로 이종 무인체계를 하나의 팀으로 운용하는 소프트웨어 우선 접근이 진전.",
+ "headline": "무인체계 통합 운용 소프트웨어",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "소프트웨어 우선 무인전력",
+   "body": "AVO는 플랫폼보다 오케스트레이션 SW에 투자해 저가 소모형 드론 대량 운용을 노림."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "신호정보 위성",
+   "title": "VirtuaLabs Readies Sigint Satellites For 2028 Operations",
+   "title_kr": "버추어랩스, 2028년 운용 목표 신호정보(SIGINT) 위성 준비",
+   "summary": "민간 기업 버추어랩스가 2028년 운용을 목표로 신호정보 수집 위성을 준비 중(헤드라인 기준).",
+   "keywords": [
+    "SIGINT",
+    "소형위성",
+    "우주 ISR"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22VirtuaLabs%20Readies%20Sigint%20Satellites%20For%202028%20Operations%22",
+   "brief": true,
+   "id": "20261120-1",
+   "date": "2026-11-20"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사체 사고조사",
+   "title": "Vulcan Probe Shifts To Fuel Supply, A Reprieve For BE-4",
+   "title_kr": "벌컨 사고조사, 연료 공급 계통으로 초점 이동… BE-4 엔진 혐의 벗어",
+   "summary": "ULA 벌컨 로켓 이상 조사 방향이 연료 공급 계통으로 옮겨가면서 블루오리진 BE-4 엔진 결함 가능성은 낮아짐(헤드라인 기준).",
+   "keywords": [
+    "벌컨",
+    "BE-4",
+    "ULA",
+    "발사체"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Vulcan%20Probe%20Shifts%20To%20Fuel%20Supply%2C%20A%20Reprieve%20For%20BE-4%22",
+   "brief": true,
+   "id": "20261120-2",
+   "date": "2026-11-20"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "보도자료",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "무인체계 군집 운용",
+   "title": "Department of War Advances Orchestration for Unmanned Vehicle Fleets",
+   "title_kr": "미 전쟁부, 무인체계 혼합 편대 통합 운용 SW(AVO) 개발 진전",
+   "summary": "1인 운용자가 다영역 이종 무인체계를 하나의 팀처럼 지휘하도록 하는 Autonomous Vehicle Orchestrator(AVO) 개발이 진전. 플랫폼이 아닌 소프트웨어 우선 접근으로 저가 소모형 드론을 대량 운용하는 것이 목표이며, 1월 시작한 AVO 챌린지 결과는 종료 후 공개 예정.",
+   "keywords": [
+    "AVO",
+    "무인체계",
+    "군집",
+    "소모형 드론",
+    "오케스트레이션"
+   ],
+   "url": "https://www.war.gov/News/Releases/Release/Article/4655108/department-of-war-advances-orchestration-for-unmanned-vehicle-fleets/",
+   "brief": false,
+   "id": "20261120-3",
+   "date": "2026-11-20"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "대드론",
+   "title": "Expeditionary Wing Sharpens Counter-Small UAS Skills",
+   "title_kr": "미 원정비행단, 소형 무인기 대응(C-sUAS) 훈련 강화",
+   "summary": "미 공군 원정비행단이 소형 무인기 위협 대응 능력을 높이는 훈련을 실시(헤드라인 기준).",
+   "keywords": [
+    "C-UAS",
+    "대드론",
+    "공군기지 방호"
+   ],
+   "url": "",
+   "brief": true,
+   "id": "20261120-4",
+   "date": "2026-11-20"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Defense Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "함재 무인급유기",
+   "title": "Boeing, U.S. Navy Look To Future Of MQ-25 As Carrier Tests Loom",
+   "title_kr": "보잉·미 해군, 항모 시험 앞둔 MQ-25 무인급유기의 향후 진로 모색",
+   "summary": "항모 적합성 시험을 앞둔 MQ-25 스팅레이 무인 공중급유기의 임무 확장과 향후 계획(헤드라인 기준).",
+   "keywords": [
+    "MQ-25",
+    "무인급유기",
+    "항모",
+    "유무인복합"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Boeing%2C%20U.S.%20Navy%20Look%20To%20Future%20Of%20MQ-25%20As%20Carrier%20Tests%20Loom%22",
+   "brief": true,
+   "id": "20261120-5",
+   "date": "2026-11-20"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "Coltala Unveils Combined Repair, Engineering Business",
+   "title_kr": "콜탈라, 수리·엔지니어링 통합 사업 출범",
+   "summary": "항공 부품 수리와 엔지니어링을 결합한 신규 사업 출범(헤드라인 기준).",
+   "keywords": [
+    "MRO",
+    "부품수리"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Coltala%20Unveils%20Combined%20Repair%2C%20Engineering%20Business%22",
+   "brief": true,
+   "id": "20261120-6",
+   "date": "2026-11-20"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "보도자료",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "UAP",
+   "title": "Department of War Publishes Eighth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
+   "title_kr": "미 전쟁부, 미확인 이상현상(UAP) 문서 8차 공개",
+   "summary": "전쟁부가 UAP 관련 기록 8차분을 공개(헤드라인 기준).",
+   "keywords": [
+    "UAP",
+    "정보공개"
+   ],
+   "url": "",
+   "brief": true,
+   "id": "20261120-7",
+   "date": "2026-11-20"
+  }
+ ],
+ "backfill": true
+}

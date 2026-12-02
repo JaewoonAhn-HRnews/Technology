@@ -1,0 +1,34 @@
+{
+ "id": "2026-11-21",
+ "date": "2026-11-21",
+ "title": "국방·항공·우주 뉴스레터 2026.11.21",
+ "key_theme": "",
+ "headline": "",
+ "insights": [],
+ "sources": [
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "폭발물 처리 신기술",
+   "title": "Bomb Experts Test Emerging Technologies at Fort Knox",
+   "title_kr": "미 육군 폭발물처리반, 포트녹스에서 신기술 시험",
+   "summary": "폭발물 처리(EOD) 요원들이 원격·로봇 등 신기술을 시험 평가(헤드라인 기준).",
+   "keywords": [
+    "EOD",
+    "로봇",
+    "시험평가"
+   ],
+   "url": "",
+   "brief": true,
+   "id": "20261121-1",
+   "date": "2026-11-21"
+  }
+ ],
+ "backfill": true
+}

@@ -1,0 +1,246 @@
+{
+ "id": "2026-12-01",
+ "date": "2026-12-01",
+ "title": "국방·항공·우주 뉴스레터 2026.12.01",
+ "key_theme": "인도의 전투기 자립사와 M-346 신규 기체가 함께 실려 독자 전투기·훈련기 시장 경쟁을 다시 보여주었고, 중부사령부의 이란 해상 드론 격파로 무인수상정 위협이 부각됨.",
+ "headline": "독자 전투기·훈련기와 해상 드론",
+ "insights": [
+  {
+   "sector": "항공",
+   "title": "전투기·훈련기 경쟁",
+   "body": "인도 AMCA·테자스 회고, 레오나르도 M-346 신규 기체 공개 등 KF-21·T-50 계열과 겹치는 시장 소식이 이어짐."
+  },
+  {
+   "sector": "국방",
+   "title": "무인 위협 대응",
+   "body": "호르무즈 해협 해상 드론 격파와 에어버스 무인헬기(U145) 개발 진전으로 유무인 체계의 공격·방어 양면이 동시에 보도됨."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "무인수상정 대응",
+   "title": "Centcom Forces Destroy Iranian Sea Drone in Strait of Hormuz",
+   "title_kr": "미 중부사령부, 호르무즈 해협에서 이란 무인수상정 격파",
+   "summary": "중부사령부 전력이 호르무즈 해협의 이란 해상 드론을 파괴(헤드라인 기준).",
+   "keywords": [
+    "해상 드론",
+    "호르무즈",
+    "USV"
+   ],
+   "url": "",
+   "brief": true,
+   "id": "20261201-1",
+   "date": "2026-12-01"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "NATO",
+   "title": "Turkey Taking Key Role in Establishing NATO 3.0",
+   "title_kr": "튀르키예, \"NATO 3.0\" 구축에서 핵심 역할",
+   "summary": "헤그세스 장관과 튀르키예 국방장관 회담 관련, 동맹 재편에서 튀르키예 역할 강조(헤드라인 기준).",
+   "keywords": [
+    "NATO",
+    "튀르키예",
+    "동맹"
+   ],
+   "url": "",
+   "brief": true,
+   "id": "20261201-2",
+   "date": "2026-12-01"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "장병 복지",
+   "title": "War Department Leaders Aim to Improve Service Members' Quality of Life",
+   "title_kr": "전쟁부 지휘부, 장병 삶의 질 개선 추진",
+   "summary": "주거·복지 등 장병 삶의 질 개선 방침(헤드라인 기준).",
+   "keywords": [
+    "장병 복지",
+    "병영"
+   ],
+   "url": "",
+   "brief": true,
+   "id": "20261201-3",
+   "date": "2026-12-01"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "기체 해체",
+   "title": "EirTrade Lands Batch Of TUI 737-800s For Teardown",
+   "title_kr": "에어트레이드, TUI 737-800 다수 해체 물량 확보",
+   "summary": "퇴역 737-800 해체·부품 재활용 물량 확보(헤드라인 기준).",
+   "keywords": [
+    "해체",
+    "중고부품",
+    "737"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22EirTrade%20Lands%20Batch%20Of%20TUI%20737-800s%20For%20Teardown%22",
+   "brief": true,
+   "id": "20261201-4",
+   "date": "2026-12-01"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "전투기 개발",
+   "title": "Podcast: India's Indigenous Fighter Ambitions—From Marut To Tejas To AMCA",
+   "title_kr": "인도 전투기 자립의 역정: 마루트에서 테자스, AMCA까지",
+   "summary": "AW 국방 선임편집자가 인도의 전투기 자립 노력의 역사를 되짚은 팟캐스트. KF-21과 같은 독자 전투기 개발국 비교 관점에서 참고.",
+   "keywords": [
+    "인도",
+    "테자스",
+    "AMCA",
+    "전투기 국산화"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Podcast%3A%20India%27s%20Indigenous%20Fighter%20Ambitions%E2%80%94From%20Marut%20To%20Tejas%20To%20AMCA%22",
+   "brief": false,
+   "id": "20261201-5",
+   "date": "2026-12-01"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사체",
+   "title": "Isar Aerospace Unveils Super-Heavy Launcher Ambition",
+   "title_kr": "이자르 에어로스페이스, 초대형 발사체 구상 공개",
+   "summary": "독일 이자르가 초대형급 발사체 개발 구상을 발표(헤드라인 기준).",
+   "keywords": [
+    "이자르",
+    "초대형 발사체",
+    "유럽 발사체"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Isar%20Aerospace%20Unveils%20Super-Heavy%20Launcher%20Ambition%22",
+   "brief": true,
+   "id": "20261201-6",
+   "date": "2026-12-01"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "훈련기",
+   "title": "Leonardo Unveils First M-346 For Italy’s Aerobatic Team",
+   "title_kr": "레오나르도, 이탈리아 곡예비행팀용 첫 M-346 공개",
+   "summary": "이탈리아 공군 곡예비행팀 프레체 트리콜로리용 M-346 첫 기체 공개(헤드라인 기준). T-50 계열과 경쟁하는 고등훈련기.",
+   "keywords": [
+    "M-346",
+    "고등훈련기",
+    "레오나르도"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Leonardo%20Unveils%20First%20M-346%20For%20Italy%E2%80%99s%20Aerobatic%20Team%22",
+   "brief": true,
+   "id": "20261201-7",
+   "date": "2026-12-01"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "자율 회전익",
+   "title": "Airbus Flies Autonomous H145, Advances U145 Development",
+   "title_kr": "에어버스, 자율비행 H145 비행… 무인 U145 개발 진전",
+   "summary": "유인 헬기를 자율비행으로 운용하고 무인형 U145 개발을 진척(헤드라인 기준). 유무인 회전익 흐름.",
+   "keywords": [
+    "자율비행",
+    "H145",
+    "무인헬기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Airbus%20Flies%20Autonomous%20H145%2C%20Advances%20U145%20Development%22",
+   "brief": true,
+   "id": "20261201-8",
+   "date": "2026-12-01"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "지속가능 항공",
+   "title": "Carbon Analysis: Norse Atlantic Bankruptcy A Blow To Efficient Travel",
+   "title_kr": "탄소 분석: 노스 애틀랜틱 파산, 고효율 항공여행에 타격",
+   "summary": "장거리 저비용항공사 파산이 탄소효율에 미치는 영향 분석(헤드라인 기준).",
+   "keywords": [
+    "탄소",
+    "저비용항공"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Carbon%20Analysis%3A%20Norse%20Atlantic%20Bankruptcy%20A%20Blow%20To%20Efficient%20Travel%22",
+   "brief": true,
+   "id": "20261201-9",
+   "date": "2026-12-01"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 기단",
+   "title": "Daily Memo: European 757 Passenger Era To End As Icelandair Sets Final Flights",
+   "title_kr": "아이슬란드항공 757 퇴역으로 유럽 757 여객 시대 종료",
+   "summary": "아이슬란드항공이 757 최종 운항 일정을 확정(헤드라인 기준).",
+   "keywords": [
+    "757",
+    "퇴역"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Daily%20Memo%3A%20European%20757%20Passenger%20Era%20To%20End%20As%20Icelandair%20Sets%20Final%20Flights%22",
+   "brief": true,
+   "id": "20261201-10",
+   "date": "2026-12-01"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Pan Am Revival Seeks DOT Authority For A320 Launch",
+   "title_kr": "부활한 팬암, A320 운항 위해 미 교통부 인가 신청",
+   "summary": "팬암 재건 투자자들이 A320 부정기 운항 인가를 신청하고 카리브·중남미 노선 확대 계획.",
+   "keywords": [
+    "팬암",
+    "A320"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Pan%20Am%20Revival%20Seeks%20DOT%20Authority%20For%20A320%20Launch%22",
+   "brief": false,
+   "id": "20261201-11",
+   "date": "2026-12-01"
+  }
+ ],
+ "backfill": true
+}

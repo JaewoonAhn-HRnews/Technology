@@ -1,0 +1,76 @@
+{
+ "id": "2026-11-24",
+ "date": "2026-11-24",
+ "title": "국방·항공·우주 뉴스레터 2026.11.24",
+ "key_theme": "",
+ "headline": "",
+ "insights": [],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "보도자료",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "AI 기밀관리",
+   "title": "DOW Launches Automated SI Solution for Classification Management",
+   "title_kr": "미 전쟁부, 특수정보(SI) 비밀분류 관리 자동화 솔루션 도입",
+   "summary": "특수정보(SI) 분류·표기 업무를 자동화하는 솔루션을 도입(헤드라인 기준). AI 기반 보안 행정 자동화 흐름.",
+   "keywords": [
+    "비밀관리",
+    "자동화",
+    "AI"
+   ],
+   "url": "",
+   "brief": true,
+   "id": "20261124-1",
+   "date": "2026-11-24"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 데이터",
+   "title": "Pratt & Whitney's Evolving Approach To Engine Health Data",
+   "title_kr": "P&W의 엔진 건전성 데이터 활용 방식 변화",
+   "summary": "프랫앤휘트니가 엔진 상태 데이터 수집·분석과 고객 공유 방식을 바꾸고 있다는 기사(헤드라인 기준).",
+   "keywords": [
+    "엔진 건전성",
+    "예지정비",
+    "P&W"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Pratt%20%26%20Whitney%27s%20Evolving%20Approach%20To%20Engine%20Health%20Data%22",
+   "brief": true,
+   "id": "20261124-2",
+   "date": "2026-11-24"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사 수급",
+   "title": "The Space Launch Bottleneck—Vulcan, Starship & Startups",
+   "title_kr": "우주발사 병목: 벌컨·스타십·스타트업",
+   "summary": "위성 기업의 발사 수요 대비 공급 부족 문제, 벌컨 실패와 스타십 상단 회수 등을 논의한 팟캐스트.",
+   "keywords": [
+    "발사 병목",
+    "스타십",
+    "벌컨",
+    "아마존 레오"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22The%20Space%20Launch%20Bottleneck%E2%80%94Vulcan%2C%20Starship%20%26%20Startups%22",
+   "brief": false,
+   "id": "20261124-3",
+   "date": "2026-11-24"
+  }
+ ],
+ "backfill": true
+}

@@ -1,0 +1,206 @@
+{
+ "id": "2026-11-26",
+ "date": "2026-11-26",
+ "title": "국방·항공·우주 뉴스레터 2026.11.26",
+ "key_theme": "FCC가 스페이스X 궤도 데이터센터(최대 100만 기)를 승인했고 벌컨은 세 번째 운용 중단. 발사 공급 병목이 다시 부각.",
+ "headline": "궤도 데이터센터와 발사 공급 부족",
+ "insights": [
+  {
+   "sector": "우주",
+   "title": "우주 AI 인프라",
+   "body": "궤도 데이터센터 승인은 우주항공청 2027 예산안의 \"우주 AI 데이터센터\" 신규 사업과 같은 방향."
+  },
+  {
+   "sector": "우주",
+   "title": "발사 신뢰성",
+   "body": "벌컨 중단, H3 민간 이전 확대 등 발사 공급의 신뢰성과 민간 이전이 핵심 쟁점."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "급여체계 현대화",
+   "title": "Hegseth Directs Military Pay System Modernization Prioritizing Warfighters",
+   "title_kr": "헤그세스 장관, 장병 우선 군 급여 시스템 현대화 지시",
+   "summary": "군 급여 시스템 현대화를 지시(헤드라인 기준).",
+   "keywords": [
+    "국방행정",
+    "급여",
+    "디지털 전환"
+   ],
+   "url": "",
+   "brief": true,
+   "id": "20261126-1",
+   "date": "2026-11-26"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "FCC Greenlights SpaceX Plan For Orbital Data Centers",
+   "title_kr": "미 FCC, 스페이스X 궤도 데이터센터 계획 승인",
+   "summary": "FCC가 스페이스X에 최대 100만 기 위성으로 궤도상 데이터센터를 구축하는 계획을 승인. 첫 배치는 2033년 목표. 우주항공청의 \"우주 AI 데이터센터\" 신규 투자와 같은 흐름.",
+   "keywords": [
+    "궤도 데이터센터",
+    "스페이스X",
+    "FCC",
+    "우주 AI"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22FCC%20Greenlights%20SpaceX%20Plan%20For%20Orbital%20Data%20Centers%22",
+   "brief": false,
+   "id": "20261126-2",
+   "date": "2026-11-26"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "ULA’s Vulcan Rocket Is Grounded For Third Time",
+   "title_kr": "ULA 벌컨 로켓 세 번째 비행중단",
+   "summary": "벌컨 로켓이 세 번째로 운용 중단 상태가 됨. 아마존 레오 등 고객 발사 일정에 영향.",
+   "keywords": [
+    "벌컨",
+    "ULA",
+    "발사 신뢰성"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22ULA%E2%80%99s%20Vulcan%20Rocket%20Is%20Grounded%20For%20Third%20Time%22",
+   "brief": false,
+   "id": "20261126-3",
+   "date": "2026-11-26"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Europe's HERA Validates NASA DART Mission’s Asteroid Impact",
+   "title_kr": "유럽 HERA, NASA DART 소행성 충돌 효과 검증",
+   "summary": "ESA 탐사선 HERA가 DART 충돌 실험 결과를 현장에서 확인(헤드라인 기준).",
+   "keywords": [
+    "HERA",
+    "DART",
+    "행성방위"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Europe%27s%20HERA%20Validates%20NASA%20DART%20Mission%E2%80%99s%20Asteroid%20Impact%22",
+   "brief": true,
+   "id": "20261126-4",
+   "date": "2026-11-26"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Mitsubishi Heavy To Take On More H3 Launch Responsibilities",
+   "title_kr": "미쓰비시중공업, H3 발사 책임 확대",
+   "summary": "일본 H3 발사 운용에서 MHI의 역할이 커짐(헤드라인 기준). 누리호 민간 이전 사례와 비교.",
+   "keywords": [
+    "H3",
+    "MHI",
+    "민간 이전"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Mitsubishi%20Heavy%20To%20Take%20On%20More%20H3%20Launch%20Responsibilities%22",
+   "brief": true,
+   "id": "20261126-5",
+   "date": "2026-11-26"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Taiwan In Talks For $1B Private-Sector Space Investment Fund",
+   "title_kr": "대만, 10억 달러 민간 우주투자 펀드 논의",
+   "summary": "대만이 민간 우주 투자 펀드 조성을 협의 중(헤드라인 기준). 국내 뉴스페이스 펀드와 유사.",
+   "keywords": [
+    "우주펀드",
+    "대만",
+    "뉴스페이스"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Taiwan%20In%20Talks%20For%20%241B%20Private-Sector%20Space%20Investment%20Fund%22",
+   "brief": true,
+   "id": "20261126-6",
+   "date": "2026-11-26"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Momentus Becomes Target Of Activist Hedge Funds",
+   "title_kr": "모멘투스, 행동주의 헤지펀드 표적",
+   "summary": "궤도수송선 기업 모멘투스가 행동주의 펀드의 표적이 됨(헤드라인 기준).",
+   "keywords": [
+    "궤도수송선",
+    "모멘투스"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Momentus%20Becomes%20Target%20Of%20Activist%20Hedge%20Funds%22",
+   "brief": true,
+   "id": "20261126-7",
+   "date": "2026-11-26"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Debrief: Amazon Leo—A Lesson In Launch Purchase And Patience",
+   "title_kr": "아마존 레오가 주는 교훈: 발사 구매와 인내",
+   "summary": "대형 군집위성 사업의 발사 확보 전략 분석(헤드라인 기준).",
+   "keywords": [
+    "아마존 레오",
+    "군집위성",
+    "발사계약"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Debrief%3A%20Amazon%20Leo%E2%80%94A%20Lesson%20In%20Launch%20Purchase%20And%20Patience%22",
+   "brief": true,
+   "id": "20261126-8",
+   "date": "2026-11-26"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Shenzhou-24 Flies First Foreign Astronaut To China's Space Station",
+   "title_kr": "선저우-24호, 첫 외국인 우주인 태우고 중국 우주정거장 도착",
+   "summary": "11월 25일 창정 2F로 발사된 선저우-24호가 첫 외국인 포함 3명을 톈궁 정거장으로 수송.",
+   "keywords": [
+    "선저우",
+    "톈궁",
+    "중국 우주"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Shenzhou-24%20Flies%20First%20Foreign%20Astronaut%20To%20China%27s%20Space%20Station%22",
+   "brief": false,
+   "id": "20261126-9",
+   "date": "2026-11-26"
+  }
+ ],
+ "backfill": true
+}

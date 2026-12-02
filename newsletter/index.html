@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>국방·항공·우주 뉴스레터 아카이브</title>
+<meta name="description" content="매일 받는 국방·항공·우주 뉴스레터를 한국어로 요약·분류해 쌓는 검색형 아카이브">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <div class="brand"><b>국방·항공·우주 뉴스레터</b><span>매일 수집·한국어 요약 아카이브</span></div>
+  <nav class="tabs"><a href="index.html" aria-current="page">기사 아카이브</a><a href="ontology.html">온톨로지</a><a href="../">국방기술 아틀라스</a></nav>
+</div></header>
+
+<main>
+  <section class="hero">
+    <h1>매일 들어오는 국방·항공·우주 뉴스를 한곳에서 찾습니다</h1>
+    <p class="lede">Aviation Week(Aerospace·Space·Defense·MRO Digest), 미 전쟁부(war.gov) 발표·계약, 국방 AI 뉴스레터를 매일 아침 수집해 기사별로 한국어 제목·요약·키워드를 붙이고 국방·항공·우주 부문으로 나눴습니다.</p>
+    <div class="searchbar">
+      <div class="field grow"><label for="q">검색</label><input id="q" type="search" placeholder="예: 드론, 위성, KF-21, 엔진, TACAMO"></div>
+      <div class="field"><label for="f-issue">일자</label><select id="f-issue"><option value="">전체</option></select></div>
+      <div class="field"><label for="f-src">출처</label><select id="f-src"><option value="">전체</option></select></div>
+      <div class="field"><label for="f-sec">부문</label><select id="f-sec"><option value="">전체</option><option>국방</option><option>항공</option><option>우주</option></select></div>
+      <div class="field"><label for="f-topic">주제</label><select id="f-topic"><option value="">전체</option></select></div>
+      <button class="btn ghost" id="reset" type="button">초기화</button>
+    </div>
+  </section>
+
+  <div id="boot" class="loading">데이터를 불러오는 중…</div>
+
+  <div class="grid2" id="body" hidden>
+    <div style="display:grid;gap:20px">
+      <section class="panel latest" id="latest"></section>
+      <section class="panel">
+        <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:end">
+          <div><h2>기사</h2><p class="note" id="count"></p></div>
+          <div class="field"><label for="sort">정렬</label><select id="sort"><option value="desc">최신 일자 순</option><option value="asc">오래된 일자 순</option></select></div>
+        </div>
+        <div id="list"></div>
+      </section>
+    </div>
+    <aside class="side">
+      <section class="kpis" id="kpis"></section>
+      <section class="panel"><h2>부문별 기사</h2><div class="bars" id="secbars"></div></section>
+      <section class="panel"><h2>일자별 수집량</h2><p class="note">막대를 누르면 그날 기사만 봅니다.</p><div class="trend" id="trend"></div><div class="trend-x" id="trend-x"></div></section>
+      <section class="panel"><h2>주요 키워드</h2><div class="cloud" id="cloud"></div></section>
+      <section class="panel"><h2>출처</h2><div class="bars" id="srcbars"></div></section>
+    </aside>
+  </div>
+</main>
+<footer>원문 저작권은 각 발행처에 있습니다. 이 아카이브는 제목·한국어 요약·원문 링크만 보관합니다. ‘헤드라인 기준’ 표시는 뉴스레터에 본문 소개가 없어 제목만으로 요약한 기사입니다.</footer>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="m-title"><div class="box" id="mbox"></div></div>
+
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
