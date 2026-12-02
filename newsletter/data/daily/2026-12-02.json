@@ -1,0 +1,404 @@
+{
+ "id": "2026-12-02",
+ "date": "2026-12-02",
+ "title": "국방·항공·우주 뉴스레터 2026.12.02",
+ "headline": "튀르키예 F-35 승인과 호크 후속기",
+ "key_theme": "트럼프의 튀르키예 F-35 승인과 영국의 호크 후속 훈련기 구상이 전투기·훈련기 시장의 판도 변화를 예고했고, MRO 분야에서는 부품 수급난을 둘러싼 '유령 매물'과 해체 시장 확대가 이어짐.",
+ "insights": [
+  {
+   "sector": "항공",
+   "title": "전투기·훈련기 수출 시장 변화",
+   "body": "튀르키예가 F-35 도입 길을 다시 열고 영국이 호크 후속기를 민간 투자로 추진하려 하면서, KF-21·T-50/FA-50 계열이 노리는 수출 시장의 경쟁 구도가 함께 움직이고 있음."
+  },
+  {
+   "sector": "항공",
+   "title": "부품 공급망 압박",
+   "body": "유령 매물, 부품 대기 대신 공학적 우회를 주장하는 기고, 신규 해체업체 진입이 같은 날 실려 중고부품(USM) 시장이 공급난의 완충재로 커지고 있음을 보여줌."
+  },
+  {
+   "sector": "우주",
+   "title": "우주 기반 경보·항법 유지",
+   "body": "샤이엔산 미사일 경보 체계 운용과 GPS OCX 감시국 장비 재활용 연구 계약이 나와, 기존 우주 지상체계를 끊김 없이 유지하며 비용을 줄이려는 흐름이 확인됨."
+  },
+  {
+   "sector": "국방",
+   "title": "주한미군 항공전력의 역외 훈련",
+   "body": "2전투항공여단이 일본 후지에서 실사격 훈련을 하며 한반도 밖 전개·지원 능력을 점검해, 주한미군 전력의 지역 차원 운용 확대 경향과 맞물림."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공기 제조사",
+   "title": "Britten-Norman Enters Bankruptcy Proceedings",
+   "title_kr": "브리튼-노먼, 또다시 파산 절차 돌입",
+   "summary": "영국 소형기 제작사 브리튼-노먼 에어로스페이스가 다시 파산 절차에 들어갔다. 아일랜더 생산을 영국으로 전부 되돌린 뒤 새로 만든 기체가 첫 비행을 한 지 석 달도 안 돼 벌어진 일로, 소규모 항공기 제조사의 재무 취약성을 보여준다.",
+   "keywords": [
+    "브리튼-노먼",
+    "아일랜더",
+    "파산",
+    "영국"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Britten-Norman%20Enters%20Bankruptcy%20Proceedings%22",
+   "brief": false,
+   "id": "20261202-1",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "전투기 수출",
+   "title": "Trump Green-Lights F-35s For Turkey",
+   "title_kr": "트럼프, 튀르키예에 F-35 판매 승인",
+   "summary": "트럼프 대통령이 S-400 도입 이후 F-35 사업에서 배제됐던 튀르키예에 F-35 판매를 허용하는 결정을 내렸다(헤드라인 기준). 튀르키예 KAAN과 함께 중동·유럽 전투기 수요 구도에 영향을 줄 수 있어 KF-21 수출 경쟁 환경 측면에서도 지켜볼 사안이다.",
+   "keywords": [
+    "F-35",
+    "튀르키예",
+    "전투기 수출",
+    "KAAN"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Trump%20Green-Lights%20F-35s%20For%20Turkey%22",
+   "brief": true,
+   "id": "20261202-2",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "훈련기",
+   "title": "UK Aims To Mobilize Private Defense Investment, Eyeing Hawk Replacement",
+   "title_kr": "영국, 민간 국방투자 동원 구상… 호크 후속기 겨냥",
+   "summary": "영국 정부가 민간 자본을 국방 분야로 끌어들이는 방안을 추진하며 호크 고등훈련기 후속 사업을 그 대상으로 염두에 두고 있다(헤드라인 기준). 호크 후속 사업은 T-50 계열과 M-346 등이 노릴 수 있는 시장이어서 KAI의 유럽 훈련기 수출 기회와 연결된다.",
+   "keywords": [
+    "호크 후속",
+    "고등훈련기",
+    "영국",
+    "민간 투자",
+    "T-50"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22UK%20Aims%20To%20Mobilize%20Private%20Defense%20Investment%2C%20Eyeing%20Hawk%20Replacement%22",
+   "brief": true,
+   "id": "20261202-3",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "방산업체 경영",
+   "title": "Northrop Grumman Announces Aeronautics Leadership Change",
+   "title_kr": "노스럽그러먼, 항공 부문 경영진 교체",
+   "summary": "노스럽그러먼이 B-21 등을 담당하는 항공 시스템 부문의 수장을 바꾼다고 발표했다(헤드라인 기준).",
+   "keywords": [
+    "노스럽그러먼",
+    "경영진",
+    "항공 시스템"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Northrop%20Grumman%20Announces%20Aeronautics%20Leadership%20Change%22",
+   "brief": true,
+   "id": "20261202-4",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "무역·관세",
+   "title": "Daily Memo: Don’t Believe Trump Tariffs On Aircraft, No One Else Does",
+   "title_kr": "데일리 메모: 항공기 관세 위협, 업계는 믿지 않는다",
+   "summary": "트럼프 행정부의 항공기 관세 발언이 실제 시행으로 이어질 것이라고 보는 시각이 업계에 거의 없다는 분석 칼럼(헤드라인 기준).",
+   "keywords": [
+    "관세",
+    "항공기 무역",
+    "트럼프"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Daily%20Memo%3A%20Don%E2%80%99t%20Believe%20Trump%20Tariffs%20On%20Aircraft%2C%20No%20One%20Else%20Does%22",
+   "brief": true,
+   "id": "20261202-5",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 기단",
+   "title": "FedEx Orders 777Fs, 777-8Fs, Supporting MD-11 Retirements",
+   "title_kr": "페덱스, 777F·777-8F 주문… MD-11 퇴역 대비",
+   "summary": "페덱스가 노후 MD-11 화물기를 대체하기 위해 보잉 777F와 차세대 777-8F를 주문했다(헤드라인 기준).",
+   "keywords": [
+    "페덱스",
+    "777-8F",
+    "화물기",
+    "MD-11",
+    "보잉"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22FedEx%20Orders%20777Fs%2C%20777-8Fs%2C%20Supporting%20MD-11%20Retirements%22",
+   "brief": true,
+   "id": "20261202-6",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "‘Ghost Listings’ Cloud Certainty In The Aircraft Parts Market",
+   "title_kr": "'유령 매물'이 항공기 부품 시장 불확실성 키워",
+   "summary": "실제 재고 없이 올려 둔 투기성 부품 매물이 늘면서 부품 공급업체와 정비업체가 필요한 재고를 찾는 데 어려움을 겪고 있다. 부품 수급난이 이어지는 가운데 거래 플랫폼의 정보 신뢰성이 새 과제로 떠올랐다.",
+   "keywords": [
+    "부품 시장",
+    "유령 매물",
+    "재고",
+    "공급망"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22%E2%80%98Ghost%20Listings%E2%80%99%20Cloud%20Certainty%20In%20The%20Aircraft%20Parts%20Market%22",
+   "brief": false,
+   "id": "20261202-7",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "Opinion: Stop Waiting On The Part—Engineer Around It",
+   "title_kr": "오피니언: 부품을 기다리지 말고 공학적으로 우회하라",
+   "summary": "부품 납기 지연에 대응해 대체 설계·수리 기술 등 엔지니어링 해법을 적극 쓰자는 기고(헤드라인 기준).",
+   "keywords": [
+    "부품 지연",
+    "엔지니어링 수리",
+    "공급망"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Opinion%3A%20Stop%20Waiting%20On%20The%20Part%E2%80%94Engineer%20Around%20It%22",
+   "brief": true,
+   "id": "20261202-8",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "기체 해체",
+   "title": "Willis Aviation Services Buys First Aircraft for Teardown",
+   "title_kr": "윌리스 에비에이션, 첫 해체용 기체 매입",
+   "summary": "윌리스 에비에이션 서비스가 영국항공에서 쓰던 A319를 사들여 중고 사용가능 부품(USM) 기체 시장에 처음 진출했다. 엔진 중심이던 사업을 기체 부품으로 넓히는 움직임이다.",
+   "keywords": [
+    "윌리스",
+    "USM",
+    "해체",
+    "A319"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Willis%20Aviation%20Services%20Buys%20First%20Aircraft%20for%20Teardown%22",
+   "brief": false,
+   "id": "20261202-9",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공",
+    "우주"
+   ],
+   "topic_kr": "기내 연결성",
+   "title": "Air New Zealand To Introduce Starlink As 787 Retrofit Nears Completion",
+   "title_kr": "에어뉴질랜드, 787 개조 마무리하며 스타링크 도입",
+   "summary": "에어뉴질랜드가 ST엔지니어링과 진행한 787 객실 개조를 마무리하면서 2027년 전 기단에 스타링크 기내 와이파이를 설치하기로 했다. 저궤도 위성통신이 민항 기내 서비스 표준으로 빠르게 자리 잡는 흐름이다.",
+   "keywords": [
+    "스타링크",
+    "기내 와이파이",
+    "787",
+    "ST엔지니어링",
+    "저궤도 위성"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Air%20New%20Zealand%20To%20Introduce%20Starlink%20As%20787%20Retrofit%20Nears%20Completion%22",
+   "brief": false,
+   "id": "20261202-10",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "기지 인프라",
+   "title": "Next Great American Base",
+   "title_kr": "'차세대 미국 대표 기지' 구상",
+   "summary": "전쟁부가 40년 만에 처음으로 대형 군사기지를 백지에서 새로 짓는 계획을 소개했다. 외부 전력망에 의존하지 않는 자립형 기지로 설계해 에너지·방호 측면의 생존성을 높이는 것이 핵심이다.",
+   "keywords": [
+    "신규 기지",
+    "오프그리드",
+    "에너지 자립",
+    "전쟁부"
+   ],
+   "url": "https://www.war.gov/Topics/Next-Great-American-Base/",
+   "brief": false,
+   "id": "20261202-11",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "회전익",
+   "title": "Army Helicopter Crews Conduct Live-Fire Training in Japan",
+   "title_kr": "미 육군 헬기 승무원, 일본서 실사격 훈련",
+   "summary": "주한미군 2사단 예하 2전투항공여단 헬기 부대가 일본 후지 훈련장으로 전개해 아파치·블랙호크·치누크로 공중 사격 자격 훈련을 했다. 한반도 전구 밖으로 항공 전력을 옮겨 운용·지원하는 능력을 점검한 것으로, 한미연합사단 항공 전력의 역외 기동성 강화와 관련된다.",
+   "keywords": [
+    "AH-64",
+    "주한미군",
+    "2전투항공여단",
+    "후지",
+    "실사격"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4662078/army-helicopter-crews-conduct-live-fire-training-in-japan/",
+   "brief": false,
+   "id": "20261202-12",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "장병 복지",
+   "title": "Barracks Task Force Visits Alaskan Installation",
+   "title_kr": "막사 태스크포스, 알래스카 기지 점검",
+   "summary": "장관 직속 막사 태스크포스가 엘먼도프-리처드슨 합동기지를 찾아 독신 장병 숙소 실태를 살피고 장병 의견을 들었다. 관료적 절차를 줄이고 정비 자원을 집중해 숙소 수용력과 품질을 끌어올리겠다는 방침이다.",
+   "keywords": [
+    "막사",
+    "장병 숙소",
+    "알래스카",
+    "삶의 질"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4661971/barracks-task-force-visits-alaskan-installation/",
+   "brief": false,
+   "id": "20261202-13",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "우주"
+   ],
+   "topic_kr": "미사일 경보",
+   "title": "Contracts for Dec. 1, 2026 — Amentum: Cheyenne Mountain ITW/AA and Space Support",
+   "title_kr": "아멘텀, 샤이엔산 경보·공격평가 체계 운용 8,450만 달러 계약",
+   "summary": "우주시스템사령부가 아멘텀에 NORAD 샤이엔산 기지의 통합 전술경보·공격평가(ITW/AA) 체계와 우주 지원 업무를 계속 운용·유지하는 약 8,450만 달러 규모 브리지 과제를 수의계약으로 맡겼다. 2027년 12월까지 콜로라도·네브래스카·캘리포니아 기지에서 수행된다.",
+   "keywords": [
+    "샤이엔산",
+    "ITW/AA",
+    "NORAD",
+    "미사일 경보",
+    "우주시스템사령부"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4662062/contracts-for-dec-1-2026/",
+   "brief": false,
+   "id": "20261202-14",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "무인기 수출",
+   "title": "Contracts for Dec. 1, 2026 — General Atomics: Belgium MQ-9B Logistics Support",
+   "title_kr": "GA-ASI, 벨기에 MQ-9B 군수지원 2,260만 달러 계약",
+   "summary": "제너럴아토믹스가 벨기에의 MQ-9B 스카이가디언 무인기 체계에 대한 계약자 군수지원을 대외군사판매(FMS) 방식으로 2027년 말까지 수행한다. 유럽에서 MQ-9B 운용국이 늘며 후속 지원 시장도 커지고 있다.",
+   "keywords": [
+    "MQ-9B",
+    "스카이가디언",
+    "벨기에",
+    "FMS",
+    "군수지원"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4662062/contracts-for-dec-1-2026/",
+   "brief": false,
+   "id": "20261202-15",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "위성항법",
+   "title": "Contracts for Dec. 1, 2026 — Raytheon: GPS OCX Monitoring Station Re-use Study",
+   "title_kr": "레이시온, GPS 차세대 지상관제(OCX) 감시국 장비 재활용 연구 계약",
+   "summary": "우주군이 레이시온에 차세대 GPS 운용관제체계(OCX)의 감시국 장비를 재사용할 수 있는지 검토하는 1,330만 달러 규모 수정계약을 줬다. 누적 계약액이 46억 달러를 넘는 장기 사업으로, 비용 절감을 위한 기존 장비 활용 검토 단계다.",
+   "keywords": [
+    "GPS",
+    "OCX",
+    "PNT",
+    "레이시온",
+    "우주군"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4662062/contracts-for-dec-1-2026/",
+   "brief": false,
+   "id": "20261202-16",
+   "date": "2026-12-02"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "훈련 지원",
+   "title": "Contracts for Dec. 1, 2026 — MilSup: Eielson Range Training and Threat Emulation",
+   "title_kr": "밀서프, 아일슨 기지 사격장 훈련·위협 모사 지원 계약",
+   "summary": "알래스카 아일슨 공군기지의 대규모 합동 공중훈련을 위해 사격장 훈련관, 적 위협 모사, 공대지 무기 실시간 평가 소프트웨어를 제공하는 최대 2,500만 달러 계약이 체결됐다.",
+   "keywords": [
+    "위협 모사",
+    "사격장",
+    "아일슨",
+    "대규모 훈련"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4662062/contracts-for-dec-1-2026/",
+   "brief": false,
+   "id": "20261202-17",
+   "date": "2026-12-02"
+  }
+ ]
+}

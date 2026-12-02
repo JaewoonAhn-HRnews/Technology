@@ -306,6 +306,36 @@
    "type": "region",
    "name": "한국",
    "rx": "한국|Korea|국내|누리호|KF-21"
+  },
+  {
+   "id": "p-f35",
+   "type": "program",
+   "name": "F-35",
+   "rx": "F-35"
+  },
+  {
+   "id": "p-mq9",
+   "type": "program",
+   "name": "MQ-9",
+   "rx": "MQ-9|리퍼|Reaper|SkyGuardian|스카이가디언"
+  },
+  {
+   "id": "t-pnt",
+   "type": "tech",
+   "name": "위성항법(PNT)",
+   "rx": "GPS|PNT|OCX|위성항법"
+  },
+  {
+   "id": "t-trainer",
+   "type": "tech",
+   "name": "고등훈련기",
+   "rx": "훈련기|Hawk|호크|T-50|TA-50|M-346|trainer"
+  },
+  {
+   "id": "r-uk",
+   "type": "region",
+   "name": "영국",
+   "rx": "영국|\\bUK\\b|Britain|British"
   }
  ]
 }
