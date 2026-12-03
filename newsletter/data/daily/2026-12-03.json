@@ -1,0 +1,469 @@
+{
+ "id": "2026-12-03",
+ "date": "2026-12-03",
+ "title": "국방·항공·우주 뉴스레터 2026.12.03",
+ "headline": "B-52 엔진 교체 첫 개조 착수",
+ "key_theme": "B-52 엔진 교체 첫 기체 개조와 이스라엘 애로-4 첫 시험 공개 등 전략·방공 전력 현대화 소식이 이어졌고, AUKUS 핵잠 현지 정비 검증과 eCASS 대형 계약 등 동맹·후방 유지능력 강화 흐름이 함께 나타남. 민항 쪽은 광동체·엔진 정비 확대와 FAA 인증 속도 개선이 화두였음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "노후 전력의 수명 연장",
+   "body": "B-52 엔진 교체 개조 착수와 eCASS 시험장비 전량생산 계약은 새 플랫폼 못지않게 기존 기체를 오래·싸게 쓰는 유지능력에 예산이 실리고 있음을 보여줌. KF-16·F-15K 성능개량을 추진하는 한국 공군에도 유사한 과제임."
+  },
+  {
+   "sector": "국방",
+   "title": "동맹 기반 해외 정비 거점",
+   "body": "AUKUS가 호주에서 미 핵잠 정비를 네 차례 완료하며 2027년 순환배치를 준비하는 것은, 동맹국 산업기반에 정비를 맡기는 모델이 정착하고 있음을 의미함. 미 함정·항공기 MRO 수주를 노리는 한국 조선·항공 업계에도 참고할 흐름임."
+  },
+  {
+   "sector": "국방",
+   "title": "고고도 요격 경쟁 가속",
+   "body": "이스라엘이 애로-4 첫 시험을 공개하고 곧장 양산 확대를 예고해, 극초음속·기동형 탄도탄 대응 요격체계 개발 속도가 빨라지고 있음. L-SAM 등 한국형 다층 방어 개량 일정에 비교 기준이 될 수 있음."
+  },
+  {
+   "sector": "항공",
+   "title": "엔진 정비 수요의 이동",
+   "body": "Leap-1A 외부 정비 확대, 광동체 엔진 리스 전환 간소화, 엔진 세대교체 전망 칼럼이 함께 실려 신형 엔진 정비 역량 확보 경쟁이 본격화됐음을 보여줌."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "폭격기 현대화",
+   "title": "Boeing To Start First B-52 Reengining Modification",
+   "title_kr": "보잉, B-52 첫 엔진 교체 개조 착수",
+   "summary": "B-52 엔진 교체 사업의 첫 기체가 텍사스의 보잉 시설에 도착해 본격적인 개조 작업에 들어갔다. 70년 가까이 운용된 스트래토포트리스 전 기단의 엔진을 바꿔 2050년대까지 쓰려는 장기 수명연장 사업이 시제 개조 단계로 넘어간 셈이다.",
+   "keywords": [
+    "B-52",
+    "엔진 교체",
+    "CERP",
+    "보잉",
+    "수명연장"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Boeing%20To%20Start%20First%20B-52%20Reengining%20Modification%22",
+   "brief": false,
+   "id": "20261203-1",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "미사일 방어",
+   "title": "Israel Discloses Inaugural Arrow 4 Test, Plans Production Ramp-Up",
+   "title_kr": "이스라엘, 애로-4 첫 시험 공개하고 양산 확대 예고",
+   "summary": "이스라엘이 차세대 탄도탄 요격체계 애로-4의 첫 시험 사실을 공개하고 생산 속도를 끌어올릴 계획을 밝혔다(헤드라인 기준). 고고도 요격 체계 경쟁이 빨라지는 흐름으로, 한국형 미사일방어(KAMD)의 L-SAM 후속 개량 방향을 가늠하는 참고 사례가 된다.",
+   "keywords": [
+    "애로-4",
+    "이스라엘",
+    "탄도미사일 방어",
+    "요격미사일",
+    "L-SAM"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Israel%20Discloses%20Inaugural%20Arrow%204%20Test%2C%20Plans%20Production%20Ramp-Up%22",
+   "brief": true,
+   "id": "20261203-2",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "해외 공군 획득",
+   "title": "Finland Picks Textron Bizjet As Air Force’s Learjet Replacement",
+   "title_kr": "핀란드 공군, 리어젯 후속으로 텍스트론 비즈니스제트 선정",
+   "summary": "핀란드가 공군이 운용해 온 리어젯 다목적기를 텍스트론의 비즈니스제트로 대체하기로 했다(헤드라인 기준). 소형 제트기를 연락·감시·표적 견인 등 지원 임무에 쓰는 북유럽 공군의 기종 교체 사례다.",
+   "keywords": [
+    "핀란드",
+    "텍스트론",
+    "리어젯",
+    "비즈니스제트",
+    "공군 지원기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Finland%20Picks%20Textron%20Bizjet%20As%20Air%20Force%E2%80%99s%20Learjet%20Replacement%22",
+   "brief": true,
+   "id": "20261203-3",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공교통·인증",
+   "title": "The FAA’s Changes Aim For Safe, But Faster, Certification",
+   "title_kr": "FAA, 안전은 유지하되 더 빠른 인증 추진",
+   "summary": "미 연방항공청(FAA)이 인증 절차를 손질해 안전 기준은 지키면서 형식증명 등 심사 기간을 줄이려 하고 있다는 분석이다(헤드라인 기준). 인증 지연은 신기체·개조 사업 일정의 주요 변수여서, 미국 시장을 노리는 국내 항공기·부품 업체에도 영향을 준다.",
+   "keywords": [
+    "FAA",
+    "형식증명",
+    "인증",
+    "규제 개편"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22The%20FAA%E2%80%99s%20Changes%20Aim%20For%20Safe%2C%20But%20Faster%2C%20Certification%22",
+   "brief": true,
+   "id": "20261203-4",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 생산",
+   "title": "Daily Memo: The Upcoming Two Tests For Commercial Aircraft Manufacturing",
+   "title_kr": "데일리 메모: 민항기 제조업이 곧 맞을 두 가지 시험대",
+   "summary": "민항기 제조업계가 앞두고 있는 두 가지 핵심 관문을 짚은 AWIN 분석이다(헤드라인 기준). 생산 증산과 공급망 안정이 동시에 요구되는 상황에서 보잉·에어버스의 생산 목표 달성 여부가 관심사다.",
+   "keywords": [
+    "민항기",
+    "생산 증산",
+    "공급망",
+    "AWIN"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Daily%20Memo%3A%20The%20Upcoming%20Two%20Tests%20For%20Commercial%20Aircraft%20Manufacturing%22",
+   "brief": true,
+   "id": "20261203-5",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "유무인 복합",
+   "title": "Air Forces In Focus: Royal Navy Moves Toward Hybrid Crewed-Uncrewed Aviation",
+   "title_kr": "영국 해군, 유·무인 혼합 항공 전력으로 전환",
+   "summary": "영국 해군이 함재 항공 전력을 유인기와 무인기를 섞어 운용하는 체계로 옮겨가고 있다는 AWIN 분석이다(헤드라인 기준). 항모·구축함에서 무인기를 늘리는 흐름으로, 한국 해군의 함정 탑재 무인기·유무인 복합 구상과도 맞닿아 있다.",
+   "keywords": [
+    "영국 해군",
+    "유무인 복합",
+    "함재 무인기",
+    "항모"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Air%20Forces%20In%20Focus%3A%20Royal%20Navy%20Moves%20Toward%20Hybrid%20Crewed-Uncrewed%20Aviation%22",
+   "brief": true,
+   "id": "20261203-6",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "Bird Aviation To Expand Into Widebody MRO",
+   "title_kr": "버드 에비에이션, 광동체기 정비 시장 진출",
+   "summary": "키프로스의 정비업체 버드 에비에이션이 라르나카에 A330급을 수용할 수 있는 새 격납고를 지어 광동체기 기체 중정비 사업에 뛰어든다. 협동체 중심이던 중소 정비업체가 수요가 몰리는 광동체 분야로 영역을 넓히는 사례다.",
+   "keywords": [
+    "버드 에비에이션",
+    "키프로스",
+    "광동체",
+    "A330",
+    "격납고"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Bird%20Aviation%20To%20Expand%20Into%20Widebody%20MRO%22",
+   "brief": false,
+   "id": "20261203-7",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "RRPF Streamlines Widebody Engine Transitions With Aircamo",
+   "title_kr": "RRPF, 에어카모와 손잡고 광동체 엔진 리스 전환 간소화",
+   "summary": "롤스로이스·파트너스 파이낸스(RRPF)가 에어카모와 협력해 광동체기 엔진을 리스사·항공사 사이에서 넘길 때 필요한 반납·전환 작업을 효율화한다(헤드라인 기준). 엔진 공급난 속에서 예비 엔진 회전율을 높이려는 움직임이다.",
+   "keywords": [
+    "RRPF",
+    "에어카모",
+    "엔진 리스",
+    "광동체"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22RRPF%20Streamlines%20Widebody%20Engine%20Transitions%20With%20Aircamo%22",
+   "brief": true,
+   "id": "20261203-8",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공",
+    "우주"
+   ],
+   "topic_kr": "기내 연결성",
+   "title": "Allegiant Selects Amazon Leo Wi-Fi For 2028 Rollout",
+   "title_kr": "얼리전트, 2028년 아마존 레오 기내 와이파이 도입",
+   "summary": "미국 저비용항공사 얼리전트가 아마존의 저궤도 위성망 '레오'를 기내 인터넷으로 고르고 2028년부터 적용하기로 했다(헤드라인 기준). 스타링크가 주도하던 항공기 위성통신 시장에 아마존이 고객을 넓혀 가는 흐름이다.",
+   "keywords": [
+    "얼리전트",
+    "아마존 레오",
+    "기내 와이파이",
+    "저궤도 위성"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Allegiant%20Selects%20Amazon%20Leo%20Wi-Fi%20For%202028%20Rollout%22",
+   "brief": true,
+   "id": "20261203-9",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공안전",
+   "title": "Air Corsica CEO Says Grounded ATR 72s Remain Unavailable Indefinitely",
+   "title_kr": "에어코르시카, 운항 중단 ATR 72 복귀 시점 불투명",
+   "summary": "에어코르시카는 조종실로 매연이 새어 드는 원인을 찾는 동안 ATR 72-600 터보프롭 대부분을 계속 세워 둘 수밖에 없다고 밝혔다. 원인 규명이 늦어지면서 지역 노선 운항 차질이 길어지고 있다.",
+   "keywords": [
+    "에어코르시카",
+    "ATR 72-600",
+    "조종실 매연",
+    "운항 중단"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Air%20Corsica%20CEO%20Says%20Grounded%20ATR%2072s%20Remain%20Unavailable%20Indefinitely%22",
+   "brief": false,
+   "id": "20261203-10",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "MRO Industry Rolling Daily Updates (December 2026)",
+   "title_kr": "MRO 업계 12월 일일 동향",
+   "summary": "12월 MRO 업계 단신 모음으로, 미국 정비사 양성학교(Part 147)들이 AI 학습 플랫폼을 도입한 소식과 에어카모 말레이시아의 엔진 정비 사업 개시 소식이 담겼다. 정비 인력 부족을 교육 혁신으로 메우려는 움직임이 눈에 띈다.",
+   "keywords": [
+    "MRO",
+    "Part 147",
+    "AI 교육",
+    "에어카모",
+    "말레이시아"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22MRO%20Industry%20Rolling%20Daily%20Updates%20%28December%202026%29%22",
+   "brief": false,
+   "id": "20261203-11",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aero Engines Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "SR Technics Accelerates Third-Party Leap-1A MRO",
+   "title_kr": "SR테크닉스, 외부 고객 대상 Leap-1A 정비 확대",
+   "summary": "스위스 정비업체 SR테크닉스가 자사 외 항공사를 대상으로 하는 CFM Leap-1A 엔진 정비 물량을 빠르게 늘리고 있다(헤드라인 기준). A320neo 계열 엔진의 정비 수요가 커지면서 OEM 외 독립 정비망이 확대되는 흐름이다.",
+   "keywords": [
+    "SR테크닉스",
+    "Leap-1A",
+    "A320neo",
+    "엔진 정비"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22SR%20Technics%20Accelerates%20Third-Party%20Leap-1A%20MRO%22",
+   "brief": true,
+   "id": "20261203-12",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aero Engines Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "MRO Memo: Forecasting Transitions In The Engine Market",
+   "title_kr": "MRO 메모: 엔진 시장 세대교체 전망",
+   "summary": "구형 엔진에서 신형 엔진으로 정비 수요가 옮겨 가는 시점과 규모를 예측하는 분석 칼럼이다(헤드라인 기준). CFM56·V2500 같은 성숙 엔진의 꼬리 수요와 Leap·GTF 신형 엔진 수요가 겹치는 구간이 관전 포인트다.",
+   "keywords": [
+    "엔진 MRO",
+    "시장 전망",
+    "CFM56",
+    "Leap"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22MRO%20Memo%3A%20Forecasting%20Transitions%20In%20The%20Engine%20Market%22",
+   "brief": true,
+   "id": "20261203-13",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aero Engines Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "Data: Middle East Forecast To Represent Just 1% Of Bizav Engine MRO Market",
+   "title_kr": "데이터: 중동, 비즈니스항공 엔진 정비 시장의 1%에 그칠 전망",
+   "summary": "비즈니스항공기 엔진 정비 시장에서 중동이 차지하는 비중은 약 1%에 머물 것이라는 AWIN 데이터 분석이다(헤드라인 기준). 수요가 북미·유럽에 집중된 시장 구조를 보여준다.",
+   "keywords": [
+    "비즈니스항공",
+    "엔진 MRO",
+    "중동",
+    "시장 전망"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Data%3A%20Middle%20East%20Forecast%20To%20Represent%20Just%201%25%20Of%20Bizav%20Engine%20MRO%20Market%22",
+   "brief": true,
+   "id": "20261203-14",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aero Engines Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 시장",
+   "title": "Data: The Top Five Fastest Growing Narrowbody Markets In 2026 So Far",
+   "title_kr": "데이터: 2026년 협동체 수요가 가장 빠르게 큰 5개 시장",
+   "summary": "올해 들어 협동체기 운항이 가장 빠르게 늘어난 다섯 개 시장을 정리한 AWIN 데이터다(헤드라인 기준). 지역별 기단 확대 속도는 향후 엔진·기체 정비 수요를 가늠하는 선행 지표가 된다.",
+   "keywords": [
+    "협동체",
+    "항공 수요",
+    "시장 성장",
+    "AWIN"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Data%3A%20The%20Top%20Five%20Fastest%20Growing%20Narrowbody%20Markets%20In%202026%20So%20Far%22",
+   "brief": true,
+   "id": "20261203-15",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "동맹·잠수함",
+   "title": "Allied Maintenance Team Successfully Completes Submarine Maintenance Period",
+   "title_kr": "AUKUS 연합 정비팀, 호주서 미 핵잠수함 정비 완료",
+   "summary": "버지니아급 핵추진 공격잠수함 콜로라도함이 호주 스털링 기지에서 한 달여 정비를 마치고 출항했다. 호주 민간 기술자 30여 명이 미·영 인력과 함께 점검·수리를 맡아, 2027년 시작될 미·영 잠수함 순환배치(SRF-West)에 앞서 현지 정비 능력과 부두 시설을 검증한 마지막 대규모 연습이었다. 핵잠수함 도입을 논의 중인 한국에도 정비 기반과 인력 양성이 핵심 과제임을 보여준다.",
+   "keywords": [
+    "AUKUS",
+    "핵추진잠수함",
+    "SRF-West",
+    "호주",
+    "버지니아급"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4662837/allied-maintenance-team-successfully-completes-submarine-maintenance-period/",
+   "brief": false,
+   "id": "20261203-16",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "병력 충원",
+   "title": "Recruiting Community's Top Performers Recognized at Pentagon",
+   "title_kr": "전쟁부, 우수 모병관 시상…모병 실적 역대 최고 강조",
+   "summary": "펜타곤에서 열린 모병 우수 포럼에서 각 군과 주방위군의 우수 모병관 22명 등이 표창을 받았다. 헤그세스 장관은 최근 2년간 5개 군 모두 모병 기록을 경신했고 복무 연장률도 올랐다고 밝혔으며, 2023년의 모병 부진을 벗어난 배경으로 '싸워 이기는 군' 메시지를 내세웠다.",
+   "keywords": [
+    "모병",
+    "병력 충원",
+    "헤그세스",
+    "전쟁부"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4663196/recruiting-communitys-top-performers-recognized-at-pentagon/",
+   "brief": false,
+   "id": "20261203-17",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "항공전자 시험장비",
+   "title": "Contracts for Dec. 2, 2026 — Lockheed Martin: eCASS Full-Rate Production",
+   "title_kr": "록히드마틴, 항공전자 자동시험장비 eCASS 200대 8억2,700만 달러 계약",
+   "summary": "해군항공전투센터가 록히드마틴에 AN/USM-737 eCASS 자동시험장비 200대의 전량생산과 시험 프로그램·교정 키트·유지지원을 묶은 약 8억2,700만 달러 규모의 IDIQ 계약을 수의로 줬다. 해군·해병대와 해외군사판매(FMS) 고객의 항공기 부품 정비에 쓰이며 2032년까지 이어진다.",
+   "keywords": [
+    "eCASS",
+    "자동시험장비",
+    "록히드마틴",
+    "항공전자 정비",
+    "FMS"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4662936/contracts-for-dec-2-2026/",
+   "brief": false,
+   "id": "20261203-18",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "전자기·통신",
+   "title": "Contracts for Dec. 2, 2026 — Northwest Research Associates: Advanced Ionospheric Modeling Support",
+   "title_kr": "NWRA, 해군 전리층 모델 고도화 980만 달러 계약",
+   "summary": "해군연구청이 노스웨스트리서치어소시에이츠에 해군 기상해양센터가 운용하는 차세대 전리층 예측모델을 고도화하는 약 980만 달러 계약을 맡겼다. 위성통신의 예비 수단인 단파(HF) 통신과 초수평선(OTH) 레이더 성능을 높이고 전자전 부서를 지원하는 것이 목적이다.",
+   "keywords": [
+    "전리층",
+    "단파 통신",
+    "초수평선 레이더",
+    "전자전",
+    "해군연구청"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4662936/contracts-for-dec-2-2026/",
+   "brief": false,
+   "id": "20261203-19",
+   "date": "2026-12-03"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "정책 연구",
+   "title": "Contracts for Dec. 2, 2026 — RAND: Project AIR FORCE FFRDC Support",
+   "title_kr": "랜드연구소, 공군 정책연구센터 3억4,500만 달러 계약",
+   "summary": "공군이 랜드연구소에 연방출연연구센터인 '프로젝트 에어포스' 운영을 위한 최대 3억4,550만 달러 규모의 IDIQ 계약을 수의로 줬다. 2031년까지 공군성의 전략기획·정책·자원관리·작전 의사결정을 위한 독립 연구와 기술 자문을 맡는다.",
+   "keywords": [
+    "랜드연구소",
+    "Project AIR FORCE",
+    "FFRDC",
+    "공군 정책"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4662936/contracts-for-dec-2-2026/",
+   "brief": false,
+   "id": "20261203-20",
+   "date": "2026-12-03"
+  }
+ ]
+}

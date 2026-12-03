@@ -336,6 +336,30 @@
    "type": "region",
    "name": "영국",
    "rx": "영국|\\bUK\\b|Britain|British"
+  },
+  {
+   "id": "p-b52",
+   "type": "program",
+   "name": "B-52",
+   "rx": "B-52|스트래토포트리스|Stratofortress"
+  },
+  {
+   "id": "t-bmd",
+   "type": "tech",
+   "name": "미사일 방어",
+   "rx": "미사일 방어|요격|Arrow|애로|L-SAM|KAMD|ITW/AA"
+  },
+  {
+   "id": "t-sub",
+   "type": "tech",
+   "name": "잠수함",
+   "rx": "잠수함|submarine|버지니아급|Virginia-class"
+  },
+  {
+   "id": "r-au",
+   "type": "region",
+   "name": "호주·AUKUS",
+   "rx": "호주|Australia|AUKUS"
   }
  ]
 }
