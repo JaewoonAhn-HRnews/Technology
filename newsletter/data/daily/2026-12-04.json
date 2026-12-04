@@ -1,0 +1,453 @@
+{
+ "id": "2026-12-04",
+ "date": "2026-12-04",
+ "title": "국방·항공·우주 뉴스레터 2026.12.04",
+ "headline": "NATO 3.0, 유럽 자주국방 가속",
+ "key_theme": "미 전쟁부가 유럽이 방위를 주도하는 'NATO 3.0' 전환을 공식 평가했고, 노르웨이의 AW101 대잠헬기 선정과 블랙호크 유럽 공략 등 유럽 재무장 수요가 회전익 시장으로 이어졌음. 우주에서는 아마존의 뉴글렌 120회 추가 계약과 이스라엘의 상시 위성감시 추진 등 발사·감시 역량 선점 경쟁이 두드러짐.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "유럽 재무장이 만드는 수요",
+   "body": "NATO 3.0 기조로 유럽 각국의 국방비가 늘면서 대잠헬기·다목적 헬기 같은 실물 조달이 잇따르고 있음. 레오나르도와 블랙호크 진영이 선점에 나선 만큼, 수리온·FA-50의 유럽 진출에는 현지 생산과 정비 협력 같은 차별화가 필요함."
+  },
+  {
+   "sector": "우주",
+   "title": "발사 물량 선점과 공급 부족",
+   "body": "아마존이 뉴글렌 120회를 추가 확보하고 블랙스카이가 스타십을 검토하는 등 대형 발사체 물량을 장기 선점하는 흐름이 뚜렷함. 해외 발사에 의존하는 우주항공청·군 위성 사업은 발사 일정 확보 리스크를 더 일찍 관리해야 함."
+  },
+  {
+   "sector": "우주",
+   "title": "상시 감시로 가는 정찰위성",
+   "body": "이스라엘의 다중센서 상시감시 구상과 요크의 위성·발사 일괄 패키지는 '빨리, 자주 보는' 정찰 능력이 핵심 경쟁력이 됐음을 보여줌. 425 사업 이후 초소형 위성군 확충을 추진하는 한국에도 같은 방향의 과제임."
+  },
+  {
+   "sector": "국방",
+   "title": "드론 인력과 기지 정비 역량",
+   "body": "주방위군의 조종·정비 통합 무인기 특기 신설과 C-17 기지 내 3D 프린팅 부품 제작은 장비만큼 이를 운용·유지할 인력과 현장 역량이 중요하다는 점을 보여줌."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "회전익",
+   "title": "Norway Picks Leonardo AW101 For Ship-Based Anti-Sub Warfare Duty",
+   "title_kr": "노르웨이, 함정 탑재 대잠헬기로 레오나르도 AW101 선정",
+   "summary": "노르웨이가 영국에서 도입하는 신형 호위함에 실을 대잠전 헬기로 레오나르도의 AW101을 골랐다. 함정과 탑재 헬기를 같은 계열로 맞춰 북대서양 잠수함 감시 능력을 보강하려는 결정이다. 해상작전헬기 추가 확보와 수리온 해상형 파생을 검토하는 한국에도 유럽의 대잠헬기 선택 기준을 볼 수 있는 사례다.",
+   "keywords": [
+    "AW101",
+    "대잠전",
+    "노르웨이",
+    "레오나르도",
+    "함재헬기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Norway%20Picks%20Leonardo%20AW101%20For%20Ship-Based%20Anti-Sub%20Warfare%20Duty%22",
+   "brief": false,
+   "id": "20261204-1",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Podcast: Why So Many European Airlines Are At Risk Of Collapse",
+   "title_kr": "팟캐스트: 유럽 항공사 다수가 도산 위기에 놓인 이유",
+   "summary": "Aviation Week 기자들이 팟캐스트에서 유럽 항공사들이 연쇄 도산 위험에 놓인 배경을 짚는다. 비용 상승과 기단 수급 차질, 업계 재편 압력이 주요 논점으로 보인다. (헤드라인 기준)",
+   "keywords": [
+    "유럽 항공사",
+    "도산",
+    "항공사 재편",
+    "팟캐스트"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Podcast%3A%20Why%20So%20Many%20European%20Airlines%20Are%20At%20Risk%20Of%20Collapse%22",
+   "brief": true,
+   "id": "20261204-2",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "훈련기",
+   "title": "Indonesian Air Force Orders Pilatus PC-21",
+   "title_kr": "인도네시아 공군, 필라투스 PC-21 훈련기 발주",
+   "summary": "인도네시아 공군이 스위스 필라투스의 터보프롭 훈련기 PC-21을 주문했다. 인도네시아는 KAI의 KT-1B 기본훈련기와 T-50i 고등훈련기를 운용해 온 주요 고객이어서, 후속 훈련기 경쟁에서 한국 업체가 경쟁 기종에 밀렸을 가능성을 점검할 필요가 있다. (헤드라인 기준)",
+   "keywords": [
+    "PC-21",
+    "인도네시아",
+    "필라투스",
+    "KT-1",
+    "기본훈련기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Indonesian%20Air%20Force%20Orders%20Pilatus%20PC-21%22",
+   "brief": true,
+   "id": "20261204-3",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사 수급",
+   "title": "Amazon Commits To 120 Additional New Glenn Launches",
+   "title_kr": "아마존, 뉴글렌 발사 120회 추가 계약",
+   "summary": "아마존이 레오(옛 카이퍼) 위성군 배치를 위해 블루오리진 뉴글렌 로켓 발사를 120회 더 확보했다. 대형 위성군 사업자가 발사 물량을 장기간 선점하면서 다른 고객이 쓸 수 있는 발사 기회는 더 빠듯해질 수 있다. (헤드라인 기준)",
+   "keywords": [
+    "뉴글렌",
+    "아마존 레오",
+    "블루오리진",
+    "발사 계약",
+    "위성군"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Amazon%20Commits%20To%20120%20Additional%20New%20Glenn%20Launches%22",
+   "brief": true,
+   "id": "20261204-4",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공교통관제",
+   "title": "L3Harris, Transportation Secretary Duffy Disagree Over Ground Stop Probe",
+   "title_kr": "L3Harris와 더피 교통장관, 지상정지 사태 조사 놓고 이견",
+   "summary": "미국 공항 지상정지(ground stop) 사태의 원인 조사를 두고 항공관제 통신장비를 공급하는 L3Harris와 숀 더피 교통장관이 서로 다른 입장을 내놨다. 관제 인프라 현대화 사업의 책임 소재 논란으로 번질 수 있는 사안이다. (헤드라인 기준)",
+   "keywords": [
+    "L3Harris",
+    "FAA",
+    "지상정지",
+    "항공교통관제",
+    "더피"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22L3Harris%2C%20Transportation%20Secretary%20Duffy%20Disagree%20Over%20Ground%20Stop%20Probe%22",
+   "brief": true,
+   "id": "20261204-5",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "회전익 시장",
+   "title": "Debrief: Helicopter Alliance Bets On Europe’s Appetite For Black Hawks",
+   "title_kr": "디브리프: 헬기 제휴, 유럽의 블랙호크 수요에 승부",
+   "summary": "블랙호크 계열 헬기를 유럽에 공급하려는 업체 간 제휴가 재무장 중인 유럽 국가들의 다목적 헬기 수요를 겨냥하고 있다는 분석 기사다. 유럽 중형 헬기 시장에서 수리온 수출을 노리는 KAI에는 경쟁 구도가 더 치열해진다는 신호다. (헤드라인 기준)",
+   "keywords": [
+    "블랙호크",
+    "UH-60",
+    "유럽 헬기 시장",
+    "시코르스키",
+    "수리온"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Debrief%3A%20Helicopter%20Alliance%20Bets%20On%20Europe%E2%80%99s%20Appetite%20For%20Black%20Hawks%22",
+   "brief": true,
+   "id": "20261204-6",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공교통·인증",
+   "title": "Opinion: Why Certificate Holders Should Care About The FAA Designee Lawsuit",
+   "title_kr": "칼럼: FAA 위임 검사관 소송이 정비 인증 보유사에 중요한 이유",
+   "summary": "FAA의 위임 검사관(designee) 제도를 둘러싼 소송이 정비업체 등 인증 보유사의 감항 승인 절차에 어떤 영향을 줄 수 있는지 짚은 기고문이다. (헤드라인 기준)",
+   "keywords": [
+    "FAA",
+    "위임 검사관",
+    "인증",
+    "MRO",
+    "소송"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Opinion%3A%20Why%20Certificate%20Holders%20Should%20Care%20About%20The%20FAA%20Designee%20Lawsuit%22",
+   "brief": true,
+   "id": "20261204-7",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 개발",
+   "title": "Clean Aviation’s Final Call For Projects Supports Airbus NGSA Plans",
+   "title_kr": "EU 클린 에비에이션 마지막 과제 공모, 에어버스 차세대 단일통로기 지원",
+   "summary": "EU의 친환경 항공 연구사업인 클린 에비에이션이 마지막 과제 공모를 내면서 에어버스 차세대 단일통로기(NGSA) 개발 계획을 뒷받침하는 기술에 무게를 실었다. (헤드라인 기준)",
+   "keywords": [
+    "클린 에비에이션",
+    "에어버스",
+    "NGSA",
+    "차세대 단일통로기",
+    "EU"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Clean%20Aviation%E2%80%99s%20Final%20Call%20For%20Projects%20Supports%20Airbus%20NGSA%20Plans%22",
+   "brief": true,
+   "id": "20261204-8",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "York To Offer ‘ReadyNow’ Package Deal For Satellites, Launch Slots",
+   "title_kr": "요크, 위성과 발사 슬롯 묶은 'ReadyNow' 패키지 출시",
+   "summary": "위성 제조사 요크 스페이스 시스템스가 위성 버스와 발사 기회를 한데 묶어 빠르게 공급하는 'ReadyNow' 상품을 내놓는다. 군·정부 고객이 짧은 기간 안에 궤도 전력을 확보하도록 돕는 방식이다. (헤드라인 기준)",
+   "keywords": [
+    "요크 스페이스",
+    "위성 버스",
+    "발사 슬롯",
+    "신속 배치"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22York%20To%20Offer%20%E2%80%98ReadyNow%E2%80%99%20Package%20Deal%20For%20Satellites%2C%20Launch%20Slots%22",
+   "brief": true,
+   "id": "20261204-9",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "정찰위성",
+   "title": "Israel Seeks Multisensor Persistent Satellite Coverage",
+   "title_kr": "이스라엘, 다중센서 상시 위성 감시망 추진",
+   "summary": "이스라엘이 여러 종류의 센서를 결합해 관심 지역을 끊김 없이 지켜보는 위성 감시 체계를 확보하려 한다. 425 사업 정찰위성과 초소형 위성군을 묶어 재방문 주기를 줄이려는 한국 군의 구상과 방향이 같다. (헤드라인 기준)",
+   "keywords": [
+    "이스라엘",
+    "정찰위성",
+    "다중센서",
+    "상시 감시",
+    "425 사업"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Israel%20Seeks%20Multisensor%20Persistent%20Satellite%20Coverage%22",
+   "brief": true,
+   "id": "20261204-10",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "BlackSky Eyes Starship For Future Imaging Satellite",
+   "title_kr": "블랙스카이, 차세대 영상위성 발사에 스타십 검토",
+   "summary": "상업 영상위성 업체 블랙스카이가 향후 위성 발사 수단으로 스페이스X 스타십을 고려하고 있다. 초대형 발사체의 낮은 단가가 영상위성 설계 크기와 배치 전략에 영향을 주기 시작했다는 의미다. (헤드라인 기준)",
+   "keywords": [
+    "블랙스카이",
+    "스타십",
+    "영상위성",
+    "스페이스X"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22BlackSky%20Eyes%20Starship%20For%20Future%20Imaging%20Satellite%22",
+   "brief": true,
+   "id": "20261204-11",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Debrief: Kepler Heralds Rise Of Multifunctional Constellation",
+   "title_kr": "디브리프: 케플러가 보여준 다기능 위성군의 부상",
+   "summary": "캐나다 케플러 커뮤니케이션즈 사례를 통해 통신 중계와 관측 등 여러 임무를 한 위성군에 싣는 다기능 군집 설계가 늘고 있음을 분석한 기사다. (헤드라인 기준)",
+   "keywords": [
+    "케플러",
+    "다기능 위성군",
+    "광통신 중계",
+    "위성군"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Debrief%3A%20Kepler%20Heralds%20Rise%20Of%20Multifunctional%20Constellation%22",
+   "brief": true,
+   "id": "20261204-12",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "NATO",
+   "title": "DOW Leader Says NATO 3.0 Moving Forward, Credits American, European Leadership",
+   "title_kr": "콜비 차관 \"NATO 3.0 순항\"…유럽 자주국방 전환 평가",
+   "summary": "엘브리지 콜비 전쟁부 정책차관이 NATO 외교장관회의를 앞두고 유럽이 스스로 방위를 더 책임지는 'NATO 3.0' 전환이 빠르게 진행되고 있다고 평가했다. 뤼터 사무총장은 독일의 국방비 배증 계획을 모범으로 들며 국방비 목표 이행, 방산 증산, 우크라이나 지원, 회복력 강화를 과제로 제시했다. 동맹의 부담 분담 요구가 커지는 흐름은 한국의 방위비·전력증강 논의와 유럽 방산 수출 기회 모두에 영향을 준다.",
+   "keywords": [
+    "NATO 3.0",
+    "콜비",
+    "뤼터",
+    "국방비 3.5%",
+    "부담 분담"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4668091/dow-leader-says-nato-30-moving-forward-credits-american-european-leadership/",
+   "brief": false,
+   "id": "20261204-13",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "무인체계 인력",
+   "title": "Inaugural UAS Specialist Class Graduates",
+   "title_kr": "주방위군 첫 '전술 무인기 특기병' 과정 12명 수료",
+   "summary": "육군 주방위군이 무인기 조종과 정비 특기를 하나로 합친 새 특기 '전술 UAS 특기병'의 첫 전환 과정을 7주 만에 마쳤다. 펜실베이니아·위스콘신 병사 12명이 수료했고 다음 기수는 1월에 시작해 정원을 24명 이상으로 늘릴 계획이다. 드론작전사령부를 중심으로 드론 전문 인력을 키우는 한국 군도 조종·정비 통합 특기 모델을 참고할 만하다.",
+   "keywords": [
+    "전술 UAS 특기병",
+    "주방위군",
+    "드론 교육",
+    "무인기 정비"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4668139/inaugural-uas-specialist-class-graduates/",
+   "brief": false,
+   "id": "20261204-14",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "Fabrication Flight Keeps 62nd Airlift Wing Mission Ready",
+   "title_kr": "제62공수비행단 제작반, C-17 구조 정비로 가동률 유지",
+   "summary": "맥코드 기지 제62정비대대 제작반이 금속가공·판금·비파괴검사 세 공방을 운영하며 C-17 수송기의 구조 부품을 자체 수리·제작하고 있다. 단종 부품은 적합성 판정 후 3D 프린팅으로 만들기도 해 외부 수리로 인한 장기 지상대기를 줄인다.",
+   "keywords": [
+    "C-17",
+    "비파괴검사",
+    "3D 프린팅",
+    "기지 정비"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4668075/fabrication-flight-keeps-62nd-airlift-wing-mission-ready/",
+   "brief": false,
+   "id": "20261204-15",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "잠수함",
+   "title": "Contracts for Dec. 3, 2026 — Lockheed Martin: Integrated Submarine Imaging Systems",
+   "title_kr": "록히드마틴, 잠수함 통합영상체계 3,100만 달러 수주",
+   "summary": "해군이 록히드마틴에 신조 및 운용 중인 잠수함에 들어가는 통합 잠수함 영상체계 생산을 위한 약 3,110만 달러 납품명령을 줬다. 작업은 2033년 8월까지 버지니아주 머내서스에서 진행된다.",
+   "keywords": [
+    "록히드마틴",
+    "잠수함 영상체계",
+    "광전자 마스트",
+    "미 해군"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026/",
+   "brief": false,
+   "id": "20261204-16",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "전투기 유지",
+   "title": "Contracts for Dec. 3, 2026 — Lockheed Martin: F-35 Illustrated Parts Breakdown Increment II",
+   "title_kr": "록히드마틴, F-35 부품도해·작동원리 자료 2단계 1,050만 달러",
+   "summary": "F-35 정비용 웹 기반 부품도해 열람기와 열관리·냉각·연료 계통 기술자료를 만드는 2단계 작업에 약 1,050만 달러가 추가됐다. 미 3군과 공동개발 참여국 자금이 함께 들어갔다. F-35A를 운용하는 한국 공군의 정비 기술자료 체계에도 반영될 수 있는 개선이다.",
+   "keywords": [
+    "F-35",
+    "기술교범",
+    "열관리 시스템",
+    "정비 데이터"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026/",
+   "brief": false,
+   "id": "20261204-17",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "초계기 정비",
+   "title": "Contracts for Dec. 3, 2026 — Honeywell: P-8 Poseidon APU Spare Parts",
+   "title_kr": "하니웰, P-8 포세이돈 보조동력장치 부품 1,270만 달러",
+   "summary": "국방군수국이 하니웰에 P-8 해상초계기 가스터빈 보조동력장치 예비부품을 최대 약 1,270만 달러에 수의 발주했다. 납품은 2028년 12월까지다. P-8A를 도입한 한국 해군의 후속 군수지원 비용과 직결되는 품목이다.",
+   "keywords": [
+    "P-8",
+    "포세이돈",
+    "하니웰",
+    "APU",
+    "예비부품"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026/",
+   "brief": false,
+   "id": "20261204-18",
+   "date": "2026-12-04"
+  },
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "조종사 장비",
+   "title": "Contracts for Dec. 3, 2026 — Vinyl Technology: 22P Advanced Technology Anti-G Suits",
+   "title_kr": "바이닐 테크놀로지, 공군 22P 내중력복 1,730만 달러 옵션",
+   "summary": "국방군수국이 공군용 22P 첨단 내중력복(anti-G suit) 공급 계약의 두 번째 옵션을 약 1,730만 달러에 행사했다. 고기동 전투기 조종사의 중력가속도 의식상실을 막는 장비로, 주문 기간은 2027년 12월까지다.",
+   "keywords": [
+    "내중력복",
+    "조종사 장비",
+    "미 공군",
+    "국방군수국"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026/",
+   "brief": false,
+   "id": "20261204-19",
+   "date": "2026-12-04"
+  }
+ ]
+}

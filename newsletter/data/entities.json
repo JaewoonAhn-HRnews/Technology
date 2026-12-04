@@ -360,6 +360,36 @@
    "type": "region",
    "name": "호주·AUKUS",
    "rx": "호주|Australia|AUKUS"
+  },
+  {
+   "id": "p-newglenn",
+   "type": "program",
+   "name": "뉴글렌",
+   "rx": "New Glenn|뉴글렌"
+  },
+  {
+   "id": "o-blueorigin",
+   "type": "org",
+   "name": "블루오리진",
+   "rx": "Blue Origin|블루오리진|New Glenn|뉴글렌"
+  },
+  {
+   "id": "o-lockheed",
+   "type": "org",
+   "name": "록히드마틴",
+   "rx": "Lockheed|록히드"
+  },
+  {
+   "id": "p-p8",
+   "type": "program",
+   "name": "P-8 포세이돈",
+   "rx": "P-8|포세이돈|Poseidon"
+  },
+  {
+   "id": "o-nato",
+   "type": "org",
+   "name": "NATO",
+   "rx": "NATO|나토"
   }
  ]
 }
