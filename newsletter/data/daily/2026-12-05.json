@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-05",
+ "date": "2026-12-05",
+ "title": "국방·항공·우주 뉴스레터 2026.12.05",
+ "headline": "트럼프, 레이건 포럼서 방산 증산 강조",
+ "key_theme": "레이건 국방포럼 개막 연설에서 트럼프 대통령이 대이란 작전 성과와 함께 조선소·희토류·반도체 등 방산 기반 확충과 동맹국 무기 판매 확대를 예고했음. 현장에서는 기지 대드론 경계 훈련, 육군의 탐색기 대역 가상화 소프트웨어 대형 계약 등 무인기 위협과 소프트웨어 중심 무기체계 대응이 이어졌음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "미국 방산 증산 뒤의 수출 개방",
+   "body": "미국은 자국 비축분을 먼저 채운 뒤 동맹국 판매를 늘리겠다는 순서를 분명히 했음. 탄약·유도무기 공급이 당분간 미국 우선으로 돌아갈 수 있어, 한국은 국산 대체와 함께 미국 공급망에 참여하는 협력 생산 기회를 함께 살펴야 함."
+  },
+  {
+   "sector": "국방",
+   "title": "기지 방호의 기본이 된 대드론",
+   "body": "전투비행단이 경계 인력뿐 아니라 전 장병을 감시 눈으로 삼는 대드론 보고 체계를 훈련하는 것은 소형 드론이 일상적 위협이 됐다는 뜻임. 장비 도입만큼 탐지·보고 절차와 인식 교육이 함께 가야 함."
+  },
+  {
+   "sector": "국방",
+   "title": "소프트웨어 구독으로 사는 무기 성능",
+   "body": "미 육군이 유도무기 탐색기의 대역폭 가상화 기술을 5년간 2억 5,600만 달러 규모 소프트웨어 구독으로 확보하는 것은 하드웨어 교체 없이 성능을 올리는 방식이 확산됨을 보여줌. 국내 유도무기 사업도 소프트웨어 업그레이드 경로를 계약 단계에서 설계할 필요가 있음."
+  }
+ ],
+ "sources": ["미 전쟁부(war.gov)"],
+ "articles": [
+  {
+   "id": "20261205-1",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": ["국방"],
+   "topic_kr": "정책·예산",
+   "title": "Trump Highlights Military Successes During Defense Forum",
+   "title_kr": "트럼프, 레이건 국방포럼서 군 성과와 방산 기반 확충 강조",
+   "summary": "트럼프 대통령이 레이건 국방포럼 첫날 연설에서 호르무즈 해협 해상봉쇄와 미드나이트 해머·에픽 퓨리 작전 등 대이란 군사 작전을 핵심 성과로 꼽았다. 볼티모어 대형 조선소, 와이오밍 희토류 광산, 애리조나 반도체 공장 등 방산 기반 확충 사례를 들며 미국 비축을 채운 뒤 동맹국에도 무기 판매를 늘리겠다고 밝혔고, 의회에 역대 최대 규모의 국방예산 통과를 촉구했다. 미국 우선 공급 기조는 한국의 탄약·유도무기 조달 일정에도 영향을 줄 수 있다.",
+   "keywords": ["레이건 국방포럼", "이란", "호르무즈", "방산 기반", "국방예산", "무기 수출"],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4669438/trump-highlights-military-successes-during-defense-forum/",
+   "brief": false
+  },
+  {
+   "id": "20261205-2",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": ["국방", "항공"],
+   "topic_kr": "대드론",
+   "title": "173rd Fighter Wing Strengthens Defense Against Emerging Drone Threats",
+   "title_kr": "오리건 주방위군 173전투비행단, 기지 대드론 경계 훈련 강화",
+   "summary": "킹슬리 필드의 173전투비행단이 경계부대와 일반 장병을 대상으로 대드론(C-UAS) 훈련을 실시해 수상한 무인기의 탐지·식별·보고 절차를 익히게 했다. 탐지-인지-관찰-통보-설명의 앞 글자를 딴 'DRONE' 보고 요령을 보급하고, 상용 드론이 비행 작전과 민감 시설을 위협할 수 있다는 점에서 기지 전체가 참여하는 다층 방호를 강조했다.",
+   "keywords": ["대드론", "C-UAS", "기지 방호", "주방위군", "173전투비행단"],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4669042/173rd-fighter-wing-strengthens-defense-against-emerging-drone-threats/",
+   "brief": false
+  },
+  {
+   "id": "20261205-3",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방"],
+   "topic_kr": "유도무기 소프트웨어",
+   "title": "Contracts for Dec. 4, 2026 — CloudJuncxion: Seeker Bandwidth Virtualization Software",
+   "title_kr": "클라우드정션, 육군 탐색기 대역 가상화 소프트웨어 2억 5,600만 달러 계약",
+   "summary": "미 육군이 소기업 클라우드정션과 탐색기(seeker) 대역폭 가상화 소프트웨어 라이선스 구독에 대해 최대 약 2억 5,600만 달러 규모의 무기한 납품 계약을 맺었다. 단독 응찰로 체결됐으며 사용처와 예산은 주문별로 정해지고 2031년 12월까지 이어진다. 유도무기 탐색기 성능을 소프트웨어로 개선하는 방식이 확산되는 흐름으로 볼 수 있다.",
+   "keywords": ["탐색기", "소프트웨어 구독", "미 육군", "유도무기", "가상화"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4669283/contracts-for-dec-4-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261205-4",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방", "우주"],
+   "topic_kr": "미사일 방어",
+   "title": "Contracts for Dec. 4, 2026 — L3Harris Aerojet Rocketdyne Coleman Aerospace: MDA Program Office Support",
+   "title_kr": "L3해리스 콜먼 에어로스페이스, 미사일방어청 사업관리 지원 옵션 1,140만 달러",
+   "summary": "미사일방어청(MDA)이 L3해리스 에어로젯 로켓다인 자회사 콜먼 에어로스페이스와의 기존 계약에서 2027년 사업관리 지원 옵션을 약 1,140만 달러에 행사해 누적 계약액이 13억 1,500만 달러 수준이 됐다. 작업은 올랜도와 케이프커내버럴 우주군기지에서 이뤄지며, 콜먼은 미사일 방어 시험용 표적 발사체를 맡아 온 업체다.",
+   "keywords": ["미사일방어청", "L3해리스", "콜먼 에어로스페이스", "표적 발사체", "케이프커내버럴"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4669283/contracts-for-dec-4-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261205-5",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방"],
+   "topic_kr": "함정 정비",
+   "title": "Contracts for Dec. 4, 2026 — BAE Systems: USS John P. Murtha (LPD 26) Docking Availability",
+   "title_kr": "BAE 시스템스, 상륙함 존 P. 머사 정비 계약…옵션 포함 1억 3,300만 달러",
+   "summary": "미 해군이 BAE 시스템스 해양부문과 샌안토니오급 상륙함 존 P. 머사(LPD 26)의 2027회계연도 도킹 정비·현대화 계약을 맺었다. 초기 금액은 약 170만 달러지만 옵션을 모두 행사하면 약 1억 3,300만 달러에 이르며, 샌디에이고에서 2028년 8월까지 진행된다. 미 해군 함정 정비 적체가 이어지는 가운데 한국 조선사의 MRO 참여 기회와도 맞닿은 분야다.",
+   "keywords": ["함정 정비", "LPD 26", "BAE 시스템스", "미 해군", "MRO"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4669283/contracts-for-dec-4-2026/",
+   "brief": false
+  }
+ ]
+}
