@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-06",
+ "date": "2026-12-06",
+ "title": "국방·항공·우주 뉴스레터 2026.12.06",
+ "headline": "헤그세스 \"돕는 동맹만 돕는다\"",
+ "key_theme": "레이건 국방포럼 이틀째 헤그세스 장관이 동맹의 GDP 5% 국방비 분담, 서반구 우선, 제1도련선 거부 전략, 방산 기반 재건을 묶어 미 전쟁부의 우선순위를 정리했음. 같은 날 인도태평양 담당 차관보의 일본 방문 계획이 공개되며 아시아 동맹 조율이 이어졌음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "한국 국방비 3.5% 약속이 동맹 평가 잣대로",
+   "body": "헤그세스 장관은 한국이 대북 방어의 1차 책임을 지고 핵심 군사력에 GDP 3.5%를 쓰기로 한 점을 모범 사례로 꼽았음. 주한미군 태세 조정과 맞물려 한국의 자체 전력 증강, 특히 KF-21 양산과 감시정찰·미사일 방어 투자가 동맹 기여도로 평가받는 구도가 굳어지고 있음."
+  },
+  {
+   "sector": "국방",
+   "title": "제1도련선 '거부 방어'와 동맹 분업",
+   "body": "미국은 중국에 대해 힘의 균형 유지를 목표로 하는 거부 전략을 내세우며 호주의 AUKUS 잠수함, 필리핀 기지 접근권, 일본과의 고위급 협의를 하나의 방어선으로 엮고 있음. 한국도 이 분업 구조 안에서 해상·항공 전력의 역할을 어떻게 설정할지 요구받을 가능성이 큼."
+  },
+  {
+   "sector": "국방",
+   "title": "방산 기반을 '전략의 네 번째 기둥'으로",
+   "body": "전략자본국(OSC), 탄약 가속 위원회, 자율체계 보급 사업(Project Agincourt) 등 산업 기반 강화 수단이 국방전략의 핵심 축으로 격상됐음. 미국 내 생산 확대 과정에서 한국 방산업체가 부품·탄약·함정 MRO 공급망에 참여할 여지가 커질 수 있음."
+  }
+ ],
+ "sources": [
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "id": "20261206-1",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "정책·예산",
+   "title": "At Defense Forum, Hegseth Outlines War Department Initiatives",
+   "title_kr": "헤그세스 장관, 레이건 국방포럼서 전쟁부 핵심 과제 제시",
+   "summary": "헤그세스 전쟁부 장관이 레이건 국방포럼 연설에서 동맹국의 GDP 5%(핵심 전력 3.5%) 국방비 기준, 남부 국경 합동임무부대와 마약 카르텔 대응 작전, 파나마 운하 접근권 확보 등 서반구 우선 정책을 성과로 내세웠다. 인도태평양에서는 제1도련선 중심의 거부 전략을 강조하며 AUKUS·필리핀 협력을 언급했고, 전략자본국·탄약 가속 위원회·자율체계 보급 사업 'Project Agincourt'로 방산 기반을 재건하겠다며 1.5조 달러 예산 처리를 의회에 촉구했다. 한국에 대해서는 대북 방어를 주도하고 3.5% 국방비를 약속했다고 평가해, 한미 동맹 태세 조정 논의가 이어질 전망이다.",
+   "keywords": [
+    "헤그세스",
+    "레이건 국방포럼",
+    "동맹 분담",
+    "제1도련선",
+    "방산 기반",
+    "한미동맹"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/",
+   "brief": false
+  },
+  {
+   "id": "20261206-2",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "보도자료",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "동맹·외교",
+   "title": "Assistant Secretary of War for Indo-Pacific Security Affairs John Noh to Travel to Japan",
+   "title_kr": "존 노 인도태평양 안보 담당 차관보, 일본 방문 예정",
+   "summary": "존 노 전쟁부 인도태평양 안보 담당 차관보가 이번 주 도쿄를 찾아 일본 정부 고위 인사들과 주요 국방 현안을 협의한다. 미일 동맹 강화와 태평양 지역의 힘을 통한 평화 유지가 방문 목적으로 제시됐다. 제1도련선 방어를 위한 동맹 분업 논의의 연장선으로, 한미 간 후속 협의 여부도 지켜볼 만하다.",
+   "keywords": [
+    "존 노",
+    "인도태평양",
+    "미일동맹",
+    "일본",
+    "차관보"
+   ],
+   "url": "https://www.war.gov/News/Advisories/Advisory/Article/4669553/assistant-secretary-of-war-for-indo-pacific-security-affairs-john-noh-to-travel/",
+   "brief": false
+  }
+ ]
+}

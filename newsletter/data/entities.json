@@ -390,6 +390,18 @@
    "type": "org",
    "name": "NATO",
    "rx": "NATO|나토"
+  },
+  {
+   "id": "r-latam",
+   "type": "region",
+   "name": "중남미",
+   "rx": "중남미|서반구|베네수엘라|Venezuela|파나마|Panama|카르텔|Cartel"
+  },
+  {
+   "id": "t-dib",
+   "type": "tech",
+   "name": "방산 기반·증산",
+   "rx": "방산 기반|산업 기반|industrial base|조선소|shipyard|탄약 가속|증산"
   }
  ]
 }
