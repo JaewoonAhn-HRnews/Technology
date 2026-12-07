@@ -1,0 +1,259 @@
+{
+ "id": "2026-12-07",
+ "date": "2026-12-07",
+ "title": "국방·항공·우주 뉴스레터 2026.12.07",
+ "headline": "이란 인근 F-16, 아군 오인 사격에 추락",
+ "key_theme": "중부사령부가 이란 인근 F-16 추락 원인을 아군 사격으로 확인하며 복잡한 작전 환경의 교전 통제 문제가 부각됐음. 중국의 우주무기 시험과 주하이 에어쇼 예고, 유럽 회전익 시장의 자율화 경쟁, 차세대 엔진 정비 확장이 함께 다뤄졌음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "오인 사격이 드러낸 피아식별의 무게",
+   "body": "분쟁 지역에서 다국적·다종 전력이 겹치는 상황에선 아군 피격 위험이 실전 손실로 이어짐. IFF 모드5 전환과 데이터링크 통합을 추진 중인 한국 공군도 한미 연합작전에서 교전 승인 절차와 식별 체계를 함께 점검할 필요가 있음."
+  },
+  {
+   "sector": "우주",
+   "title": "중국 대우주 능력, 한국 위성 생존성 과제로",
+   "body": "미국이 중국의 우주무기 시험을 군사력 증강의 지표로 공개 거론하면서 궤도 위 위협이 현실화하고 있음. 425 사업과 초소형군집위성으로 정찰위성을 늘리는 한국은 우주 상황인식, 위성 기동·분산 배치 같은 생존성 대책을 우주항공청·공군 차원에서 서둘러야 함."
+  },
+  {
+   "sector": "항공",
+   "title": "회전익 시장: 에어버스 우위 속 자율화 경쟁",
+   "body": "에어버스 헬리콥터스가 유럽 전시회 수주를 휩쓸고 레오나르도는 자율 비행 실험을 확대하는 등 회전익 경쟁의 축이 판매와 자율화 기술로 나뉘고 있음. 수리온·LAH 수출과 유무인 복합 개발을 병행하는 KAI는 자율 기능을 차별화 요소로 삼아야 할 시점임."
+  }
+ ],
+ "sources": [
+  "Aviation Week"
+ ],
+ "articles": [
+  {
+   "id": "20261207-1",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "항공안전",
+   "title": "Friendly Fire Caused U.S. Air Force F-16 Crash Near Iran: Centcom",
+   "title_kr": "중부사령부 \"이란 인근 F-16 추락은 아군 오인 사격 때문\"",
+   "summary": "12월 4일 이란 인근에서 추락한 미 공군 F-16은 적의 공격이 아니라 아군 사격에 맞아 격추된 것으로 미 중부사령부가 밝혔음. 밀집된 방공망과 다수 전력이 함께 움직이는 작전 환경에서 피아식별·교전 통제의 허점이 드러난 사례임. KF-16을 운용하고 피아식별장비(IFF) 모드5 전환을 진행 중인 한국 공군에도 연합작전 시 교전 절차 점검의 필요성을 보여줌.",
+   "keywords": [
+    "F-16",
+    "오인 사격",
+    "중부사령부",
+    "이란",
+    "피아식별"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Friendly%20Fire%20Caused%20U.S.%20Air%20Force%20F-16%20Crash%20Near%20Iran%3A%20Centcom%22",
+   "brief": false
+  },
+  {
+   "id": "20261207-2",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "회전익 시장",
+   "title": "Airbus Helicopters Dominates Order Book At European Rotors Show",
+   "title_kr": "에어버스 헬리콥터스, 유러피언 로터스 전시회 수주 독식",
+   "summary": "유럽 최대 회전익 전시회인 유러피언 로터스에서 에어버스 헬리콥터스가 발표된 주문 대부분을 가져간 것으로 보도됐음. 민수 헬기 시장에서 에어버스의 우위가 다시 확인된 셈임. 에어버스는 KAI와 LAH·LCH(H155 기반)를 공동 개발한 협력사여서 한국형 민수헬기의 해외 판로 경쟁 구도와도 맞닿아 있음. (헤드라인 기준)",
+   "keywords": [
+    "에어버스 헬리콥터스",
+    "유러피언 로터스",
+    "헬기 수주",
+    "민수 헬기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Airbus%20Helicopters%20Dominates%20Order%20Book%20At%20European%20Rotors%20Show%22",
+   "brief": true
+  },
+  {
+   "id": "20261207-3",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "자율 회전익",
+   "title": "Leonardo Pushes Rotorcraft Autonomy Beyond Proteus With Flying Lab",
+   "title_kr": "레오나르도, 프로테우스 이후 '비행 실험기'로 회전익 자율화 확대",
+   "summary": "레오나르도가 영국 해군용 무인 헬기 실증기 프로테우스에 이어 별도의 비행 실험 플랫폼을 활용해 회전익 자율비행 기술을 넓혀가고 있다는 소식임. 유인 헬기에 자율 기능을 단계적으로 입히는 접근으로 보임. 수리온·LAH에 유무인 복합(MUM-T)과 자율 기능을 추가하려는 KAI의 계획과 비교해 볼 만한 사례임. (헤드라인 기준)",
+   "keywords": [
+    "레오나르도",
+    "프로테우스",
+    "자율비행",
+    "회전익",
+    "유무인 복합"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Leonardo%20Pushes%20Rotorcraft%20Autonomy%20Beyond%20Proteus%20With%20Flying%20Lab%22",
+   "brief": true
+  },
+  {
+   "id": "20261207-4",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "정찰위성",
+   "title": "Synspective Plans SAR Data Crunching On Orbital Compute Satellites",
+   "title_kr": "일본 신스펙티브, 궤도상 컴퓨팅 위성으로 SAR 데이터 처리 추진",
+   "summary": "일본 소형 SAR 위성 업체 신스펙티브가 영상 데이터를 지상으로 내려보내기 전에 궤도 위 연산 위성에서 처리하는 구상을 내놨음. 내려받는 데이터량을 줄이고 정보 제공 시간을 앞당기려는 시도로 풀이됨. 초소형 SAR 위성군을 구축 중인 한국(425 사업 후속, 초소형군집위성)도 궤도상 처리로 적시성을 높이는 방안을 검토할 만함. (헤드라인 기준)",
+   "keywords": [
+    "신스펙티브",
+    "SAR",
+    "궤도상 컴퓨팅",
+    "소형위성",
+    "일본"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Synspective%20Plans%20SAR%20Data%20Crunching%20On%20Orbital%20Compute%20Satellites%22",
+   "brief": true
+  },
+  {
+   "id": "20261207-5",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "무인기 동향",
+   "title": "China Teases Uncrewed, Rotary-Wing Developments Ahead Of Zhuhai",
+   "title_kr": "중국, 주하이 에어쇼 앞두고 무인기·회전익 신기종 예고",
+   "summary": "중국이 주하이 에어쇼를 앞두고 무인기와 헬기 분야의 새 개발 성과를 미리 흘리고 있다는 소식임. 전시회를 통해 무인 전력과 회전익 기술 진전을 대외에 과시하려는 의도로 읽힘. (헤드라인 기준)",
+   "keywords": [
+    "중국",
+    "주하이 에어쇼",
+    "무인기",
+    "회전익"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22China%20Teases%20Uncrewed%2C%20Rotary-Wing%20Developments%20Ahead%20Of%20Zhuhai%22",
+   "brief": true
+  },
+  {
+   "id": "20261207-6",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "우주 안보",
+   "title": "China’s Space Weapon Test Highlights Military Build-Up: U.S. Officials",
+   "title_kr": "미 당국자 \"중국 우주무기 시험, 군사력 증강 보여줘\"",
+   "summary": "미국 당국자들이 중국의 최근 우주무기 시험을 중국 군사력 증강의 상징적 사례로 지목했음. 위성 요격·근접 기동 등 대우주 능력이 미·중 경쟁의 핵심 영역으로 부상하고 있음을 보여줌. 정찰위성을 늘려가는 한국도 우주항공청·공군 우주작전 차원에서 우주 상황인식과 위성 생존성 대책이 시급해짐. (헤드라인 기준)",
+   "keywords": [
+    "중국",
+    "우주무기",
+    "대위성",
+    "우주 안보",
+    "미국"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22China%E2%80%99s%20Space%20Weapon%20Test%20Highlights%20Military%20Build-Up%3A%20U.S.%20Officials%22",
+   "brief": true
+  },
+  {
+   "id": "20261207-7",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "Podcast: Sanad’s Next Steps In Leap And GTF MRO",
+   "title_kr": "팟캐스트: 사나드의 LEAP·GTF 엔진 정비 확장 계획",
+   "summary": "아부다비 엔진 정비업체 사나드의 재무책임자이자 자산관리 담당 부사장이 출연해 차세대 협동체 엔진인 CFM LEAP과 P&W GTF 정비 사업의 다음 단계를 설명한 팟캐스트임. 신형 엔진의 정비 수요 급증 속에 중동 MRO 업체가 자산관리까지 사업을 넓히는 흐름을 보여줌. 한화에어로스페이스 등 엔진 부품·정비 사업을 키우는 한국 업체에도 참고가 됨.",
+   "keywords": [
+    "사나드",
+    "LEAP",
+    "GTF",
+    "엔진 MRO",
+    "아부다비"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Podcast%3A%20Sanad%E2%80%99s%20Next%20Steps%20In%20Leap%20And%20GTF%20MRO%22",
+   "brief": false
+  },
+  {
+   "id": "20261207-8",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "Satair To Expand Guangzhou Parts Footprint, Broadens Gameco Support",
+   "title_kr": "사테어, 광저우 부품 거점 확대·가메코 지원 범위 확장",
+   "summary": "에어버스 자회사인 부품 공급업체 사테어가 중국 광저우의 부품 거점을 키우고 현지 정비업체 가메코에 대한 지원을 넓힌다는 내용임. 중국 민항 정비 수요를 겨냥한 공급망 현지화 움직임으로 볼 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "사테어",
+    "가메코",
+    "광저우",
+    "부품 공급",
+    "중국"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Satair%20To%20Expand%20Guangzhou%20Parts%20Footprint%2C%20Broadens%20Gameco%20Support%22",
+   "brief": true
+  },
+  {
+   "id": "20261207-9",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "Australia’s MRO Industry Confronts Supply Chain And Workforce Strain",
+   "title_kr": "호주 MRO 산업, 공급망·인력난 이중고",
+   "summary": "호주 항공정비 업계가 부품 공급 지연과 숙련 인력 부족이라는 두 가지 압박에 직면해 있다는 분석 기사임. 세계 MRO 업계 공통 과제가 호주에서도 뚜렷하게 나타나고 있음. 정비 인력 양성이 과제인 한국 MRO 산업(KAEMS 등)과도 겹치는 문제임. (헤드라인 기준)",
+   "keywords": [
+    "호주",
+    "MRO",
+    "공급망",
+    "인력난"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Australia%E2%80%99s%20MRO%20Industry%20Confronts%20Supply%20Chain%20And%20Workforce%20Strain%22",
+   "brief": true
+  },
+  {
+   "id": "20261207-10",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공교통·인증",
+   "title": "ANAC Certifies Embraer’s Auto Takeoff System For E195-E2",
+   "title_kr": "브라질 ANAC, 엠브라에르 E195-E2 자동이륙 시스템 인증",
+   "summary": "브라질 항공당국 ANAC가 엠브라에르 E195-E2에 탑재되는 자동이륙 시스템을 인증했음. 착륙에 이어 이륙 단계까지 자동화가 상용 인증을 받은 것으로, 조종사 부담 경감과 단일 조종사 운항 논의에 힘을 실을 수 있는 진전임. (헤드라인 기준)",
+   "keywords": [
+    "엠브라에르",
+    "E195-E2",
+    "자동이륙",
+    "ANAC",
+    "인증"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22ANAC%20Certifies%20Embraer%E2%80%99s%20Auto%20Takeoff%20System%20For%20E195-E2%22",
+   "brief": true
+  },
+  {
+   "id": "20261207-11",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 시장",
+   "title": "Daily Memo: A Million More Turkeys",
+   "title_kr": "데일리 메모: '칠면조 100만 마리 더'",
+   "summary": "항공사 담당 기자의 짧은 칼럼으로, 제목은 추수감사절 연휴 전후 늘어난 항공 수요를 빗댄 표현으로 보임. 연말 성수기 여객 수요의 흐름을 짚은 글로 추정됨. (헤드라인 기준)",
+   "keywords": [
+    "데일리 메모",
+    "연휴 수요",
+    "항공 여객"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Daily%20Memo%3A%20A%20Million%20More%20Turkeys%22",
+   "brief": true
+  }
+ ]
+}

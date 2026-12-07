@@ -402,6 +402,18 @@
    "type": "tech",
    "name": "방산 기반·증산",
    "rx": "방산 기반|산업 기반|industrial base|조선소|shipyard|탄약 가속|증산"
+  },
+  {
+   "id": "t-counterspace",
+   "type": "tech",
+   "name": "대우주·우주안보",
+   "rx": "우주무기|대위성|대우주|우주 안보|counterspace|ASAT|space weapon"
+  },
+  {
+   "id": "o-embraer",
+   "type": "org",
+   "name": "엠브라에르",
+   "rx": "엠브라에르|Embraer|E195"
   }
  ]
 }
