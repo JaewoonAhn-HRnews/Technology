@@ -414,6 +414,24 @@
    "type": "org",
    "name": "엠브라에르",
    "rx": "엠브라에르|Embraer|E195"
+  },
+  {
+   "id": "o-shieldai",
+   "type": "org",
+   "name": "쉴드AI",
+   "rx": "Shield AI|쉴드AI|X-BAT|X-Bat"
+  },
+  {
+   "id": "p-starshield",
+   "type": "program",
+   "name": "스타실드",
+   "rx": "Starshield|스타실드"
+  },
+  {
+   "id": "o-cfm",
+   "type": "org",
+   "name": "CFM",
+   "rx": "\\bCFM\\b|LEAP-1|Leap-1|리프-1"
   }
  ]
 }

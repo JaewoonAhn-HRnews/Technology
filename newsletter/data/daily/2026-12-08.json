@@ -1,0 +1,304 @@
+{
+ "id": "2026-12-08",
+ "date": "2026-12-08",
+ "title": "국방·항공·우주 뉴스레터 2026.12.08",
+ "headline": "쉴드AI X-BAT 첫 비행 임박",
+ "key_theme": "활주로 없이 뜨는 자율 무인 전투기 X-BAT이 첫 비행을 앞두고, 미 해병대 MQ-9A에 AI 센서 키트가 붙는 등 무인·자율 전력의 실전화가 이어졌음. 민항에선 에어버스·보잉의 연말 인도 압박과 아시아·중국 중심의 엔진 정비 역량 확대가 두드러졌음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "무인 전력, 시제에서 실전 장비로",
+   "body": "X-BAT의 첫 비행 준비와 MQ-9A용 AI 센서 페이로드 주문은 자율 기능이 시험 단계를 넘어 실제 전력에 붙고 있음을 보여줌. KF-21과 짝을 이룰 무인 편대기를 개발 중인 KAI와 군은 활주로 독립 운용·AI 임무장비를 함께 고려한 요구 성능 정립이 필요함."
+  },
+  {
+   "sector": "우주",
+   "title": "상용 위성망 의존과 통신 주권",
+   "body": "스타실드 정책 논란은 군 통신을 민간 저궤도망에 맡길 때 통제권이 사업자에게 쏠릴 수 있음을 드러냄. 한국도 군 위성통신 체계를 확장하면서 상용망 활용과 독자 위성 확보의 비율을 우주항공청·국방부가 함께 설계해야 함."
+  },
+  {
+   "sector": "항공",
+   "title": "엔진 정비 역량, 아시아로 이동",
+   "body": "중국남방항공의 리프-1A 최상위 정비 라이선스 획득과 아시아 MRO 시장 성장 전망은 차세대 엔진 정비 거점이 아시아로 옮겨가고 있음을 보여줌. 완제기 인도 지연으로 기존 기체 운용이 길어지는 만큼 국내 MRO 업체에도 엔진 정비 라이선스 확보가 경쟁력의 관건임."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "id": "20261208-1",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "저궤도 위성통신",
+   "title": "Podcast: Starmind, Starshield And The LEO Satcom Showdown",
+   "title_kr": "팟캐스트: 스타마인드·스타실드와 저궤도 위성통신 경쟁",
+   "summary": "에비에이션위크 편집진이 궤도 데이터센터 구상이 얻고 있는 추진력과 해결해야 할 기술·경제적 과제를 짚었음. 아울러 스페이스X의 군용 위성망 스타실드 운용 정책이 각국 정부에 던진 통신 주권 문제를 논의함. 군 위성통신을 상용 저궤도망에 얼마나 기댈지 정해야 하는 한국도 우주항공청·국방부 차원에서 자국 통제권 확보 방안을 함께 따져볼 대목임.",
+   "keywords": [
+    "스타실드",
+    "저궤도 위성통신",
+    "궤도 데이터센터",
+    "스페이스X",
+    "통신 주권"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Podcast%3A%20Starmind%2C%20Starshield%20And%20The%20LEO%20Satcom%20Showdown%22",
+   "brief": false
+  },
+  {
+   "id": "20261208-2",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "무인 전투기",
+   "title": "Shield’s X-Bat Loaded On Launcher, Set for First Flight",
+   "title_kr": "쉴드AI X-BAT, 발사대 탑재 마치고 첫 비행 앞둬",
+   "summary": "쉴드AI가 개발 중인 수직이착륙형 자율 무인 전투기 X-BAT이 발사대에 올라 첫 비행 준비를 마친 것으로 전해짐. 활주로 없이 운용하는 AI 조종 무인기가 실제 비행 단계로 넘어가는 신호임. KAI가 KF-21과 연동할 무인 편대기를 개발하는 만큼 활주로 독립형 무인 전력의 진척을 눈여겨볼 만함. (헤드라인 기준)",
+   "keywords": [
+    "X-BAT",
+    "쉴드AI",
+    "자율 무인 전투기",
+    "수직이착륙",
+    "첫 비행"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Shield%E2%80%99s%20X-Bat%20Loaded%20On%20Launcher%2C%20Set%20for%20First%20Flight%22",
+   "brief": true
+  },
+  {
+   "id": "20261208-3",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공교통·인증",
+   "title": "U.S. Lawmakers Agree On ADS-B In Mandate",
+   "title_kr": "미 의회, ADS-B 인 장착 의무화에 합의",
+   "summary": "미국 의원들이 항공기가 주변 교통 정보를 직접 수신하는 ADS-B 인 장비 탑재를 의무화하는 데 뜻을 모았음. 공중 충돌 방지와 조종석 상황인식 강화를 겨냥한 조치로, 장비 개조 수요가 커질 전망임. (헤드라인 기준)",
+   "keywords": [
+    "ADS-B 인",
+    "항공안전",
+    "미 의회",
+    "의무화",
+    "항공전자"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22U.S.%20Lawmakers%20Agree%20On%20ADS-B%20In%20Mandate%22",
+   "brief": true
+  },
+  {
+   "id": "20261208-4",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "LTTS, Rolls-Royce Industrialize New Seal Segment Repair In Ireland",
+   "title_kr": "LTTS·롤스로이스, 아일랜드서 신규 실 세그먼트 수리 공정 양산화",
+   "summary": "인도 엔지니어링 기업 L&T 테크놀로지 서비스(LTTS)와 롤스로이스가 엔진 실 세그먼트 부품의 새 수리 공법을 아일랜드에서 본격 생산 공정으로 정착시켰음. 부품 교체 대신 수리로 정비 비용과 공급망 부담을 줄이려는 흐름의 일환임. (헤드라인 기준)",
+   "keywords": [
+    "롤스로이스",
+    "LTTS",
+    "부품 수리",
+    "아일랜드",
+    "엔진 정비"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22LTTS%2C%20Rolls-Royce%20Industrialize%20New%20Seal%20Segment%20Repair%20In%20Ireland%22",
+   "brief": true
+  },
+  {
+   "id": "20261208-5",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 시장",
+   "title": "Data: Airbus Must Make Record December Deliveries To Meet Annual Target",
+   "title_kr": "데이터: 에어버스, 연간 목표 달성하려면 12월 사상 최대 인도 필요",
+   "summary": "에어버스가 올해 인도 목표를 채우려면 12월 한 달에 역대 최다 수준의 항공기를 인도해야 한다는 분석임. 엔진·부품 공급 차질이 이어지며 연말 몰아치기 부담이 커졌음을 보여줌. (헤드라인 기준)",
+   "keywords": [
+    "에어버스",
+    "항공기 인도",
+    "연간 목표",
+    "공급망"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Data%3A%20Airbus%20Must%20Make%20Record%20December%20Deliveries%20To%20Meet%20Annual%20Target%22",
+   "brief": true
+  },
+  {
+   "id": "20261208-6",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 시장",
+   "title": "Daily Memo: Boeing Delivery Totals Mark Progress, Underscore Struggle Ahead",
+   "title_kr": "데일리 메모: 보잉 인도 실적, 회복세와 남은 난관 동시에 드러내",
+   "summary": "보잉의 최근 인도 실적은 생산 정상화가 진전되고 있음을 보여주지만 목표 수준까지는 여전히 갈 길이 멀다는 평가임. 생산률 상향과 품질 관리 사이의 균형이 과제로 남아 있음. (헤드라인 기준)",
+   "keywords": [
+    "보잉",
+    "항공기 인도",
+    "생산률",
+    "737 MAX"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Daily%20Memo%3A%20Boeing%20Delivery%20Totals%20Mark%20Progress%2C%20Underscore%20Struggle%20Ahead%22",
+   "brief": true
+  },
+  {
+   "id": "20261208-7",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "China Southern Gains Leap-1A MRO Premier License",
+   "title_kr": "중국남방항공, CFM 리프-1A 정비 '프리미어' 라이선스 획득",
+   "summary": "중국남방항공이 CFM의 리프(LEAP) 엔진 정비 최상위 라이선스를 받은 아홉 번째 업체가 됐음. 이로써 중국 내 리프-1A 엔진 오버홀 능력이 늘어나 A320neo 계열 정비 수요를 자국에서 더 많이 흡수할 수 있게 됨.",
+   "keywords": [
+    "중국남방항공",
+    "CFM",
+    "LEAP-1A",
+    "엔진 오버홀",
+    "라이선스"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22China%20Southern%20Gains%20Leap-1A%20MRO%20Premier%20License%22",
+   "brief": false
+  },
+  {
+   "id": "20261208-8",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "Omani, Egyptian Groups To Explore MRO Collaboration",
+   "title_kr": "오만·이집트 업체, MRO 협력 모색",
+   "summary": "오만과 이집트의 항공 정비 관련 기업들이 정비·수리 분야 협력 가능성을 검토하기로 했음. 중동·북아프리카 지역 정비 역량을 묶어 역내 수요를 흡수하려는 움직임으로 보임. (헤드라인 기준)",
+   "keywords": [
+    "오만",
+    "이집트",
+    "MRO 협력",
+    "중동"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Omani%2C%20Egyptian%20Groups%20To%20Explore%20MRO%20Collaboration%22",
+   "brief": true
+  },
+  {
+   "id": "20261208-9",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "Fleet Expansion To Drive Ample Growth In Asia’s MRO Market",
+   "title_kr": "기단 확대로 아시아 MRO 시장 큰 폭 성장 전망",
+   "summary": "아시아 항공사들의 기단 확대가 향후 지역 정비 시장의 성장을 이끌 것이라는 전망임. 신형기 도입과 운항 증가로 엔진·기체 정비 수요가 함께 늘어날 것으로 예상됨. KAI 자회사 KAEMS 등 국내 MRO 업체에는 역내 수요를 겨냥한 사업 확대 기회가 될 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "아시아",
+    "MRO 시장",
+    "기단 확대",
+    "시장 전망"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Fleet%20Expansion%20To%20Drive%20Ample%20Growth%20In%20Asia%E2%80%99s%20MRO%20Market%22",
+   "brief": true
+  },
+  {
+   "id": "20261208-10",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "무인기 동향",
+   "title": "Contracts for Dec. 7, 2026 — General Atomics: MQ-9A Smart Sensor Payload System A-Kits",
+   "title_kr": "제너럴아토믹스, 해병대 MQ-9A용 AI 센서 페이로드 키트 1,108만 달러 수주",
+   "summary": "미 해군항공시스템사령부가 제너럴아토믹스에 해병대 MQ-9A 리퍼용 '스마트 센서 페이로드 시스템'(SSPS) 15세트와 정비용 노트북·예비품을 주문했음. SSPS는 인공지능을 활용해 임무 능력을 높이고 운용 요원의 작업 부담을 덜어주는 하드웨어·소프트웨어 묶음임. 중고도 무인기에 AI 탑재 센서를 붙이는 흐름은 한국 군의 중고도 무인기 운용 개념에도 참고가 됨.",
+   "keywords": [
+    "MQ-9A",
+    "제너럴아토믹스",
+    "AI 센서",
+    "미 해병대",
+    "무인기"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4670356/contracts-for-dec-7-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261208-11",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "초계기 정비",
+   "title": "Contracts for Dec. 7, 2026 — Boeing: Canada P-8A Contractor Logistics Support",
+   "title_kr": "보잉, 캐나다 P-8A 전력화 지원 1,016만 달러 계약",
+   "summary": "보잉이 대외군사판매(FMS) 방식으로 캐나다가 도입하는 P-8A 초계기의 초기 전력화와 정비를 위한 계약자 군수지원을 맡게 됐음. 작업은 노바스코샤 그린우드와 브리티시컬럼비아 코목스 기지에서 이뤄짐. P-8A를 먼저 들여온 한국 해군에도 동맹국 운용·정비 지원 체계의 사례가 됨.",
+   "keywords": [
+    "P-8A",
+    "보잉",
+    "캐나다",
+    "FMS",
+    "군수지원"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4670356/contracts-for-dec-7-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261208-12",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "비행제어",
+   "title": "Contracts for Dec. 7, 2026 — Solution Engineering Associates: NAWCAD Flight Controls Support",
+   "title_kr": "SEA, 해군항공전센터 유·무인기 비행제어 지원 4,317만 달러 수주",
+   "summary": "소기업 솔루션엔지니어링어소시에이츠가 미 해군항공전센터 항공기부문(NAWCAD)의 비행제어·비행역학 프로그램을 지원하는 계약을 따냈음. 유인·무인 항공기 비행제어 시스템의 연구개발부터 시험, 배치, 유지까지 전 주기를 대상으로 하며 2031년까지 이어짐.",
+   "keywords": [
+    "비행제어",
+    "NAWCAD",
+    "무인기",
+    "미 해군",
+    "시험평가"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4670356/contracts-for-dec-7-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261208-13",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "훈련 지원",
+   "title": "Contracts for Dec. 7, 2026 — Saab: FoFTS-Next Training System Sustainment",
+   "title_kr": "사브, 미 해병대 쌍방 교전훈련체계 유지 2억 9,165만 달러 수주",
+   "summary": "사브 미국 법인이 미 해병대 차세대 쌍방 교전훈련체계(FoFTS-Next)의 전 수명주기 유지 계약을 맡았음. 군수지원, 훈련 행사 지원, 교관 양성, 소프트웨어 지원 등을 포함하며 캠프 펜들턴·르준·오키나와 등에서 2027~2031년 수행됨. 과학화 전투훈련 체계를 운영하는 한국 군에도 장기 유지 계약 모델로 참고할 만함.",
+   "keywords": [
+    "사브",
+    "FoFTS-Next",
+    "과학화 훈련",
+    "미 해병대",
+    "오키나와"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4670356/contracts-for-dec-7-2026/",
+   "brief": false
+  }
+ ]
+}
