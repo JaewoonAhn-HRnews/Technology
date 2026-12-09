@@ -432,6 +432,24 @@
    "type": "org",
    "name": "CFM",
    "rx": "\\bCFM\\b|LEAP-1|Leap-1|리프-1"
+  },
+  {
+   "id": "p-amca",
+   "type": "program",
+   "name": "AMCA",
+   "rx": "AMCA|BEML|Indian Stealth Fighter|인도 스텔스 전투기"
+  },
+  {
+   "id": "p-uh60",
+   "type": "program",
+   "name": "UH-60 블랙호크",
+   "rx": "UH-60|Black Hawk|블랙호크|RUC-60"
+  },
+  {
+   "id": "p-essm",
+   "type": "program",
+   "name": "ESSM",
+   "rx": "ESSM|Sea Sparrow|시스패로|Adaptable Deck Launcher|적응형 갑판 발사대"
   }
  ]
 }

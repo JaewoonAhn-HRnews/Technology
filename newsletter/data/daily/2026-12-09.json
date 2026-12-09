@@ -1,0 +1,427 @@
+{
+ "id": "2026-12-09",
+ "date": "2026-12-09",
+ "title": "국방·항공·우주 뉴스레터 2026.12.09",
+ "headline": "인도 AMCA 민간 컨소시엄 낙점",
+ "key_theme": "인도 스텔스 전투기 AMCA 제작이 민간 컨소시엄에 돌아가고 중국이 유·무인 겸용 전투기 개념을 내놓는 등 아시아 차세대 전투기 경쟁이 가열됐음. 미국에선 자율비행 블랙호크 시연과 FY27 국방예산 확대 논리가 나란히 나왔고, 민항에선 보잉의 연말 인도 압박과 MRO 전망 엇갈림이 두드러졌음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "아시아 차세대 전투기, 생산 구조와 유무인화 경쟁",
+   "body": "인도가 AMCA 제작을 민간 컨소시엄에 맡기고 중국이 유·무인 겸용 전투기 개념을 공개하면서, 경쟁의 축이 기체 성능뿐 아니라 생산 생태계와 무인화로 넓어지고 있음. KF-21 블록 업그레이드와 무인 편대기를 준비하는 KAI는 협력업체 분담 구조와 선택적 유인화 옵션을 함께 검토할 시점임."
+  },
+  {
+   "sector": "국방",
+   "title": "기존 헬기에 자율 키트를 얹는 저비용 무인화",
+   "body": "미 육군 RUC-60은 새 기체 없이 키트만으로 저고도 지형추종·착륙지 판별·가시권 밖 통제를 해냈음. 수리온·LAH 같은 국산 회전익에도 같은 접근을 적용하면 물자 보급·위험지역 임무용 무인 회전익 전력을 빠르게 확보할 수 있음."
+  },
+  {
+   "sector": "국방",
+   "title": "미 국방비, 확대 논리와 거품론의 충돌",
+   "body": "전쟁부는 FY27 예산이 물가 영향은 작고 중국 견제에 필수라 주장하는 반면, 업계 분석은 국방비 거품 가능성을 짚었음. 미국 예산 흐름은 드론·우주·탄약 분야 수출과 공급망 참여를 노리는 한국 방산업체의 중기 수요 전망에 직접적 변수임."
+  },
+  {
+   "sector": "항공",
+   "title": "연말 인도 압박과 갈라지는 MRO 전망",
+   "body": "보잉의 11월 인도 둔화로 양대 제조사가 모두 연말 목표에 쫓기는 가운데, MRO 업계와 투자자의 전망도 시점에 따라 갈리고 있음. 신기체 공급 지연이 길어질수록 기존 기체 정비 수요가 이어지므로 국내 MRO 업체에는 당분간 기회 요인임."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "id": "20261209-1",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "전투기 개발",
+   "title": "BEML Confirms Indian Stealth Fighter Win",
+   "title_kr": "BEML, 인도 스텔스 전투기 개발사업 수주 확인",
+   "summary": "바라트포지가 이끄는 산업 컨소시엄의 일원인 BEML이 인도 공군용 첫 자국 설계 스텔스 전투기(AMCA) 제작 사업자로 선정됐다고 밝혔음. 국영 HAL이 아닌 민간 중심 컨소시엄이 5세대 전투기 생산을 맡게 됐다는 점에서 인도 방산 구조 변화의 신호로 읽힘. KF-21 이후 차세대·스텔스화 단계를 준비하는 KAI와 한국 정부에도 민간 컨소시엄 방식의 생산 분담 모델은 참고할 만한 사례임.",
+   "keywords": [
+    "AMCA",
+    "BEML",
+    "바라트포지",
+    "인도 공군",
+    "스텔스 전투기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22BEML%20Confirms%20Indian%20Stealth%20Fighter%20Win%22",
+   "brief": false
+  },
+  {
+   "id": "20261209-2",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사체",
+   "title": "SpaceX Targets First Starship Flight From KSC In January: Musk",
+   "title_kr": "머스크 \"스타십, 1월 케네디우주센터서 첫 발사 목표\"",
+   "summary": "일론 머스크가 스타십의 첫 케네디우주센터(KSC) 발사를 내년 1월로 잡고 있다고 밝힌 것으로 전해짐. 텍사스 스타베이스에 이어 플로리다 발사 거점이 열리면 스타십의 발사 빈도와 임무 범위가 크게 넓어질 전망임. (헤드라인 기준)",
+   "keywords": [
+    "스타십",
+    "스페이스X",
+    "케네디우주센터",
+    "플로리다",
+    "발사 거점"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22SpaceX%20Targets%20First%20Starship%20Flight%20From%20KSC%20In%20January%3A%20Musk%22",
+   "brief": true
+  },
+  {
+   "id": "20261209-3",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "유무인 복합",
+   "title": "China Unveils Fighter Concept For Crewed, Uncrewed Operations",
+   "title_kr": "중국, 유인·무인 겸용 전투기 개념 공개",
+   "summary": "중국이 조종사 탑승과 무인 운용을 모두 염두에 둔 전투기 개념을 공개한 것으로 전해짐. 한 기체로 유·무인 임무를 오가는 선택적 유인화 설계가 차세대 전투기 경쟁의 새 축으로 떠오르는 흐름임. KF-21과 무인 편대기를 결합하는 한국형 유무인 복합체계 구상도 이런 주변국 동향을 반영해 진화할 필요가 있음. (헤드라인 기준)",
+   "keywords": [
+    "중국",
+    "선택적 유인화",
+    "유무인 복합",
+    "차세대 전투기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22China%20Unveils%20Fighter%20Concept%20For%20Crewed%2C%20Uncrewed%20Operations%22",
+   "brief": true
+  },
+  {
+   "id": "20261209-4",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Ongoing High Oil Costs And Geopolitical Shocks Impact Airline Profits",
+   "title_kr": "고유가와 지정학적 충격, 항공사 수익성 압박 지속",
+   "summary": "높은 유가가 이어지고 지정학적 충격이 겹치면서 항공사들의 이익이 줄고 있다는 분석임. 연료비 비중이 큰 항공사 비용 구조상 신형 고효율 기체 도입과 노선 조정 압박이 커질 것으로 보임. (헤드라인 기준)",
+   "keywords": [
+    "항공사 수익",
+    "유가",
+    "지정학 리스크",
+    "연료비"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Ongoing%20High%20Oil%20Costs%20And%20Geopolitical%20Shocks%20Impact%20Airline%20Profits%22",
+   "brief": true
+  },
+  {
+   "id": "20261209-5",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "정책·예산",
+   "title": "Debrief: A Defense Spending Bubble Set To Burst?",
+   "title_kr": "디브리프: 국방비 거품, 꺼질 때가 왔나",
+   "summary": "급증한 국방 예산이 지속 가능한지, 혹은 조정 국면을 맞을지를 짚는 AWIN 분석 칼럼임. 같은 날 미 전쟁부가 FY27 예산 확대를 강하게 옹호하는 보고서를 낸 것과 대비되는 시각으로, 방산업계의 중기 수요 전망에 변수가 될 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "국방 예산",
+    "방산 시장",
+    "FY27",
+    "예산 전망"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Debrief%3A%20A%20Defense%20Spending%20Bubble%20Set%20To%20Burst%3F%22",
+   "brief": true
+  },
+  {
+   "id": "20261209-6",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 시장",
+   "title": "Data: Forecasting The Top 10 Bizav Aircraft To Be Delivered Through 2036",
+   "title_kr": "데이터: 2036년까지 인도량 상위 10개 비즈니스 제트 전망",
+   "summary": "에비에이션위크 데이터팀이 향후 10년간 가장 많이 인도될 비즈니스 항공기 10종을 예측했음. 대형 장거리 기종과 중형 제트의 수요 구도가 어떻게 바뀔지 가늠할 수 있는 자료임. (헤드라인 기준)",
+   "keywords": [
+    "비즈니스 항공",
+    "인도 전망",
+    "비즈니스 제트",
+    "2036"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Data%3A%20Forecasting%20The%20Top%2010%20Bizav%20Aircraft%20To%20Be%20Delivered%20Through%202036%22",
+   "brief": true
+  },
+  {
+   "id": "20261209-7",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "화물 비행선",
+   "title": "Startup Trident Plots Path To Hybrid Cargo Airships",
+   "title_kr": "스타트업 트라이던트, 하이브리드 화물 비행선 개발 로드맵 제시",
+   "summary": "트라이던트 에어십스가 보잉 767급 화물을 실을 수 있는 하이브리드 화물 비행선을 목표로, 우선 한 농산물 수입업체를 위한 10톤급 시제기부터 만들겠다는 계획을 내놓았음. 활주로 인프라가 약한 지역의 대량 화물 수송 대안으로 비행선이 다시 주목받는 흐름임.",
+   "keywords": [
+    "하이브리드 비행선",
+    "트라이던트 에어십스",
+    "화물 수송",
+    "시제기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Startup%20Trident%20Plots%20Path%20To%20Hybrid%20Cargo%20Airships%22",
+   "brief": false
+  },
+  {
+   "id": "20261209-8",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "MRO Companies And Investors Begin To Diverge Over Forecasts",
+   "title_kr": "MRO 업계와 투자자, 시장 전망에서 엇갈리기 시작",
+   "summary": "MRO 기업들과 투자자들의 시장 전망이 서로 달라 보이지만, 실제로는 어느 시점을 보느냐의 차이라는 분석임. 단기 호황을 보는 업계와 중장기 둔화를 따지는 투자자 사이의 간극이 설비 투자 결정에 영향을 줄 수 있음.",
+   "keywords": [
+    "MRO 전망",
+    "투자자",
+    "정비 시장",
+    "애프터마켓"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22MRO%20Companies%20And%20Investors%20Begin%20To%20Diverge%20Over%20Forecasts%22",
+   "brief": false
+  },
+  {
+   "id": "20261209-9",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "MRO Memo: How EasyJet Is Pursuing Supply Chain Control Through M&A",
+   "title_kr": "MRO 메모: 이지젯, 인수합병으로 공급망 통제 강화",
+   "summary": "저비용항공사 이지젯이 정비·부품 공급망을 직접 장악하기 위해 인수합병을 활용하는 전략을 다룸. 부품 부족과 정비 지연이 길어지자 항공사가 MRO 역량을 내재화하는 사례로 볼 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "이지젯",
+    "공급망",
+    "인수합병",
+    "MRO 내재화"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22MRO%20Memo%3A%20How%20EasyJet%20Is%20Pursuing%20Supply%20Chain%20Control%20Through%20M%26A%22",
+   "brief": true
+  },
+  {
+   "id": "20261209-10",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Daily Memo: Can Nat Pieper Pull American Out Of Its Years-Long Slump?",
+   "title_kr": "데일리 메모: 냇 파이퍼, 아메리칸항공의 장기 부진 끊을까",
+   "summary": "아메리칸항공의 새 리더십을 맡은 냇 파이퍼가 수년째 이어진 실적 부진을 반전시킬 수 있을지 짚는 분석임. 경쟁사 대비 낮은 수익성과 네트워크 전략이 핵심 과제로 거론됨. (헤드라인 기준)",
+   "keywords": [
+    "아메리칸항공",
+    "냇 파이퍼",
+    "항공사 경영",
+    "수익성"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Daily%20Memo%3A%20Can%20Nat%20Pieper%20Pull%20American%20Out%20Of%20Its%20Years-Long%20Slump%3F%22",
+   "brief": true
+  },
+  {
+   "id": "20261209-11",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 생산",
+   "title": "Data: Boeing November Deliveries Ebb; Push To Meet Targets Is On",
+   "title_kr": "데이터: 보잉 11월 인도 주춤, 연간 목표 달성 막판 총력",
+   "summary": "보잉의 11월 항공기 인도 실적이 전월보다 줄면서 연간 목표를 맞추기 위한 12월 막판 인도 압박이 커졌음. 전날 에어버스의 기록적 12월 인도 필요성과 함께 양대 제조사 모두 연말 공급 부담을 안고 있음을 보여줌. (헤드라인 기준)",
+   "keywords": [
+    "보잉",
+    "항공기 인도",
+    "월간 인도",
+    "연간 목표"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Data%3A%20Boeing%20November%20Deliveries%20Ebb%3B%20Push%20To%20Meet%20Targets%20Is%20On%22",
+   "brief": true
+  },
+  {
+   "id": "20261209-12",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "자율 회전익",
+   "title": "Army Showcases Self-Navigating Black Hawk Helicopter",
+   "title_kr": "미 육군, 스스로 비행하는 블랙호크 시연",
+   "summary": "미 육군이 레드스톤 아스널에서 자율비행 키트를 단 UH-60L 'RUC-60'의 2시간 실비행 시연을 마쳤음. 약 80km 떨어진 지상국의 감독만으로 이륙·착륙, 미정비 착륙지 장애물 판별, 500피트 이하 지형추종, 비행 중 목적지 변경 후 경로 재계산을 모두 수행함. 기존 기체에 키트를 붙이는 방식이라 비용이 낮은 만큼, 수리온 등 국산 헬기에 무인화 키트를 적용하려는 KAI와 육군에도 참고가 될 사례임.",
+   "keywords": [
+    "RUC-60",
+    "UH-60 블랙호크",
+    "자율비행",
+    "라이다",
+    "SBIR"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4671455/army-showcases-self-navigating-black-hawk-helicopter/",
+   "brief": false
+  },
+  {
+   "id": "20261209-13",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "함정 방공",
+   "title": "Navy Successfully Tests Adaptable Deck Launcher",
+   "title_kr": "미 해군, 차세대 갑판 발사대 ADL 실사격 시험 성공",
+   "summary": "미 해군 NATO 시스패로 사업단이 차이나레이크에서 적응형 갑판 발사대(ADL)로 RIM-162 ESSM을 실사격하고 구속 사격 시험도 마쳤음. ADL은 항모·강습상륙함의 MK-29 발사대를 대체해 ESSM 탑재량을 두 배로 늘리고, MK-41 수직발사체계의 전자·군수 기반을 그대로 활용하도록 설계됨.",
+   "keywords": [
+    "적응형 갑판 발사대",
+    "ESSM",
+    "MK-29",
+    "MK-41",
+    "함정 자함방어"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4671238/navy-successfully-tests-adaptable-deck-launcher/",
+   "brief": false
+  },
+  {
+   "id": "20261209-14",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "보도자료",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "정책·예산",
+   "title": "Deputy Secretary of War Stephen A. Feinberg Releases Economic Analysis Report on President Trump's FY27 Budget Request",
+   "title_kr": "파인버그 전쟁부 부장관, FY27 국방예산 경제효과 보고서 발표",
+   "summary": "스티븐 파인버그 부장관이 FY27 예산요청의 경제적 근거를 담은 보고서 'Why Now?'를 공개했음. 1.15조 달러 기본예산과 드론 우위·초지능·우주 우위·탄약 증산에 쓰일 3,500억 달러 별도 요청을 옹호하며, 국방비 확대가 물가에 주는 영향은 제한적이고 6년간 3,500억 달러 절감과 2028년 회계감사 통과를 추진한다고 밝힘. 의회가 증액을 놓치면 중국에 대한 우위 상실로 더 큰 경제적 대가를 치른다는 논리임.",
+   "keywords": [
+    "FY27 예산",
+    "파인버그",
+    "드론 우위",
+    "우주 우위",
+    "탄약 증산"
+   ],
+   "url": "https://www.war.gov/News/Releases/Release/Article/4671741/deputy-secretary-of-war-stephen-a-feinberg-releases-economic-analysis-report-on/",
+   "brief": false
+  },
+  {
+   "id": "20261209-15",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "보도자료",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "기지 인프라",
+   "title": "DOW Concludes States' Self-Nomination Phase of the Next Great American Base (NGAB) Competition",
+   "title_kr": "미 전쟁부, '차세대 대형 기지(NGAB)' 주 자체 추천 단계 마감",
+   "summary": "40년 만의 신규 대형 군 기지를 짓는 NGAB 경쟁의 첫 단계가 끝나, 18개 주에서 약 36곳이 후보지로 신청했음. 새 기지는 병력 1만5천~2만5천 명 규모로, 최대 90일간 외부 전력망 없이 자립 운영되는 전력투사·본토방어 거점으로 설계될 예정임.",
+   "keywords": [
+    "NGAB",
+    "신규 군 기지",
+    "에너지 자립",
+    "본토 방어"
+   ],
+   "url": "https://www.war.gov/News/Releases/Release/Article/4671621/dow-concludes-states-self-nomination-phase-of-the-next-great-american-base-ngab/",
+   "brief": false
+  },
+  {
+   "id": "20261209-16",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "수송기 지원",
+   "title": "Contracts for Dec. 8, 2026 — V2X Aerospace: C-12 Fleet Contractor Logistics Support",
+   "title_kr": "V2X, 미 공군 C-12 기단 군수지원 최대 5억 달러 계약",
+   "summary": "V2X 에어로스페이스가 미 공군 C-12 소형 수송기 기단의 계약자 군수지원(CLS)을 맡는 최대 5억 달러 규모 IDIQ 계약을 따냈음. 미국 내 기지와 아르헨티나·이집트·일본·필리핀·사우디 등 해외 군사협력 거점에서 인원·화물 수송과 시험 지원을 2036년까지 수행함.",
+   "keywords": [
+    "C-12",
+    "V2X",
+    "계약자 군수지원",
+    "미 공군"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4671661/contracts-for-dec-8-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261209-17",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "전자전기·초계기 지원",
+   "title": "Contracts for Dec. 8, 2026 — Northrop Grumman: EA-18G and P-8A Fleet Support",
+   "title_kr": "노스럽그러먼, EA-18G·P-8A 정비지원 1.34억 달러 계약",
+   "summary": "노스럽그러먼이 미 해군 EA-18G 그라울러 전자전기와 P-8A 해상초계기 정비지원팀용 부품·용역·수리를 맡는 1억3,400만 달러 수의계약을 받았음. 작업은 2031년까지 이어짐. P-8A를 도입해 운용 중인 한국 해군에도 동일 기체의 장기 지원체계 동향으로 참고할 만함.",
+   "keywords": [
+    "EA-18G",
+    "P-8A",
+    "노스럽그러먼",
+    "정비 지원"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4671661/contracts-for-dec-8-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261209-18",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "잠수함",
+   "title": "Contracts for Dec. 8, 2026 — Lockheed Martin: TB-37A Multi-Function Towed Arrays",
+   "title_kr": "록히드마틴, TB-37A 다기능 예인 소나 생산 계약(일본 FMS 포함)",
+   "summary": "록히드마틴 RMS가 TB-37A 다기능 예인 배열 소나와 인터페이스 장비, 예인 케이블 등의 생산에 대한 4,080만 달러 계약을 받았음. 대금의 약 4분의 1이 일본 대외군사판매(FMS) 자금으로, 미·일 대잠전 장비 공통화가 이어지고 있음을 보여줌.",
+   "keywords": [
+    "TB-37A",
+    "예인 배열 소나",
+    "록히드마틴",
+    "일본 FMS",
+    "대잠전"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4671661/contracts-for-dec-8-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261209-19",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "우주 시험장",
+   "title": "Contracts for Dec. 8, 2026 — TEC Solutions: Space Test and Training Range Support",
+   "title_kr": "TEC 솔루션스, 우주 시험·훈련장 운영 자문 계약",
+   "summary": "TEC 솔루션스가 콜로라도스프링스의 우주 시험·훈련 레인지 유지·운영을 위한 전문 자문 용역 계약(이번 1,160만 달러, 누적 6,650만 달러)을 수주했음. 우주 전력의 시험과 전술 훈련 환경을 상시 운영하려는 미군의 투자 흐름을 보여줌.",
+   "keywords": [
+    "우주 시험장",
+    "우주 훈련",
+    "TEC 솔루션스",
+    "콜로라도스프링스"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4671661/contracts-for-dec-8-2026/",
+   "brief": false
+  }
+ ]
+}
