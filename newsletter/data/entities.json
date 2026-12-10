@@ -450,6 +450,36 @@
    "type": "program",
    "name": "ESSM",
    "rx": "ESSM|Sea Sparrow|시스패로|Adaptable Deck Launcher|적응형 갑판 발사대"
+  },
+  {
+   "id": "p-abrams",
+   "type": "program",
+   "name": "에이브럼스",
+   "rx": "에이브럼스|Abrams|SEPv3"
+  },
+  {
+   "id": "o-l3harris",
+   "type": "org",
+   "name": "L3해리스",
+   "rx": "L3해리스|L3Harris"
+  },
+  {
+   "id": "t-evtol",
+   "type": "tech",
+   "name": "eVTOL·UAM",
+   "rx": "eVTOL|UAM|도심항공|조비|Joby"
+  },
+  {
+   "id": "o-avic",
+   "type": "org",
+   "name": "AVIC",
+   "rx": "AVIC|중국항공공업"
+  },
+  {
+   "id": "p-f135",
+   "type": "program",
+   "name": "F135",
+   "rx": "F135"
   }
  ]
 }

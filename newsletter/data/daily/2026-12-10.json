@@ -1,0 +1,424 @@
+{
+ "id": "2026-12-10",
+ "date": "2026-12-10",
+ "title": "국방·항공·우주 뉴스레터 2026.12.10",
+ "headline": "미 공군, 161억 달러 추진기술 계약",
+ "key_theme": "미 공군이 58개사와 161억 달러 규모 첨단 추진기술 계약을 맺고 F-35 군수지원·F135 엔진 개량·에이브럼스 생산 등 대형 계약이 한꺼번에 나왔음. 중국 AVIC는 대량생산형 제트 공격 드론을 공개했고, 민항에선 KLM의 정비 적체와 GTF·LEAP 지상 대기 등 정비 병목이 이어졌음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "추진기술 생태계를 넓게 묶는 미 공군",
+   "body": "미 공군은 대형 엔진사부터 극초음속·소형 터보제트 신생기업까지 58개사를 한 계약 틀에 넣어 추진기술 경쟁을 상시화했음. 동맹국 업체도 참여한 만큼, KF-21 엔진 국산화를 준비하는 한화에어로스페이스 등 국내 업체는 미국 기술협력 창구로서 이런 복수계약 구조를 눈여겨볼 만함."
+  },
+  {
+   "sector": "국방",
+   "title": "중국은 양산형 제트 드론, 미국은 기존 플랫폼 유지에 대규모 투자",
+   "body": "AVIC가 빠른 대량생산을 앞세운 제트 공격 드론을 공개한 날, 미국은 F-35 군수지원과 F135 개량, 에이브럼스 생산에 수십억 달러를 쏟았음. 고가 유인 플랫폼과 저가 소모성 무인기의 조합을 어떻게 짤지가 KF-21·무인 편대기 전력화를 앞둔 한국의 숙제임."
+  },
+  {
+   "sector": "항공",
+   "title": "정비 병목이 항공사 운항까지 흔들어",
+   "body": "KLM의 777·787 정비 문제로 인한 감편, GTF·LEAP 탑재 기체의 지상 대기 장기화는 정비 역량이 곧 공급 능력이라는 점을 보여줌. 중남미 신규 중정비 거점과 예지정비 확산도 같은 맥락으로, 국내 MRO 업체에는 해외 위탁 수요를 잡을 기회임."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "id": "20261210-1",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "무인기 동향",
+   "title": "China’s AVIC Unveils Jet-Powered Attack Drones",
+   "title_kr": "중국 AVIC, 제트추진 공격 드론 '윈잉' 계열 공개",
+   "summary": "중국 국영 항공기업 AVIC가 제트엔진을 단 공격용 무인기 '윈잉(Yunying)' 계열을 선보였음. 대량 생산과 신속 배치를 전제로 설계됐다는 점이 핵심으로, 값비싼 고성능 기체 대신 소모성 제트 드론을 다수 운용하는 방향을 보여줌. 한국도 KAI·대한항공이 추진하는 저피탐 무인기·무인 편대기 사업에서 단가와 양산성을 함께 따져야 한다는 압박이 커질 것임.",
+   "keywords": [
+    "AVIC",
+    "윈잉",
+    "제트 드론",
+    "공격 무인기",
+    "중국"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22China%E2%80%99s%20AVIC%20Unveils%20Jet-Powered%20Attack%20Drones%22",
+   "brief": false
+  },
+  {
+   "id": "20261210-2",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "훈련기",
+   "title": "UK Defense Ministry Partners With Ascent To Shape New Jet Training System",
+   "title_kr": "영국 국방부, 어센트와 차기 제트 훈련체계 구상 협력",
+   "summary": "영국 국방부가 군 조종사 훈련 위탁사업체 어센트와 손잡고 호크 이후 새 제트 훈련체계의 틀을 함께 짜기로 했음. 영국 차기 고등훈련기 경쟁은 T-50 계열을 앞세운 KAI가 노리는 수출 시장이어서, 요구조건이 어떻게 정해지는지 주목할 필요가 있음. (헤드라인 기준)",
+   "keywords": [
+    "영국 국방부",
+    "어센트",
+    "제트 훈련체계",
+    "고등훈련기",
+    "호크"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22UK%20Defense%20Ministry%20Partners%20With%20Ascent%20To%20Shape%20New%20Jet%20Training%20System%22",
+   "brief": true
+  },
+  {
+   "id": "20261210-3",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "초음속기",
+   "title": "China's Jiuxiao Aero Unveils Supersonic Bizjet Concept At MEBAA",
+   "title_kr": "중국 주샤오항공, MEBAA서 초음속 비즈니스제트 개념 공개",
+   "summary": "중국 신생업체 주샤오항공(Jiuxiao Aero)이 두바이 MEBAA 2026 전시회에서 초음속 비즈니스제트 개념기를 내놨음. 미국 붐 등과 함께 초음속 민항기 시장에 중국 업체도 뛰어드는 흐름을 보여줌. (헤드라인 기준)",
+   "keywords": [
+    "주샤오항공",
+    "초음속 비즈니스제트",
+    "MEBAA",
+    "중국"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22China%27s%20Jiuxiao%20Aero%20Unveils%20Supersonic%20Bizjet%20Concept%20At%20MEBAA%22",
+   "brief": true
+  },
+  {
+   "id": "20261210-4",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 투자",
+   "title": "Amazon, Nvidia Support Blue Origin Funding Round",
+   "title_kr": "아마존·엔비디아, 블루오리진 투자 유치에 참여",
+   "summary": "블루오리진의 자금 조달에 아마존과 엔비디아가 투자자로 참여했음. 베이조스 개인 자금에 의존하던 블루오리진이 외부 자본을 받아들이는 것으로, 위성 인터넷·우주 데이터센터 등 AI·클라우드 수요와 우주 인프라가 맞물리는 흐름으로 볼 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "블루오리진",
+    "아마존",
+    "엔비디아",
+    "투자 유치"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Amazon%2C%20Nvidia%20Support%20Blue%20Origin%20Funding%20Round%22",
+   "brief": true
+  },
+  {
+   "id": "20261210-5",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 시장",
+   "title": "Data: Airbus & Boeing Commercial Orders For November 2026",
+   "title_kr": "데이터: 에어버스·보잉 11월 민항기 수주 실적",
+   "summary": "에어버스와 보잉의 2026년 11월 민항기 주문 현황을 정리한 AWIN 데이터 기사임. 연말을 앞둔 양사의 수주 경쟁 구도를 비교해 볼 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "에어버스",
+    "보잉",
+    "수주",
+    "11월"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Data%3A%20Airbus%20%26%20Boeing%20Commercial%20Orders%20For%20November%202026%22",
+   "brief": true
+  },
+  {
+   "id": "20261210-6",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공교통·인증",
+   "title": "20 Twenties Winner Building The Playbook For Autonomous eVTOL Airspace Integration",
+   "title_kr": "20 Twenties 수상자, 자율 eVTOL 공역 통합 방식 설계",
+   "summary": "2013년 Aviation Week '20 Twenties' 수상자인 산드로 살게이루가 현재 조비 에이비에이션에서 자율비행 eVTOL을 미국 공역에 안전하게 편입시키는 업무를 맡고 있다고 소개했음. 무인·자율 항공기 공역 통합 규칙은 국내 K-UAM 상용화 일정에도 직결되는 과제임.",
+   "keywords": [
+    "조비 에이비에이션",
+    "eVTOL",
+    "자율비행",
+    "공역 통합",
+    "UAM"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%2220%20Twenties%20Winner%20Building%20The%20Playbook%20For%20Autonomous%20eVTOL%20Airspace%20Integration%22",
+   "brief": false
+  },
+  {
+   "id": "20261210-7",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "Gallery: Inside The Dominican Republic’s First Heavy MRO Facility",
+   "title_kr": "화보: 도미니카공화국 첫 중정비 시설 내부",
+   "summary": "리투아니아계 정비업체 FL테크닉스가 도미니카공화국 푼타카나에 연 새 정비시설을 사진으로 소개했음. 이 나라 최초의 중정비(헤비 체크) 거점으로, 중남미·카리브 지역 MRO 수요를 겨냥함.",
+   "keywords": [
+    "FL테크닉스",
+    "도미니카공화국",
+    "중정비",
+    "중남미"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Inside%20The%20Dominican%20Republic%E2%80%99s%20First%20Heavy%20MRO%20Facility%22",
+   "brief": false
+  },
+  {
+   "id": "20261210-8",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공안전",
+   "title": "New Zealand Probe Reiterates Airbus Fire Switch Risk",
+   "title_kr": "뉴질랜드 사고조사, 에어버스 화재 스위치 위험 재차 지적",
+   "summary": "뉴질랜드 조사당국이 에어버스 항공기의 화재 진압 관련 스위치에서 나타난 위험을 다시 한 번 짚었음. 같은 기종을 운용하는 항공사와 정비조직의 점검 절차에 영향을 줄 수 있는 사안임. (헤드라인 기준)",
+   "keywords": [
+    "뉴질랜드",
+    "에어버스",
+    "화재 스위치",
+    "사고조사"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22New%20Zealand%20Probe%20Reiterates%20Airbus%20Fire%20Switch%20Risk%22",
+   "brief": true
+  },
+  {
+   "id": "20261210-9",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "KLM Trims December Schedule As 777, 787 Maintenance Issues Mount",
+   "title_kr": "KLM, 777·787 정비 문제 누적으로 12월 운항 감축",
+   "summary": "KLM이 보잉 777과 787 기단의 정비 문제가 쌓이면서 12월 운항 일정을 줄였음. 광동체 정비 적체가 성수기 공급에 직접 타격을 주는 사례임. (헤드라인 기준)",
+   "keywords": [
+    "KLM",
+    "보잉 777",
+    "보잉 787",
+    "정비 적체"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22KLM%20Trims%20December%20Schedule%20As%20777%2C%20787%20Maintenance%20Issues%20Mount%22",
+   "brief": true
+  },
+  {
+   "id": "20261210-10",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "Data: 'Ground Days' Update For GTF And Leap-Powered Narrowbodies Through November",
+   "title_kr": "데이터: GTF·LEAP 탑재 협동체 11월까지 '지상 대기일' 현황",
+   "summary": "프랫앤휘트니 GTF와 CFM LEAP 엔진을 단 협동체가 엔진 문제로 지상에 묶인 일수를 11월까지 갱신한 AWIN 데이터임. 엔진 내구성 문제가 기단 가용성에 미치는 영향을 추적함. (헤드라인 기준)",
+   "keywords": [
+    "GTF",
+    "LEAP",
+    "지상 대기",
+    "협동체"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Data%3A%20%27Ground%20Days%27%20Update%20For%20GTF%20And%20Leap-Powered%20Narrowbodies%20Through%20November%22",
+   "brief": true
+  },
+  {
+   "id": "20261210-11",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "Data: Analyzing Bird Aviation’s A330 MRO Opportunity",
+   "title_kr": "데이터: 버드 에이비에이션의 A330 정비 사업 기회 분석",
+   "summary": "버드 에이비에이션이 노리는 에어버스 A330 정비 시장 규모와 기회를 분석한 AWIN 데이터 기사임. (헤드라인 기준)",
+   "keywords": [
+    "버드 에이비에이션",
+    "A330",
+    "MRO"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Data%3A%20Analyzing%20Bird%20Aviation%E2%80%99s%20A330%20MRO%20Opportunity%22",
+   "brief": true
+  },
+  {
+   "id": "20261210-12",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "Industry Rolling Daily Updates (December 2026)",
+   "title_kr": "MRO 업계 일일 동향(2026년 12월)",
+   "summary": "12월 MRO 업계 단신 모음으로, 캐세이퍼시픽이 A350 기단에 사프란의 상태감시·예지정비 서비스 '플리트라이프'를 도입하기로 한 소식 등을 담았음. 데이터 기반 예지정비가 대형 항공사 표준으로 자리잡는 흐름임.",
+   "keywords": [
+    "캐세이퍼시픽",
+    "사프란",
+    "플리트라이프",
+    "예지정비",
+    "A350"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Industry%20Rolling%20Daily%20Updates%20%28December%202026%29%22",
+   "brief": false
+  },
+  {
+   "id": "20261210-13",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "정책·예산",
+   "title": "Economic Report States Congress Must Fund DOW or Pay Later for Weakness",
+   "title_kr": "전쟁부 경제보고서 \"국방비 안 늘리면 나중에 더 큰 대가\"",
+   "summary": "파인버그 전쟁부 부장관이 공개한 FY27 국방예산 경제분석은 국방비가 GDP의 2.6%까지 줄었고, 1.5조 달러 규모 증액안도 물가에 미치는 영향은 미미하다고 주장했음. 중국의 군사행동에 대응하지 못하면 2036년 국가부채가 GDP의 159%까지 늘 수 있다며 의회에 전액 승인을 압박했음. 예산은 신형 항공기·미사일 방어·조선·핵 3축 현대화 등에 쓰일 예정임.",
+   "keywords": [
+    "FY27 국방예산",
+    "파인버그",
+    "GDP",
+    "의회",
+    "중국"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4672432/economic-report-states-congress-must-fund-dow-or-pay-later-for-weakness/",
+   "brief": false
+  },
+  {
+   "id": "20261210-14",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "합동훈련",
+   "title": "Air Force Reserve Airmen Practice Joint Force Coordination During Annual Exercise",
+   "title_kr": "미 공군예비군, 해병대 HIMARS 공수 합동훈련 '스틸나이트 26'",
+   "summary": "미 공군예비군 C-130·C-130J 수송기와 해병대 제11포병연대가 캘리포니아에서 열린 연례훈련 '스틸나이트 26'에서 HIMARS를 항공기에 싣고 옮기는 절차를 함께 연습했음. 해병대·해군·공군이 장비까지 갖춰 모이는 드문 기회로, 예비전력의 합동작전 숙련도를 높이는 데 초점을 뒀음.",
+   "keywords": [
+    "스틸나이트 26",
+    "HIMARS",
+    "C-130J",
+    "공군예비군",
+    "해병대"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4672210/air-force-reserve-airmen-practice-joint-force-coordination-during-annual-exerci/",
+   "brief": false
+  },
+  {
+   "id": "20261210-15",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "항공엔진·추진",
+   "title": "Contracts for Dec. 9, 2026 — 58 Companies: Advanced Propulsion Enterprise IDIQ",
+   "title_kr": "미 공군, 58개사와 최대 161억 달러 첨단 추진기술 IDIQ 체결",
+   "summary": "미 공군물자사령부가 GE·롤스로이스·RTX·보잉·록히드마틴과 허미어스·벨론트라 같은 신생업체까지 58개사에 최대 161억 달러 한도의 첨단 추진기술 복수계약을 맺었음. 추진기술 전 분야·전 수명주기를 2041년까지 다루며, 11월 잘못 공지됐다 정정된 뒤 이번에 실제 체결됐음. 이스라엘 베트셰메시엔진도 포함돼 동맹국 업체의 참여 문도 열려 있음.",
+   "keywords": [
+    "첨단 추진",
+    "IDIQ",
+    "미 공군",
+    "허미어스",
+    "GE",
+    "롤스로이스"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261210-16",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "전술통신",
+   "title": "Contracts for Dec. 9, 2026 — L3Harris: Radios for Foreign Partners",
+   "title_kr": "L3해리스, 해외 동맹용 무전기 60억 달러 계약 증액",
+   "summary": "L3해리스가 여러 해외 파트너국에 공급할 무전기·통신장비·부품과 관련 서비스 계약을 60억 달러 늘려 누적 한도를 98억 달러로 키웠음. 미 육군이 주관하며 2031년까지 주문별로 집행됨.",
+   "keywords": [
+    "L3해리스",
+    "전술 무전기",
+    "해외 군사판매",
+    "미 육군"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261210-17",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "지상장비",
+   "title": "Contracts for Dec. 9, 2026 — General Dynamics Land Systems: Abrams SEPv3 Production",
+   "title_kr": "GD랜드시스템즈, 에이브럼스 SEPv3 전차 54억 달러 생산계약",
+   "summary": "제너럴다이내믹스 랜드시스템즈가 M1 에이브럼스 SEPv3 전차 생산을 위한 53억5천만 달러 규모 IDIQ 계약을 단독 응찰로 따냈음. 2036년까지 주문별로 생산함. 지상전력 대규모 증산 흐름은 K2 전차 수출을 추진하는 한국 방산의 경쟁 환경에도 영향을 줌.",
+   "keywords": [
+    "에이브럼스",
+    "SEPv3",
+    "GD랜드시스템즈",
+    "전차"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261210-18",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "전투기 유지",
+   "title": "Contracts for Dec. 9, 2026 — Lockheed Martin: F-35 Logistics Support",
+   "title_kr": "록히드마틴, F-35 군수지원 39억 달러 옵션 행사",
+   "summary": "미 해군항공시스템사령부가 록히드마틴과 F-35 운용 기체에 대한 39억5천만 달러 규모 군수지원 옵션을 행사했음. 정비·공급망·조종사 및 정비사 훈련 등을 미군과 국제협력국, 해외판매 고객을 대상으로 2027년 말까지 제공함. F-35A를 운용하는 한국 공군도 이런 글로벌 지원체계의 수혜·비용 분담 대상임.",
+   "keywords": [
+    "F-35",
+    "록히드마틴",
+    "군수지원",
+    "FMS",
+    "NAVAIR"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261210-19",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "항공엔진·추진",
+   "title": "Contracts for Dec. 9, 2026 — Pratt & Whitney: F135 Engine Core Upgrade",
+   "title_kr": "프랫앤휘트니, F135 엔진 코어 업그레이드 6.4억 달러 계약 확정",
+   "summary": "프랫앤휘트니가 F-35 엔진 F135의 코어 업그레이드(ECU) 위험감소 작업 계약을 6억3,760만 달러로 확정했음. 설계·리그시험·개발 하드웨어·감항성 평가 등을 2029년 1월까지 수행하며 국제협력국 자금도 들어감. 블록4 전력·냉각 수요를 감당할 엔진 개량으로, F-35A를 운용하는 한국도 향후 개량 일정과 비용에 영향을 받음.",
+   "keywords": [
+    "F135",
+    "엔진 코어 업그레이드",
+    "프랫앤휘트니",
+    "F-35"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/",
+   "brief": false
+  }
+ ]
+}
