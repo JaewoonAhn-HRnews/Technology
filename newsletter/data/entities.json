@@ -480,6 +480,24 @@
    "type": "program",
    "name": "F135",
    "rx": "F135"
+  },
+  {
+   "id": "t-reusable",
+   "type": "tech",
+   "name": "재사용 발사체",
+   "rx": "재사용 발사|reusable launch|REFEX|Starship|스타십"
+  },
+  {
+   "id": "t-additive",
+   "type": "tech",
+   "name": "적층제조",
+   "rx": "적층제조|3D 프린팅|additive manufactur|Divergent"
+  },
+  {
+   "id": "t-engine-pool",
+   "type": "tech",
+   "name": "엔진 자산·풀",
+   "rx": "엔진 풀|CF34|CFM56|BeauTech|FTAI"
   }
  ]
 }

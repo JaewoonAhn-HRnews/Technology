@@ -1,0 +1,399 @@
+{
+ "id": "2026-12-11",
+ "date": "2026-12-11",
+ "title": "국방·항공·우주 뉴스레터 2026.12.11",
+ "headline": "리저널 제트 퇴역이 엔진 시장을 움직인다",
+ "key_theme": "리저널 제트 운항 감소와 엔진 부족이 맞물려 CRJ900 매입·CF34 엔진 풀 확대 같은 자산 재활용이 이어졌음. 우주에서는 로먼 망원경 첫 영상과 유럽 재사용 발사체 일정이, 국방에서는 자율 수송·첨단 제조·드론 대응 훈련이 눈에 띔.",
+ "insights": [
+  {
+   "sector": "항공",
+   "title": "기체는 은퇴해도 엔진은 일한다",
+   "body": "보테크의 CRJ900 18대 매입, FTAI의 CFM56 정비 확대는 모두 쓸 만한 엔진이 모자란 시장에서 구형 자산의 가치를 뽑아내는 전략임. 리저널 제트 운항이 줄고 IATA가 2027년 이익 축소를 예고한 만큼, 신조기보다 기존 기단 연장·부품 재활용 쪽으로 돈이 몰릴 가능성이 큼."
+  },
+  {
+   "sector": "국방",
+   "title": "무인·자율 체계는 '소프트웨어 장기 계약'으로",
+   "body": "카네기 로보틱스 자율 수송차량 계약은 생산에 더해 10년간 지속적 소프트웨어 개발을 한 계약에 묶었음. 유무인 복합 체계를 추진하는 한국 군과 KAI 등 업체도 하드웨어 납품 후 소프트웨어 개선을 어떻게 계약 구조에 담을지 준비할 필요가 있음."
+  },
+  {
+   "sector": "우주",
+   "title": "재사용 발사체 경쟁에 유럽도 일정표",
+   "body": "독일 REFEX 2027년 목표와 러시아 신형 유인 캡슐 시험은 미국 민간 발사체가 앞서가는 가운데 각국이 자국 수송 수단을 확보하려는 움직임임. 재사용 발사체를 차세대 목표로 둔 우주항공청도 실증 일정과 예산의 구체성이 비교 대상이 될 것임."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "id": "20261211-1",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "NASA Unveils Roman Telescope’s Wide-Eyed View Of Universe",
+   "title_kr": "NASA, 로먼 우주망원경 첫 관측 영상 공개",
+   "summary": "NASA가 1월 과학 운용 개시를 앞두고 낸시 그레이스 로먼 우주망원경의 첫 영상을 내놓았음. 허블급 해상도를 유지하면서 한 번에 담는 시야가 약 100배 넓다는 점이 강조됐고, 광시야 탐사로 암흑에너지·외계행성 연구의 속도를 끌어올릴 것으로 기대됨.",
+   "keywords": [
+    "로먼 우주망원경",
+    "NASA",
+    "광시야 관측",
+    "우주과학"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22NASA%20Unveils%20Roman%20Telescope%E2%80%99s%20Wide-Eyed%20View%20Of%20Universe%22",
+   "brief": false
+  },
+  {
+   "id": "20261211-2",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사체",
+   "title": "Germany Targets 2027 For REFEX Reusable Launch Demonstrator",
+   "title_kr": "독일, 재사용 발사체 실증기 REFEX 2027년 비행 목표",
+   "summary": "독일이 재사용 발사체 기술 실증기 REFEX의 비행 시점을 2027년으로 잡았음. 유럽이 회수·재사용 발사 역량에서 뒤처졌다는 위기감 속에 나온 일정으로, 재사용 발사체를 차세대 과제로 둔 우주항공청 로드맵과도 비교해 볼 만함. (헤드라인 기준)",
+   "keywords": [
+    "REFEX",
+    "재사용 발사체",
+    "독일",
+    "DLR",
+    "실증기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Germany%20Targets%202027%20For%20REFEX%20Reusable%20Launch%20Demonstrator%22",
+   "brief": true
+  },
+  {
+   "id": "20261211-3",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "유인 우주",
+   "title": "Roscosmos Conducts New Crew Capsule Drop Test",
+   "title_kr": "로스코스모스, 신형 유인 캡슐 낙하시험 실시",
+   "summary": "러시아 로스코스모스가 개발 중인 신형 유인 캡슐의 낙하시험을 진행했음. 소유즈 이후를 잇는 유인 수송 체계 개발이 착륙·회수 단계 검증으로 넘어가고 있음을 보여줌. (헤드라인 기준)",
+   "keywords": [
+    "로스코스모스",
+    "유인 캡슐",
+    "낙하시험",
+    "러시아"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Roscosmos%20Conducts%20New%20Crew%20Capsule%20Drop%20Test%22",
+   "brief": true
+  },
+  {
+   "id": "20261211-4",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "위성 군집",
+   "title": "Startup Parallax Space Looks To Offer Turnkey Sat Constellations",
+   "title_kr": "스타트업 패럴랙스 스페이스, '턴키' 위성군 서비스 추진",
+   "summary": "신생기업 패럴랙스 스페이스가 위성 설계·제작부터 군집 운용까지 한 번에 제공하는 턴키 방식 서비스를 내세웠음. 자체 위성군을 원하는 정부·기업 수요를 겨냥한 모델로, 초소형위성 군집을 추진하는 한국 기관에도 조달 선택지가 늘어날 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "Parallax Space",
+    "위성 군집",
+    "턴키",
+    "스타트업"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Startup%20Parallax%20Space%20Looks%20To%20Offer%20Turnkey%20Sat%20Constellations%22",
+   "brief": true
+  },
+  {
+   "id": "20261211-5",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "정책·예산",
+   "title": "Podcast: Why Aerospace Is Escaping Trump’s Tariffs As Other Industries Reel",
+   "title_kr": "팟캐스트: 다른 산업과 달리 항공우주는 왜 관세 충격을 비켜가나",
+   "summary": "Aviation Week 편집진이 트럼프 행정부의 관세 위협에도 항공우주 주가가 크게 흔들리지 않는 이유를 짚었음. 투자자들이 관세 발언을 실제 위험으로 보지 않는 반면, AI 분야가 새로운 변수로 떠오르고 있다는 진단도 함께 다룸. 미국 공급망에 부품을 수출하는 KAI 등 국내 업체에는 관세 면제 기조 유지 여부가 계속 관건임.",
+   "keywords": [
+    "관세",
+    "트럼프",
+    "항공우주 주가",
+    "AI",
+    "Check 6"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Podcast%3A%20Why%20Aerospace%20Is%20Escaping%20Trump%E2%80%99s%20Tariffs%20As%20Other%20Industries%20Reel%22",
+   "brief": false
+  },
+  {
+   "id": "20261211-6",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 생산",
+   "title": "Boeing Flies First Everett-Built 737-10",
+   "title_kr": "보잉, 에버렛 공장 생산 첫 737-10 비행",
+   "summary": "보잉이 렌턴이 아닌 에버렛 공장에서 만든 첫 737-10을 띄웠음. 737 MAX 증산을 위해 생산 거점을 넓히는 흐름이며, 최대 기종인 737-10의 인증과 인도 일정에도 관심이 쏠림. (헤드라인 기준)",
+   "keywords": [
+    "보잉",
+    "737-10",
+    "에버렛",
+    "737 MAX",
+    "증산"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Boeing%20Flies%20First%20Everett-Built%20737-10%22",
+   "brief": true
+  },
+  {
+   "id": "20261211-7",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "FTAI Eyes More CFM56 Work, Confirms Leap Investment Timeline",
+   "title_kr": "FTAI, CFM56 정비 확대 노리고 리프 엔진 투자 일정 확정",
+   "summary": "엔진 정비·임대 업체 FTAI가 구형 CFM56 정비 물량을 더 늘리는 한편 신형 리프 엔진 관련 투자 시점을 확인했음. 노후 엔진 수요가 길게 이어지는 가운데 차세대 엔진 시장으로 넘어갈 준비를 병행하는 전략임. (헤드라인 기준)",
+   "keywords": [
+    "FTAI",
+    "CFM56",
+    "리프 엔진",
+    "엔진 정비"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22FTAI%20Eyes%20More%20CFM56%20Work%2C%20Confirms%20Leap%20Investment%20Timeline%22",
+   "brief": true
+  },
+  {
+   "id": "20261211-8",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 기단",
+   "title": "Flight Friday: Regional Jet Utilization Down But E175s, Larger CRJs Fly On",
+   "title_kr": "플라이트 프라이데이: 리저널 제트 운항 줄었지만 E175·대형 CRJ는 건재",
+   "summary": "리저널 제트 운항량이 2019년 11월 대비 약 18% 줄어든 가운데, 기종별 가동 구성을 분석했음. 소형 기종이 퇴장하는 반면 E175와 CRJ900급 등 큰 기체는 꾸준히 운항되며 시장 재편이 진행 중임.",
+   "keywords": [
+    "리저널 제트",
+    "E175",
+    "CRJ900",
+    "기체 가동률"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Flight%20Friday%3A%20Regional%20Jet%20Utilization%20Down%20But%20E175s%2C%20Larger%20CRJs%20Fly%20On%22",
+   "brief": false
+  },
+  {
+   "id": "20261211-9",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 시장",
+   "title": "Daily Memo: Michael Was Right—This Time",
+   "title_kr": "데일리 메모: 이번에는 마이클이 옳았다",
+   "summary": "Aviation Week 칼럼으로, 업계 인사의 예측이 이번에는 들어맞았다는 관점에서 최근 시장 흐름을 짚은 글임. 구독자 전용 콘텐츠라 세부 내용은 확인하지 못함. (헤드라인 기준)",
+   "keywords": [
+    "데일리 메모",
+    "칼럼",
+    "민항 시장"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Daily%20Memo%3A%20Michael%20Was%20Right%E2%80%94This%20Time%22",
+   "brief": true
+  },
+  {
+   "id": "20261211-10",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "BeauTech Expands CF34 Pool With CRJ900 Buys From Lufthansa",
+   "title_kr": "보테크, 루프트한자 CRJ900 18대 사들여 CF34 엔진 풀 확대",
+   "summary": "엔진 자산 업체 보테크가 루프트한자 그룹의 CRJ900 18대를 매입하기로 했음. 기체 자체보다 장착된 CF34-8C5 엔진을 확보해, 쓸 만한 엔진이 부족한 시장에 공급하려는 계산임. 리저널 제트 퇴역이 엔진 부품 시장으로 이어지는 흐름을 보여줌.",
+   "keywords": [
+    "BeauTech",
+    "CF34",
+    "CRJ900",
+    "루프트한자",
+    "엔진 풀"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22BeauTech%20Expands%20CF34%20Pool%20With%20CRJ900%20Buys%20From%20Lufthansa%22",
+   "brief": false
+  },
+  {
+   "id": "20261211-11",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Data: IATA Forecasts Lower Profit, Tighter Margins For 2027",
+   "title_kr": "데이터: IATA, 2027년 항공사 이익 감소·마진 축소 전망",
+   "summary": "국제항공운송협회(IATA)가 2027년 세계 항공사 이익이 줄고 이익률도 빠듯해질 것으로 내다봤음. 비용 상승과 공급망 제약이 수익성을 누르는 구조로, 정비·신조기 투자 여력에도 영향을 줄 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "IATA",
+    "항공사 수익",
+    "2027 전망",
+    "이익률"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Data%3A%20IATA%20Forecasts%20Lower%20Profit%2C%20Tighter%20Margins%20For%202027%22",
+   "brief": true
+  },
+  {
+   "id": "20261211-12",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "지속가능 항공",
+   "title": "Lufthansa Technik's Aeroshark Film Receives EASA Nod On Airbus A330",
+   "title_kr": "루프트한자 테크닉 '에어로샤크' 필름, A330용 EASA 인증",
+   "summary": "상어 피부를 본뜬 미세 리블렛 표면 필름 에어로샤크가 EASA로부터 에어버스 A330 적용 승인을 받았음. 동체에 붙이는 것만으로 연료를 최대 1.2% 아낄 수 있어, 개조 방식의 효율 개선 수단이 기종을 넓혀가고 있음.",
+   "keywords": [
+    "AeroShark",
+    "루프트한자 테크닉",
+    "A330",
+    "EASA",
+    "리블렛"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com%20%22Lufthansa%20Technik%27s%20Aeroshark%20Film%20Receives%20EASA%20Nod%20On%20Airbus%20A330%22",
+   "brief": false
+  },
+  {
+   "id": "20261211-13",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "대드론",
+   "title": "Civil Engineer Squadron Builds Drone Replicas for EOD Training",
+   "title_kr": "미 공군 공병대대, 폭발물처리 훈련용 드론 모형 자체 제작",
+   "summary": "리틀록 공군기지의 폭발물처리(EOD) 팀이 항공기 구조정비 요원들과 함께 약 3개월간 훈련용 드론 모형 6대를 직접 만들었음. 사진·교재 위주였던 훈련을 실물 중심으로 바꾸고 연간 약 6만 달러를 아끼며, 제작 자료는 다른 기지와도 공유됨. 드론 위협 대응을 현장 단위에서 빠르게 보강하는 사례임.",
+   "keywords": [
+    "폭발물처리",
+    "드론 모형",
+    "대드론",
+    "미 공군",
+    "훈련 보조재"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4673455/civil-engineer-squadron-builds-drone-replicas-for-eod-training/",
+   "brief": false
+  },
+  {
+   "id": "20261211-14",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "기지 인프라",
+   "title": "States Reveal Proposal Details for Next Great American Base",
+   "title_kr": "18개 주, 미 전쟁부 '차세대 대형 기지' 유치 제안 세부안 공개",
+   "summary": "최대 2만5천 명 규모의 첨단 신규 기지를 짓는 '차세대 위대한 미국 기지' 공모에 18개 주가 응모했고, 일부 주가 후보지를 밝혔음. 와이오밍은 최대 30만 에이커 부지를, 아칸소·미시시피는 기존 훈련장을 기반으로 한 신속 전력화를 내세움. 기지 건설이 지역 산업·일자리 유치 경쟁으로 번지고 있음.",
+   "keywords": [
+    "차세대 기지",
+    "기지 유치",
+    "미 전쟁부",
+    "군 인프라"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4673299/states-reveal-proposal-details-for-next-great-american-base/",
+   "brief": false
+  },
+  {
+   "id": "20261211-15",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "유무인 복합",
+   "title": "Contracts for Dec. 10, 2026 — Carnegie Robotics: Autonomous Transport Vehicle System",
+   "title_kr": "카네기 로보틱스, 육군 자율 수송차량 체계 6억 달러 계약",
+   "summary": "미 육군이 카네기 로보틱스와 자율 수송차량 체계(ATV-S) 생산·개조·지속적 소프트웨어 개발·후속지원을 묶은 약 6억570만 달러 규모 IDIQ 계약을 맺었음. 계약 기간은 2036년까지로, 무인 군수 수송을 장기 소프트웨어 개선 모델로 들여오는 사례임.",
+   "keywords": [
+    "카네기 로보틱스",
+    "자율 수송차량",
+    "미 육군",
+    "무인 군수"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4673099/contracts-for-dec-10-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261211-16",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "회전익",
+   "title": "Contracts for Dec. 10, 2026 — KBR Wyle: Aviation Information Systems Kit for HH-60M",
+   "title_kr": "KBR 와일, HH-60M 블랙호크 항공정보체계 실증킷 통합 3억 달러 계약",
+   "summary": "KBR 와일 서비스가 의무후송용 HH-60M 블랙호크에 항공정보체계 실증킷을 통합하는 약 3억560만 달러 규모 계약을 따냈음. 2031년까지 진행되며 기존 회전익 기체의 디지털 정보 역량을 끌어올리는 개량임. 수리온 의무후송형의 임무장비 개량에도 참고할 만한 방향임.",
+   "keywords": [
+    "KBR",
+    "HH-60M",
+    "블랙호크",
+    "항공정보체계",
+    "의무후송"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4673099/contracts-for-dec-10-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261211-17",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "무인기 동향",
+   "title": "Contracts for Dec. 10, 2026 — General Atomics: MQ-9B Hardware for Canada",
+   "title_kr": "제너럴 아토믹스, 캐나다 대외군사판매용 MQ-9B 하드웨어 5,440만 달러 추가",
+   "summary": "제너럴 아토믹스 항공시스템이 캐나다 대외군사판매(FMS)용 MQ-9B 원격조종 항공기 하드웨어 계약을 5,440만 달러 늘려 누적 약 1억5,580만 달러가 됐음. 동맹국의 중고도 장기체공 무인기 도입이 실제 하드웨어 조달 단계로 진행되고 있음.",
+   "keywords": [
+    "MQ-9B",
+    "제너럴 아토믹스",
+    "캐나다",
+    "FMS",
+    "무인기"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4673099/contracts-for-dec-10-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261211-18",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "첨단 제조",
+   "title": "Contracts for Dec. 10, 2026 — Divergent Technologies: Missile Airframe Advanced Manufacturing",
+   "title_kr": "다이버전트, 미사일 기체 첨단 제조 시제 개발 2,060만 달러 계약",
+   "summary": "적층제조 기반 업체 다이버전트 테크놀로지스가 미 육군과 미사일 기체·탄약용 첨단 제조 기술, 구조 시제품, 최적화 소재 개발 계약(약 2,060만 달러)을 맺었음. 탄약 증산 압박 속에 3D 프린팅으로 기체 생산 속도를 높이려는 시도임.",
+   "keywords": [
+    "Divergent",
+    "적층제조",
+    "미사일 기체",
+    "탄약 증산"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4673099/contracts-for-dec-10-2026/",
+   "brief": false
+  }
+ ]
+}
