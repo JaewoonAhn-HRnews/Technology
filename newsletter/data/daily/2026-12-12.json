@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-12",
+ "date": "2026-12-12",
+ "title": "국방·항공·우주 뉴스레터 2026.12.12",
+ "headline": "분대까지 내려간 드론 정찰",
+ "key_theme": "주한미군 2사단이 소형 정찰 드론을 중대·소대·분대 단위로 보급하기 시작했고, 같은 날 상용 대드론 장비 2억 달러 계약이 나와 드론의 확산과 대응이 함께 움직였음. 공군 계약은 F-16 피아식별 장비, B-2·B-52 정비·개량 등 기존 전력의 수명 연장에 집중됐음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "드론은 이제 분대 장비",
+   "body": "한미연합사단이 스카이디오 X10D를 분대급까지 보급하고 운용자 인증 과정을 표준화하겠다고 밝혔음. 한국군도 드론전투단·분대급 드론 전력화를 추진 중인 만큼, 연합사단의 교육·인증 체계는 직접 참고하고 연합 운용 절차를 맞출 기회임."
+  },
+  {
+   "sector": "국방",
+   "title": "드론 확산과 대드론 시장은 한 쌍",
+   "body": "76개 업체가 몰린 육군 상용 대드론 IDIQ(2억 달러)는 대드론 수요가 대규모 조달 단계로 들어섰음을 보여줌. 통신이 끊긴 환경에서 소형 무인기 기상 지원을 시험한 공군 기상팀 사례처럼, 드론 운용은 탐지·대응·기상·통신까지 생태계 전체를 함께 키워야 함."
+  },
+  {
+   "sector": "항공",
+   "title": "구형 전력의 수명 연장이 꾸준한 돈줄",
+   "body": "F-16 블록40/42용 신형 피아식별장비(최대 4억2,100만 달러), B-2 배기관 수리, B-52 엔진 교체(CERP) 수정 계약이 한날 나왔음. KF-16 성능개량과 FA-50 수출기 후속지원을 맡은 KAI 등 국내 업계에도 기체 수명 연장·후속지원 사업의 비중이 커질 것임."
+  }
+ ],
+ "sources": ["미 전쟁부(war.gov)"],
+ "articles": [
+  {
+   "id": "20261212-1",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": ["국방"],
+   "topic_kr": "무인기·드론",
+   "title": "2nd Infantry Division Expands Aerial Reconnaissance With New Drones",
+   "title_kr": "주한미군 2사단, 신형 소형 드론으로 분대급 공중정찰 확대",
+   "summary": "평택 캠프 험프리스의 미 2사단/한미연합사단이 11월 육군 단거리정찰(SRR) 2단계 사업의 일환으로 스카이디오 X10D 소형 무인기 보급과 운용자 교육을 시작했음. 열영상·고해상도 카메라, 3차원 스캔, 자율 비행 기능을 갖춰 기존에 상급 부대에 몰려 있던 공중 정찰을 중대·소대·분대 수준까지 넓히며, 여러 병과의 무인기 운용 자격을 표준화하는 과정도 만들 계획임. 한국군의 분대급 드론 전력화와 연합 운용 절차 정립에 직접 참고할 만한 사례임.",
+   "keywords": ["스카이디오", "X10D", "단거리정찰", "한미연합사단", "소형 무인기", "캠프 험프리스"],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4673947/2nd-infantry-division-expands-aerial-reconnaissance-with-new-drones/",
+   "brief": false
+  },
+  {
+   "id": "20261212-2",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": ["국방"],
+   "topic_kr": "무인기·드론",
+   "title": "Combat Weather Squadron Airmen Demonstrate Capabilities During Training Center Rotation",
+   "title_kr": "미 공군 전투기상팀, 통신 두절 환경에서 기상 지원·드론 운용 예보 시험",
+   "summary": "미 공군 18전투기상대대 3파견대가 국가훈련센터(NTC) 순환훈련에서 육군 기갑여단을 지원하며, 100시간 이상의 기상 모델 자료를 현지에 저장하는 지원 키트를 처음 야전에서 썼음. 네트워크 없이 사흘 넘게 운용하면서도 예보 정확도 90% 이상을 냈고, 메이븐 스마트 시스템으로 현장 관측·영상을 주고받으며 소형 무인기용 임무 기상 예보를 따로 만들어 제공했음. 단절된 환경에서 드론 작전을 뒷받침하는 기상정보의 중요성을 보여줌.",
+   "keywords": ["전투기상", "통신 두절", "메이븐", "소형 무인기", "국가훈련센터"],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4673919/combat-weather-squadron-airmen-demonstrate-capabilities-during-training-center/",
+   "brief": false
+  },
+  {
+   "id": "20261212-3",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["항공", "국방"],
+   "topic_kr": "전투기·훈련기",
+   "title": "Contracts for Dec. 11, 2026 — BAE Systems: Advanced IFF Hardware for F-16 Block 40/42",
+   "title_kr": "BAE 시스템스, F-16 블록40/42 신형 피아식별장비 최대 4억2,100만 달러 계약",
+   "summary": "미 공군이 BAE 시스템스와 F-16 블록40/42용 신형 피아식별(AIFF) 장비 공급과 수리·고객지원을 묶은 최대 4억2,100만 달러 수의계약을 맺었음. 계약 기간은 2037년까지로, 구형 F-16의 운용 수명을 길게 보고 항전 장비를 갱신하는 흐름임. KF-16 성능개량과 FA-50 등 국산 기체의 피아식별 체계 호환성 관리에도 참고가 됨.",
+   "keywords": ["피아식별", "F-16", "BAE 시스템스", "항전 개량", "미 공군"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261212-4",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방"],
+   "topic_kr": "대드론",
+   "title": "Contracts for Dec. 11, 2026 — D-Fend Solutions: Commercial Counter-UAS Capabilities",
+   "title_kr": "디펜드 솔루션스, 육군 상용 대드론 장비 2억 달러 IDIQ 수주",
+   "summary": "미 육군이 소기업 디펜드 솔루션스와 상용 대드론(C-UAS·C-sUAS) 능력을 조달하는 2억 달러 규모 IDIQ 계약을 맺었음. 인터넷 공모에 76곳이 응찰할 만큼 경쟁이 치열했고, 계약 기간은 2029년까지로 주문마다 배치 장소와 예산을 정함. 상용 대드론 기술을 빠르게 사들이는 조달 방식이 자리 잡고 있음.",
+   "keywords": ["대드론", "디펜드 솔루션스", "상용 기술", "IDIQ", "미 육군"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261212-5",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["항공", "국방"],
+   "topic_kr": "MRO·정비",
+   "title": "Contracts for Dec. 11, 2026 — Northrop Grumman: B-2 Tailpipe Assembly Repair",
+   "title_kr": "노스럽그러먼, B-2 폭격기 배기관 조립체 수리 1억4,100만 달러 계약",
+   "summary": "미 공군 지속지원센터가 노스럽그러먼과 B-2 스텔스 폭격기 배기관(테일파이프) 조립체 수리를 위한 약 1억4,100만 달러 수의계약을 맺었음. 2031년까지 진행되며, B-21 전력화 전까지 B-2 가동률을 지키기 위한 정비 투자로 볼 수 있음.",
+   "keywords": ["B-2", "노스럽그러먼", "스텔스 폭격기", "정비", "배기관"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261212-6",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["항공", "국방"],
+   "topic_kr": "항공엔진·추진",
+   "title": "Contracts for Dec. 11, 2026 — Boeing: B-52 CERP EMD Task Order Modification",
+   "title_kr": "보잉, B-52 상용엔진 교체(CERP) 개발 지원 3천만 달러 수정 계약",
+   "summary": "보잉이 B-52 상용엔진 교체 사업(CERP) 체계개발 과제에 정부 인력 현장 지원과 교범·기술지시서 개정을 추가하는 약 2,990만 달러 수정 계약을 받았음. 이로써 해당 과제의 누적 규모는 약 20억7천만 달러가 됐고, 작업은 2033년까지 이어짐.",
+   "keywords": ["B-52", "CERP", "엔진 교체", "보잉", "기술교범"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261212-7",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방"],
+   "topic_kr": "정찰·신호정보",
+   "title": "Contracts for Dec. 11, 2026 — University of Kansas: EM Spectrum Sensing and MIMO Radar R&D",
+   "title_kr": "캔자스대, 육군 전자기 스펙트럼 감지·MIMO 레이더 연구 2,780만 달러 계약",
+   "summary": "미 육군이 캔자스대 연구센터와 전자기 스펙트럼 감지, 방향 탐지, 다중입출력(MIMO) 레이더에 관한 기초 연구개발을 맡기는 약 2,780만 달러 IDIQ 계약을 맺었음. 2031년까지 주문 단위로 과제를 발주하며, 전자전·드론 탐지에 쓰일 감지 기술 기반을 대학과 함께 다지는 사례임.",
+   "keywords": ["전자기 스펙트럼", "MIMO 레이더", "방향 탐지", "캔자스대", "미 육군"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/",
+   "brief": false
+  }
+ ]
+}

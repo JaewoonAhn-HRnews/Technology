@@ -498,6 +498,18 @@
    "type": "tech",
    "name": "엔진 자산·풀",
    "rx": "엔진 풀|CF34|CFM56|BeauTech|FTAI"
+  },
+  {
+   "id": "o-skydio",
+   "type": "org",
+   "name": "스카이디오",
+   "rx": "Skydio|스카이디오|X10D"
+  },
+  {
+   "id": "t-iff",
+   "type": "tech",
+   "name": "피아식별(IFF)",
+   "rx": "피아식별|\\bIFF\\b|AIFF"
   }
  ]
 }
