@@ -1,0 +1,264 @@
+{
+ "id": "2026-12-14",
+ "date": "2026-12-14",
+ "title": "국방·항공·우주 뉴스레터 2026.12.14",
+ "headline": "AI 붐, 항공우주 공급망을 압박",
+ "key_theme": "AI 데이터센터 확충이 항공우주와 자원·인력을 다투는 새 공급망 변수로 떠올랐고, MRO 분야에서는 인도 수요 내재화와 APU 부품난 대응이 화두였음. 국방에선 SiAW 개발 시험, 우주에선 스타십의 플로리다 진출이 눈에 띔.",
+ "insights": [
+  {
+   "sector": "항공",
+   "title": "AI 인프라가 항공우주 공급망의 경쟁자로",
+   "body": "데이터센터 건설이 전력기기·전자부품·숙련 인력을 빨아들이면서 증산 중인 항공우주 업계와 직접 경쟁하게 됐음. KF-21 양산과 FA-50 수출 물량을 동시에 소화해야 하는 KAI도 전력전자·반도체 부품 장기계약과 인력 확보 전략을 미리 점검할 시점임."
+  },
+  {
+   "sector": "국방",
+   "title": "스텔스기 내부무장 타격체계 경쟁",
+   "body": "미 공군 SiAW가 주요 개발 비행시험을 통과하며 F-35 내부 무장창 기반 종심 타격 능력이 가시화되고 있음. KF-21 블록Ⅱ의 공대지 능력과 내부무장창 구상에서도 이런 스탠드인 무기 체계와의 통합 소요를 함께 검토할 필요가 있음."
+  },
+  {
+   "sector": "항공",
+   "title": "MRO는 협력·내재화 두 갈래로",
+   "body": "인도는 늘어나는 기단 정비를 자국 안에서 소화하려 하고, IATP는 APU 부족을 회원사 공동 플랫폼으로 풀려 함. 부품난이 길어질수록 자산 공유와 지역 내재화가 동시에 진행되므로, 국내 MRO 업체는 아시아 지역 허브 역할과 풀링 협력 참여를 함께 노려볼 만함."
+  },
+  {
+   "sector": "우주",
+   "title": "스타십, 동부 발사 거점 확보 임박",
+   "body": "스타십·슈퍼헤비 첫 세트가 플로리다에 도착하며 케네디우주센터 발사가 가시권에 들어왔음. 대형 재사용 발사체의 발사 빈도가 높아지면 소형·중형 위성 발사 단가가 더 내려갈 수 있어, 우주항공청의 차세대 발사체·발사 서비스 전략에도 시장 변화 변수로 작용함."
+  }
+ ],
+ "sources": [
+  "Aviation Week"
+ ],
+ "articles": [
+  {
+   "id": "20261214-1",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "공급망",
+   "title": "Opinion: Aerospace Supply Chain’s Next Headache—The AI Build-Out",
+   "title_kr": "[칼럼] 항공우주 공급망의 다음 골칫거리, AI 인프라 확충",
+   "summary": "케빈 마이클스는 AI 데이터센터 건설 붐이 전력 설비·전기 부품·숙련 인력·소재를 놓고 항공우주 산업과 경쟁하게 되면서, 이미 한계에 몰린 항공우주 공급망에 새로운 압박이 더해지고 있다고 지적함. 생산 확대와 정비 수요를 동시에 감당해야 하는 업계에 자원 쟁탈이라는 변수가 추가된 셈임. KAI 등 국내 업체도 KF-21·FA-50 증산 국면에서 전력전자·반도체·인력 확보 경쟁이 심해질 수 있음을 염두에 둘 필요가 있음.",
+   "keywords": [
+    "공급망",
+    "AI 데이터센터",
+    "인력 부족",
+    "소재",
+    "케빈 마이클스"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Opinion%3A+Aerospace+Supply+Chain%E2%80%99s+Next+Headache%E2%80%94The+AI+Build-Out%22",
+   "brief": false
+  },
+  {
+   "id": "20261214-2",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Southwest Nears First MAX 7; Details Isolated Leisure Demand Dip",
+   "title_kr": "사우스웨스트, 첫 737 MAX 7 인도 임박…일부 레저 수요 둔화 설명",
+   "summary": "사우스웨스트항공이 오랫동안 인증이 지연돼 온 보잉 737 MAX 7의 첫 기체 인수를 앞두고 있으며, 최근 나타난 레저 여객 수요 둔화는 특정 구간에 국한된 현상이라고 설명한 것으로 보임. (헤드라인 기준)",
+   "keywords": [
+    "사우스웨스트항공",
+    "737 MAX 7",
+    "보잉",
+    "레저 수요"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Southwest+Nears+First+MAX+7%3B+Details+Isolated+Leisure+Demand+Dip%22",
+   "brief": true
+  },
+  {
+   "id": "20261214-3",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "유도무기",
+   "title": "SiAW Completes ‘Important’ Development Flight Test",
+   "title_kr": "SiAW 공대지 미사일, ‘중요한’ 개발 비행시험 완료",
+   "summary": "미 공군의 스탠드인 공격무기(SiAW) 사업이 개발 단계의 주요 비행시험을 마친 것으로 전해짐. SiAW는 F-35 등 스텔스 전투기 내부 무장창에 탑재해 방공망 깊숙한 이동식 표적을 타격하도록 개발 중인 무기로, 이번 시험은 전력화 일정의 중요한 관문으로 평가됨. (헤드라인 기준)",
+   "keywords": [
+    "SiAW",
+    "스탠드인 공격무기",
+    "노스럽그러먼",
+    "F-35",
+    "비행시험"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22SiAW+Completes+%E2%80%98Important%E2%80%99+Development+Flight+Test%22",
+   "brief": true
+  },
+  {
+   "id": "20261214-4",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사체",
+   "title": "First SpaceX Starship-Super Heavy Arrives In Florida",
+   "title_kr": "스페이스X 스타십·슈퍼헤비 첫 기체 플로리다 도착",
+   "summary": "스페이스X의 스타십·슈퍼헤비 발사체 첫 세트가 텍사스 스타베이스를 떠나 플로리다에 도착함. 케네디우주센터에서의 첫 스타십 발사 준비가 본격화되는 신호로, 동부 해안 발사 거점 확보는 발사 빈도 확대와 아르테미스 달 착륙선 일정에 영향을 줄 전망임. (헤드라인 기준)",
+   "keywords": [
+    "스타십",
+    "슈퍼헤비",
+    "스페이스X",
+    "케네디우주센터",
+    "플로리다"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22First+SpaceX+Starship-Super+Heavy+Arrives+In+Florida%22",
+   "brief": true
+  },
+  {
+   "id": "20261214-5",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 생산",
+   "title": "Data: Airbus & Boeing Deliveries For November 2026",
+   "title_kr": "[데이터] 에어버스·보잉 2026년 11월 인도 실적",
+   "summary": "에어버스와 보잉의 2026년 11월 항공기 인도 실적을 기종별로 정리한 AWIN 데이터 자료임. 연말 목표 달성을 위한 막판 인도 속도를 가늠할 수 있으며, 동체·부품을 납품하는 KAI 민수 기체구조 사업의 물량 흐름을 읽는 지표로도 유용함. (헤드라인 기준)",
+   "keywords": [
+    "에어버스",
+    "보잉",
+    "인도 실적",
+    "AWIN",
+    "민항기 생산"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Data%3A+Airbus+%26+Boeing+Deliveries+For+November+2026%22",
+   "brief": true
+  },
+  {
+   "id": "20261214-6",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "회전익",
+   "title": "Debrief: China Revisits Heavy Lifting Helicopter Design",
+   "title_kr": "[디브리프] 중국, 대형 수송 헬기 설계 재검토",
+   "summary": "그레이엄 워릭의 디브리프로, 중국이 대형 화물 수송용 헬리콥터 설계를 다시 손보고 있다는 내용임. 러시아와의 공동개발이 지지부진했던 대형 헬기 사업을 자체 설계로 재추진하는 흐름으로 보이며, 수리온 이후 국내 차세대 회전익 사업의 소요 판단에도 참고가 됨. (헤드라인 기준)",
+   "keywords": [
+    "중국",
+    "대형 헬기",
+    "수송 헬기",
+    "회전익",
+    "AVIC"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Debrief%3A+China+Revisits+Heavy+Lifting+Helicopter+Design%22",
+   "brief": true
+  },
+  {
+   "id": "20261214-7",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "World Air Transport Leaders Lauded At ATW Awards",
+   "title_kr": "ATW 항공산업 공로상, 밀라노서 세계 항공사·공항 리더 시상",
+   "summary": "제52회 ATW 항공산업 공로상 시상식이 밀라노 갈라 만찬에서 열려 우수 항공사와 공항, 업계 리더들이 상을 받았음. 한 해 동안 운항 성과와 서비스·경영 혁신을 보여준 주체들을 조명하는 행사임.",
+   "keywords": [
+    "ATW 어워드",
+    "항공사",
+    "공항",
+    "밀라노"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22World+Air+Transport+Leaders+Lauded+At+ATW+Awards%22",
+   "brief": false
+  },
+  {
+   "id": "20261214-8",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "Podcast: Can India Meet Its Own MRO Demand?",
+   "title_kr": "[팟캐스트] 인도는 자국 MRO 수요를 스스로 감당할 수 있나",
+   "summary": "에디터들이 인도의 항공기 정비 현황을 짚으며, 아직 해외로 나가는 정비 작업이 무엇인지와 빠르게 기단을 늘리는 인도 항공사들이 애프터마켓에 어떻게 접근하는지를 논의함. 대규모 주문으로 급증하는 정비 수요를 국내 역량이 따라갈 수 있는지가 핵심 쟁점임. 인도 MRO 내재화 정책은 한국 항공 MRO 업체의 해외 수주 기회와 경쟁 구도에도 영향을 줌.",
+   "keywords": [
+    "인도",
+    "MRO",
+    "애프터마켓",
+    "항공사 기단 확대",
+    "팟캐스트"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Podcast%3A+Can+India+Meet+Its+Own+MRO+Demand%3F%22",
+   "brief": false
+  },
+  {
+   "id": "20261214-9",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "JetBlue Tech Ops Deploys Startup Tool For MRO, Plans Use-Case Expansion",
+   "title_kr": "제트블루 정비본부, 스타트업 정비 도구 도입하고 활용 확대 계획",
+   "summary": "제트블루 기술운영 조직이 스타트업이 개발한 정비용 소프트웨어 도구를 현장에 배치했고, 적용 분야를 더 넓힐 계획인 것으로 보임. 항공사 정비 부문에서 신생 기업의 디지털·AI 도구 도입이 늘어나는 흐름을 보여줌. (헤드라인 기준)",
+   "keywords": [
+    "제트블루",
+    "정비 디지털화",
+    "스타트업",
+    "MRO 소프트웨어"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22JetBlue+Tech+Ops+Deploys+Startup+Tool+For+MRO%2C+Plans+Use-Case+Expansion%22",
+   "brief": true
+  },
+  {
+   "id": "20261214-10",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "IATP Explores Shared Platform To Ease APU Supply Challenges",
+   "title_kr": "IATP, 보조동력장치(APU) 공급난 완화 위한 공유 플랫폼 검토",
+   "summary": "항공사 간 부품·장비 공유 협의체인 IATP가 보조동력장치(APU) 부족 문제를 덜기 위해 회원사 간 공동 활용 플랫폼을 모색하고 있음. 정비 부품 수급난이 장기화되면서 협력형 자산 풀링이 대안으로 떠오르는 흐름임. (헤드라인 기준)",
+   "keywords": [
+    "IATP",
+    "APU",
+    "보조동력장치",
+    "부품 공유",
+    "공급난"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22IATP+Explores+Shared+Platform+To+Ease+APU+Supply+Challenges%22",
+   "brief": true
+  },
+  {
+   "id": "20261214-11",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 시장",
+   "title": "Daily Memo: Waiting For The New Age To Arrive",
+   "title_kr": "[데일리 메모] 새 시대의 도래를 기다리며",
+   "summary": "그레이엄 워릭의 데일리 메모로, 항공 산업이 기대해 온 새 기술 시대가 좀처럼 오지 않는 현실을 짚은 칼럼으로 보임. 신기술 상용화가 지연되는 배경과 업계의 기대 사이 간극을 다룬 것으로 추정됨. (헤드라인 기준)",
+   "keywords": [
+    "그레이엄 워릭",
+    "신기술",
+    "상용화 지연",
+    "데일리 메모"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Daily+Memo%3A+Waiting+For+The+New+Age+To+Arrive%22",
+   "brief": true
+  }
+ ]
+}

@@ -510,6 +510,12 @@
    "type": "tech",
    "name": "피아식별(IFF)",
    "rx": "피아식별|\\bIFF\\b|AIFF"
+  },
+  {
+   "id": "p-siaw",
+   "type": "program",
+   "name": "SiAW",
+   "rx": "SiAW|스탠드인 공격무기|Stand-in Attack"
   }
  ]
 }
