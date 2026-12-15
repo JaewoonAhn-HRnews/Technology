@@ -516,6 +516,30 @@
    "type": "program",
    "name": "SiAW",
    "rx": "SiAW|스탠드인 공격무기|Stand-in Attack"
+  },
+  {
+   "id": "p-aegis",
+   "type": "program",
+   "name": "이지스",
+   "rx": "이지스|AEGIS|Aegis"
+  },
+  {
+   "id": "p-c390",
+   "type": "program",
+   "name": "C-390",
+   "rx": "C-390"
+  },
+  {
+   "id": "r-tw",
+   "type": "region",
+   "name": "대만",
+   "rx": "대만|Taiwan"
+  },
+  {
+   "id": "t-nuke",
+   "type": "tech",
+   "name": "핵억제·전략군",
+   "rx": "핵억제|전략핵|전략군|SSBN|탄도미사일 잠수함|nuclear deterr"
   }
  ]
 }

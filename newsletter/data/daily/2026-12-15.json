@@ -1,0 +1,371 @@
+{
+ "id": "2026-12-15",
+ "date": "2026-12-15",
+ "title": "국방·항공·우주 뉴스레터 2026.12.15",
+ "headline": "美 해군, 전략군 전담 9함대 창설",
+ "key_theme": "미 해군이 SSBN·E-6B를 묶은 9함대를 세워 해상 핵억제 지휘체계를 정비했고, 한국은 첫 C-390 수송기를 도입했음. 항공 쪽에선 777X GE9X 추가 지연 우려, 중국 '톈산' 엔진, 엔진 리스 신설 등 엔진이 공통 화두였음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "해상 핵억제 지휘체계의 정식화",
+   "body": "9함대 창설로 미 전략사령부 예하 해군 전략군이 번호함대 체계로 편입됐음. SSBN 운용의 지휘 효율이 높아지면 한반도 전개를 포함한 확장억제 가시성 강화 논의도 이 지휘선을 통해 이뤄질 가능성이 큼."
+  },
+  {
+   "sector": "항공",
+   "title": "엔진이 다시 병목으로",
+   "body": "777X는 GE9X 문제로 추가 지연 우려가 나오고, 중국은 '톈산' 엔진으로 자립 수준을 높였으며, 예비 엔진 수요를 노린 리스 플랫폼도 새로 생겼음. 기체보다 엔진이 일정과 전력화를 좌우하는 구도가 뚜렷해, KF-21 엔진 국산화 로드맵의 중요성이 더 커졌음."
+  },
+  {
+   "sector": "국방",
+   "title": "C-390 도입과 산업협력 이행",
+   "body": "한국 공군이 첫 C-390을 받으며 대형수송기 2차 사업이 전력화 단계에 들어섰음. 남은 관건은 국내 정비 기반 구축과 약속된 산업협력 물량의 실제 이행으로, KAI 등 국내 업체의 부품·MRO 참여 폭을 지켜볼 필요가 있음."
+  },
+  {
+   "sector": "국방",
+   "title": "동맹 FMS 유지계약 속 한국 몫",
+   "body": "이지스 FMS 유지계약에 한국 자금이 17% 포함됐고, 폴란드는 M-코드 항재밍 수신기를 사들였음. 미국산 체계의 최신화 비용이 지속적으로 발생하는 만큼, 이지스 구축함과 폴란드 수출 FA-50 등에서 통합·유지 요구를 사전에 반영하는 계약 관리가 중요함."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "id": "20261215-1",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "우주"
+   ],
+   "topic_kr": "중국 군사력",
+   "title": "Podcast: How Ready Is China For A Taiwan Attack?",
+   "title_kr": "[팟캐스트] 중국은 대만 침공에 얼마나 준비돼 있나",
+   "summary": "Aviation Week 편집진이 주하이 에어쇼에서 공개된 중국 무기체계와 최근 중국의 군사 우주 활동을 근거로, 베이징의 양안 상륙 작전 준비 수준을 따져 보는 팟캐스트임. 항공·미사일·우주 자산의 동시 확충이 실제 작전 능력으로 얼마나 이어졌는지가 논점임. 대만해협 유사시 주한미군 전력 차출과 한반도 감시 공백 가능성도 있어 우리 군 정찰·대비 태세 점검과 직결되는 주제임.",
+   "keywords": [
+    "중국",
+    "대만",
+    "주하이 에어쇼",
+    "군사 우주",
+    "양안 위기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Podcast%3A+How+Ready+Is+China+For+A+Taiwan+Attack%3F%22",
+   "brief": false
+  },
+  {
+   "id": "20261215-2",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 생산",
+   "title": "Airbus CEO Confident Of Meeting Record 2026 Delivery Target",
+   "title_kr": "에어버스 CEO, 2026년 사상 최대 인도 목표 달성 자신",
+   "summary": "에어버스 최고경영자가 공급망 제약 속에서도 올해 역대 최다 수준으로 잡은 항공기 인도 목표를 연말까지 채울 수 있다고 밝힌 것으로 보임. (헤드라인 기준)",
+   "keywords": [
+    "에어버스",
+    "인도 목표",
+    "민항기 생산",
+    "공급망"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Airbus+CEO+Confident+Of+Meeting+Record+2026+Delivery+Target%22",
+   "brief": true
+  },
+  {
+   "id": "20261215-3",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 개발",
+   "title": "Boeing 777X Could Face Further Delay As GE Pursues Alternate GE9X Fix",
+   "title_kr": "GE9X 엔진 대체 해법 모색에 보잉 777X 추가 지연 우려",
+   "summary": "GE가 777X용 GE9X 엔진 문제에 대해 다른 개선 방안을 추진하면서, 이미 여러 차례 미뤄진 777X 인증·인도 일정이 더 늦어질 수 있다는 관측임. (헤드라인 기준)",
+   "keywords": [
+    "777X",
+    "GE9X",
+    "GE 에어로스페이스",
+    "보잉",
+    "인증 지연"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Boeing+777X+Could+Face+Further+Delay+As+GE+Pursues+Alternate+GE9X+Fix%22",
+   "brief": true
+  },
+  {
+   "id": "20261215-4",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "수송기",
+   "title": "South Korea Inducts First C-390 Transport Aircraft",
+   "title_kr": "한국 공군, 첫 C-390 수송기 도입",
+   "summary": "한국이 엠브라에르 C-390 밀레니엄 수송기 첫 기체를 공군 전력으로 받아들였다는 소식임. 대형수송기 2차 사업으로 선정된 기종이 실제 인수 단계에 들어선 것으로, 공중급유 겸용 가능성과 국내 정비·부품 협력(산업협력) 이행이 향후 관심사임. (헤드라인 기준)",
+   "keywords": [
+    "C-390",
+    "엠브라에르",
+    "대형수송기",
+    "한국 공군",
+    "산업협력"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22South+Korea+Inducts+First+C-390+Transport+Aircraft%22",
+   "brief": true
+  },
+  {
+   "id": "20261215-5",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "초음속 민항기",
+   "title": "Daily Memo: Civil Supersonic Revival Ambitions Gain Traction",
+   "title_kr": "[데일리 메모] 민간 초음속 여객기 부활 구상, 동력 얻어",
+   "summary": "콩코드 퇴역 이후 끊겼던 민간 초음속 비행을 되살리려는 개발사·규제 움직임이 다시 힘을 받고 있다는 AWIN 분석임. 소닉붐 규제 완화 논의와 개발사 투자 흐름이 함께 다뤄진 것으로 보임. (헤드라인 기준)",
+   "keywords": [
+    "초음속 여객기",
+    "소닉붐",
+    "AWIN",
+    "민항기 개발"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Daily+Memo%3A+Civil+Supersonic+Revival+Ambitions+Gain+Traction%22",
+   "brief": true
+  },
+  {
+   "id": "20261215-6",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "항공엔진·추진",
+   "title": "Debrief: Tianshan Raises Bar For China’s Aircraft Engine Industry",
+   "title_kr": "[디브리프] '톈산' 엔진, 중국 항공엔진 산업 수준 끌어올려",
+   "summary": "중국이 내놓은 '톈산' 계열 항공엔진이 그간 약점으로 꼽혀 온 중국 엔진 산업의 기술 수준을 한 단계 높였다는 AWIN 분석임. 엔진 자립은 중국 전투기·수송기 양산 속도와 직결되는 요소임. KF-21 엔진 국산화를 추진 중인 한국에도 비교 기준이 될 만한 사례임. (헤드라인 기준)",
+   "keywords": [
+    "중국",
+    "톈산",
+    "항공엔진",
+    "엔진 자립",
+    "AWIN"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Debrief%3A+Tianshan+Raises+Bar+For+China%E2%80%99s+Aircraft+Engine+Industry%22",
+   "brief": true
+  },
+  {
+   "id": "20261215-7",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Somali Airlines Returns 35 Years After Shutdown",
+   "title_kr": "소말리항공, 운항 중단 35년 만에 재출범",
+   "summary": "소말리아가 내전 등으로 오랫동안 멈춰 있던 국적 항공사 소말리항공을 12월 13일 다시 띄웠음. 약 35년 공백을 깬 상징적 재출범으로, 국가 항공 인프라 재건의 신호로 읽힘.",
+   "keywords": [
+    "소말리항공",
+    "소말리아",
+    "국적 항공사",
+    "재출범"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Somali+Airlines+Returns+35+Years+After+Shutdown%22",
+   "brief": false
+  },
+  {
+   "id": "20261215-8",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "객실 인테리어",
+   "title": "Sustainability Push Reshapes Aircraft Cabin Upholstery Designs",
+   "title_kr": "친환경 요구가 항공기 객실 시트 소재 설계를 바꾼다",
+   "summary": "항공기 객실 디자이너들이 더 가볍고 재활용하기 쉬운 좌석·내장 커버 소재를 찾고 있지만, 항공 안전 기준인 난연성 확보가 여전히 걸림돌이라는 내용임. 무게 절감과 순환성, 화재 안전 사이의 균형이 소재 선택의 핵심 과제로 떠올랐음.",
+   "keywords": [
+    "객실 인테리어",
+    "시트 커버",
+    "재활용 소재",
+    "난연성",
+    "경량화"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Sustainability+Push+Reshapes+Aircraft+Cabin+Upholstery+Designs%22",
+   "brief": false
+  },
+  {
+   "id": "20261215-9",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 자산·리스",
+   "title": "ELFC, Reichmuth Launch AVA Engine Leasing",
+   "title_kr": "ELFC·라이히무트, 엔진 리스사 'AVA' 설립",
+   "summary": "엔진 리스 업체 ELFC와 라이히무트가 손잡고 새 엔진 리스 플랫폼 AVA를 출범시켰다는 소식임. 신형 엔진 내구성 문제와 정비 적체로 예비 엔진 수요가 커진 시장을 겨냥한 것으로 보임. (헤드라인 기준)",
+   "keywords": [
+    "엔진 리스",
+    "ELFC",
+    "라이히무트",
+    "AVA",
+    "예비 엔진"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22ELFC%2C+Reichmuth+Launch+AVA+Engine+Leasing%22",
+   "brief": true
+  },
+  {
+   "id": "20261215-10",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Finnair Changes Its Fleet Planning, Forecasting",
+   "title_kr": "핀에어, 기단 계획·수요 예측 방식 개편",
+   "summary": "핀에어가 기단 운용 계획과 수요 예측 방법을 바꿨다는 내용으로, 인도 지연과 정비 불확실성이 커진 환경에 맞춘 조정으로 보임. (헤드라인 기준)",
+   "keywords": [
+    "핀에어",
+    "기단 계획",
+    "수요 예측",
+    "항공사 운영"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Finnair+Changes+Its+Fleet+Planning%2C+Forecasting%22",
+   "brief": true
+  },
+  {
+   "id": "20261215-11",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "지속가능 항공",
+   "title": "Carbon Analysis: A321XLR Way More Efficient Than Widebody Alternatives",
+   "title_kr": "[탄소 분석] A321XLR, 장거리 노선서 광동체보다 탄소효율 크게 앞서",
+   "summary": "AWIN 탄소 분석에서 장거리형 협동체 A321XLR이 같은 노선을 대체하는 광동체 기종보다 좌석당 배출 효율이 훨씬 높게 나왔다는 내용임. 중장거리 노선의 협동체 전환이 탈탄소 수단이 될 수 있음을 시사함. (헤드라인 기준)",
+   "keywords": [
+    "A321XLR",
+    "탄소 배출",
+    "광동체",
+    "AWIN",
+    "에어버스"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Carbon+Analysis%3A+A321XLR+Way+More+Efficient+Than+Widebody+Alternatives%22",
+   "brief": true
+  },
+  {
+   "id": "20261215-12",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "MRO Industry Rolling Daily Updates (December 2026)",
+   "title_kr": "MRO 업계 일일 브리핑(2026년 12월)",
+   "summary": "12월 MRO 업계 단신 모음으로, 허니웰 에어로스페이스가 이스탄불의 비즈니스 항공 정비업체 게넬 하바즐륵을 튀르키예 내 항공전자·엔진·APU 공인 서비스센터로 지정한 소식과, CASC와 사프란의 A350 장비 정비 계약 체결 소식 등이 담겼음.",
+   "keywords": [
+    "MRO",
+    "허니웰",
+    "사프란",
+    "A350",
+    "APU"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22MRO+Industry+Rolling+Daily+Updates+%28December+2026%29%22",
+   "brief": false
+  },
+  {
+   "id": "20261215-13",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "핵억제·전략군",
+   "title": "Navy Establishes New Fleet, Strengthens Strategic Forces",
+   "title_kr": "미 해군, 전략군 전담 '9함대' 창설",
+   "summary": "미 해군참모총장이 12월 10일 탄도미사일 잠수함(SSBN), E-6B 머큐리 지휘통신기, 전략통신소를 묶어 지휘하는 미 9함대 창설을 발표했음. 기존 TF-114를 해체해 임무를 넘기며, 노퍽에 본부를 두고 6천여 명이 소속됨. 전략사령부에 대응하는 번호함대가 생기면서 해상 핵억제 지휘체계가 정식화된 것으로, 한미 핵협의그룹(NCG)과 SSBN 한반도 전개 논의에도 영향을 줄 수 있음.",
+   "keywords": [
+    "9함대",
+    "전략핵 잠수함",
+    "E-6B",
+    "전략사령부",
+    "핵억제"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4677245/navy-establishes-new-fleet-strengthens-strategic-forces/",
+   "brief": false
+  },
+  {
+   "id": "20261215-14",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "함정 전투체계",
+   "title": "Contracts for Dec. 14, 2026 — AEGIS FMS combat system baseline sustainment (Lockheed Martin)",
+   "title_kr": "록히드마틴, 한·일·호주·노르웨이 이지스 FMS 전투체계 유지 9,660만 달러",
+   "summary": "록히드마틴 RMS가 해외판매(FMS) 이지스 전투체계 베이스라인 유지 옵션을 약 9,660만 달러 규모로 따냈음. 일본(52%), 호주, 한국(약 556만 달러·17%), 노르웨이 자금이 투입되며 2027년 말까지 수행함. 세종대왕급·정조대왕급 이지스 구축함을 운용하는 한국 해군의 전투체계 최신화와 직결되는 계약임.",
+   "keywords": [
+    "이지스",
+    "FMS",
+    "록히드마틴",
+    "전투체계",
+    "한국 해군"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261215-15",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "위성항법",
+   "title": "Contracts for Dec. 14, 2026 — NavStrike-M anti-jam M-code receivers for Poland (BAE Systems)",
+   "title_kr": "BAE, 폴란드향 항재밍 M-코드 GPS 수신기 'NavStrike-M' 2,110만 달러",
+   "summary": "BAE시스템즈가 폴란드 FMS 자금으로 NavStrike-M과 전략용 항재밍 빔포밍 M-코드 수신기 및 통합 키트를 공급하는 약 2,110만 달러 계약을 단독 수주했음. 전자전 환경에서 정밀유도무기·항공기 항법을 지키는 군용 GPS 수요가 유럽에서 커지고 있음을 보여 줌. FA-50 폴란드 수출형 등 한국산 플랫폼에도 M-코드 통합 요구가 이어질 수 있음.",
+   "keywords": [
+    "M-코드",
+    "항재밍",
+    "GPS",
+    "BAE시스템즈",
+    "폴란드"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261215-16",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "수중 시험평가",
+   "title": "Contracts for Dec. 14, 2026 — British Undersea Test and Evaluation Center HGMS/MFLA (Leidos)",
+   "title_kr": "레이도스, 영국 수중시험평가센터 계측 시스템 8,810만 달러",
+   "summary": "레이도스가 스코틀랜드 카일 오브 로칼시 인근 영국 수중시험평가센터(BUTEC)에 고이득 계측 시스템과 중주파 선배열 센서를 설계·설치하는 약 8,810만 달러 IDIQ 계약을 받았음. 국제협정에 따른 수의계약이며 2031년 11월 완료 예정으로, 잠수함·수중무기의 음향 특성 시험 능력을 높이는 사업임.",
+   "keywords": [
+    "레이도스",
+    "BUTEC",
+    "수중 음향",
+    "잠수함",
+    "영국"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/",
+   "brief": false
+  }
+ ]
+}
