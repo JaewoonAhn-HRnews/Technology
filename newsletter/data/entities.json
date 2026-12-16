@@ -540,6 +540,30 @@
    "type": "tech",
    "name": "핵억제·전략군",
    "rx": "핵억제|전략핵|전략군|SSBN|탄도미사일 잠수함|nuclear deterr"
+  },
+  {
+   "id": "o-rocketlab",
+   "type": "org",
+   "name": "로켓랩",
+   "rx": "Rocket Lab|로켓랩"
+  },
+  {
+   "id": "o-hermeus",
+   "type": "org",
+   "name": "허미어스",
+   "rx": "Hermeus|허미어스"
+  },
+  {
+   "id": "t-mumt",
+   "type": "tech",
+   "name": "유무인 복합·협동전투기",
+   "rx": "유무인 복합|협동전투기|CCA|loyal wingman|MUM-T"
+  },
+  {
+   "id": "t-usm",
+   "type": "tech",
+   "name": "중고부품(USM)",
+   "rx": "USM|중고부품|사용가능부품"
   }
  ]
 }

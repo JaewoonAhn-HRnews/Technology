@@ -1,0 +1,218 @@
+{
+ "id": "2026-12-16",
+ "date": "2026-12-16",
+ "title": "국방·항공·우주 뉴스레터 2026.12.16",
+ "headline": "극초음속 시험·유무인 협업 속도전",
+ "key_theme": "허미어스 극초음속 시험 계약 확대와 에어버스의 유로파이터-CCA 통제 시험 등 차세대 전투 기술 검증이 이어졌고, 우주에서는 로켓랩의 수직계열화 전략이 주목받았음. 민항·MRO에서는 에어버스 신형 날개, 중국발 중고부품 제휴, 정비 디지털화가 화두였음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "빠른 반복 시험이 획득 경쟁력",
+   "body": "허미어스 계약 확대와 에어버스의 대리 리어젯 CCA 시험은 실기체 완성 전에 시험기로 개념을 반복 검증하는 방식이 주류가 되고 있음을 보여 줌. KF-21 연계 무인 편대기 개발에서도 대리기·디지털 시험을 조기에 활용하면 일정 위험을 줄일 수 있음."
+  },
+  {
+   "sector": "우주",
+   "title": "발사+위성 묶음 공급자의 부상",
+   "body": "로켓랩의 비아샛 군집위성 수주는 발사 서비스와 위성 제조를 함께 제공하는 기업이 고객을 끌어당긴다는 점을 확인시켰음. 우주항공청이 키우려는 국내 민간 발사·위성 기업에도 수직계열화 또는 컨소시엄형 공급 모델이 경쟁력의 관건이 될 수 있음."
+  },
+  {
+   "sector": "항공",
+   "title": "공급난이 바꾸는 부품·정비 생태계",
+   "body": "중국 퇴역 기체를 활용한 중고부품 제휴와 에미레이트의 페이퍼리스 정비는 신품 부품 부족과 정비 적체를 우회하려는 산업의 대응임. 차세대 협동체 날개 설계가 구체화되는 만큼 국내 기체 구조물 업체는 후속기 공급망 진입을 준비할 시점임."
+  }
+ ],
+ "sources": [
+  "Aviation Week"
+ ],
+ "articles": [
+  {
+   "id": "20261216-1",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "초음속·극초음속",
+   "title": "Hermeus Announces Expansion Of Hypersonic Test Program",
+   "title_kr": "허미어스, 美 국방부 극초음속 시험 계약 4배 이상 확대",
+   "summary": "스타트업 허미어스가 3년 전 국방부와 맺은 고속 항공기·시스템 개발·시험 계약의 규모를 네 배 넘게 늘려 받았음. 재사용형 극초음속 시험기를 빠르게 반복 비행시키는 방식에 대한 미 국방부의 신뢰가 커졌다는 신호로 읽힘. 극초음속 시험 인프라가 부족한 한국도 재사용 시험기 기반의 저비용 반복 시험 모델을 참고할 만함.",
+   "keywords": [
+    "허미어스",
+    "극초음속",
+    "시험기",
+    "미 국방부",
+    "스타트업"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Hermeus+Announces+Expansion+Of+Hypersonic+Test+Program%22",
+   "brief": false
+  },
+  {
+   "id": "20261216-2",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "유무인 복합",
+   "title": "Airbus Advances CCA Control From Eurofighter Using Surrogate Learjet",
+   "title_kr": "에어버스, 유로파이터에서 대리 리어젯으로 협동전투기(CCA) 통제 시험 진전",
+   "summary": "에어버스가 무인 협동전투기를 대신하는 리어젯 시험기를 유로파이터 조종석에서 지휘·통제하는 시험을 이어가며 유인기-무인기 협업 기술을 성숙시키고 있음. 실기체 없이 대리 항공기로 통제 알고리즘과 인터페이스를 먼저 검증하는 접근임. KF-21과 KAI의 무인 편대기 연계 구상에서도 대리기 기반 조기 검증 방식은 개발 위험을 줄이는 수단이 될 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "에어버스",
+    "유로파이터",
+    "협동전투기",
+    "CCA",
+    "유무인 복합",
+    "리어젯"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Airbus+Advances+CCA+Control+From+Eurofighter+Using+Surrogate+Learjet%22",
+   "brief": true
+  },
+  {
+   "id": "20261216-3",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Blue Origin Renamed Raven Spacecraft In Testing Prior To Launch",
+   "title_kr": "블루오리진, 이름 바꾼 '레이븐' 우주선 발사 전 시험 중",
+   "summary": "블루오리진이 명칭을 새로 붙인 레이븐 우주선을 발사에 앞서 지상 시험하고 있다는 소식임. 뉴글렌 발사체와 함께 궤도 서비스·수송 영역으로 사업을 넓히려는 흐름의 일부로 보임. (헤드라인 기준)",
+   "keywords": [
+    "블루오리진",
+    "레이븐",
+    "우주선",
+    "시험"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Blue+Origin+Renamed+Raven+Spacecraft+In+Testing+Prior+To+Launch%22",
+   "brief": true
+  },
+  {
+   "id": "20261216-4",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Vietnam Airlines Targets Fleet Deals, Freight Agreements",
+   "title_kr": "베트남항공, 기단 계약·화물 협력 추진",
+   "summary": "베트남항공이 신규 항공기 도입 계약과 화물 부문 제휴를 동시에 추진하며 성장 전략을 다듬고 있음. 동남아 항공 수요 회복 속에서 기단 확충과 화물 수익 다변화를 겨냥한 움직임으로 보임. Aerospace·MRO 다이제스트 양쪽에 실림. (헤드라인 기준)",
+   "keywords": [
+    "베트남항공",
+    "기단",
+    "항공화물",
+    "동남아"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Vietnam+Airlines+Targets+Fleet+Deals%2C+Freight+Agreements%22",
+   "brief": true
+  },
+  {
+   "id": "20261216-5",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Debrief: Viasat Constellation Win Validates Rocket Lab’s Strategy",
+   "title_kr": "[분석] 비아샛 군집위성 수주가 입증한 로켓랩의 전략",
+   "summary": "로켓랩이 비아샛의 위성 군집 사업을 따낸 것을 두고, 발사체와 위성 버스·부품을 함께 제공하는 수직계열화 전략이 통하고 있다는 분석임. 발사 서비스 회사에서 우주 시스템 공급자로 변신하는 사례로 주목됨. 발사체와 위성 제작을 묶어 경쟁력을 키우려는 한국 민간 우주기업과 우주항공청 산업 육성 방향에도 참고가 됨. (헤드라인 기준)",
+   "keywords": [
+    "로켓랩",
+    "비아샛",
+    "군집위성",
+    "수직계열화",
+    "위성 제조"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Debrief%3A+Viasat+Constellation+Win+Validates+Rocket+Lab%E2%80%99s+Strategy%22",
+   "brief": true
+  },
+  {
+   "id": "20261216-6",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 개발",
+   "title": "Airbus Hones In On New Narrowbody Wing Design",
+   "title_kr": "에어버스, 차세대 협동체 날개 설계 압축 단계",
+   "summary": "에어버스가 A320 후속 차세대 협동체에 쓸 새 날개 설계안을 좁혀 가고 있음. 날개는 연료 효율 개선의 핵심 요소여서 엔진 선택과 함께 후속기 출시 시기를 가늠하는 지표가 됨. 대형 개발 사업이 열리면 날개 구조물을 공급해 온 KAI 등 국내 기체 부품업체의 수주 기회와도 연결됨. (헤드라인 기준)",
+   "keywords": [
+    "에어버스",
+    "협동체",
+    "날개 설계",
+    "차세대 항공기",
+    "A320 후속"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Airbus+Hones+In+On+New+Narrowbody+Wing+Design%22",
+   "brief": true
+  },
+  {
+   "id": "20261216-7",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "AFRA-CAAC Accord Opens Door To New Chinese USM Partnerships",
+   "title_kr": "AFRA-중국민항국 협약 이후 중국과의 중고부품(USM) 제휴 확산",
+   "summary": "항공기 재활용 협회(AFRA)와 중국민용항공국(CAAC)의 협력이 성과를 내자 AvAir, GA Telesis, 루프트한자 테크닉 등이 중국 기업들과 중고 사용가능부품(USM) 제휴를 잇달아 맺고 있음. 신품 부품 공급난이 이어지는 가운데 중국 퇴역 기체가 새로운 부품 공급원으로 떠오르는 흐름임.",
+   "keywords": [
+    "중고부품",
+    "USM",
+    "중국민용항공국",
+    "AFRA",
+    "루프트한자 테크닉"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22AFRA-CAAC+Accord+Opens+Door+To+New+Chinese+USM+Partnerships%22",
+   "brief": false
+  },
+  {
+   "id": "20261216-8",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "Emirates Accelerates Paperless MRO Progress",
+   "title_kr": "에미레이트항공, 종이 없는 정비(MRO) 전환 가속",
+   "summary": "에미레이트항공이 정비 기록과 작업 지시를 전자화하는 페이퍼리스 MRO 전환에 속도를 내고 있음. 디지털 기록은 정비 추적성과 감항 감사 대응을 쉽게 해 대형 항공사의 정비 효율화 과제로 꼽힘. (헤드라인 기준)",
+   "keywords": [
+    "에미레이트항공",
+    "페이퍼리스",
+    "디지털 정비",
+    "MRO"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Emirates+Accelerates+Paperless+MRO+Progress%22",
+   "brief": true
+  },
+  {
+   "id": "20261216-9",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "방산업체 경영",
+   "title": "Daily Memo: Think Your Company Deserves A Premium? You Better Deliver",
+   "title_kr": "[데일리 메모] 기업가치 프리미엄을 원한다면 성과로 증명하라",
+   "summary": "항공우주·방산 기업들이 높은 주가 배수를 기대하려면 납기와 실적 약속을 실제로 지켜야 한다는 시장 관점의 칼럼임. 공급망 차질 속에서 투자자들이 계획보다 실행력을 평가하고 있다는 메시지로 읽힘. (헤드라인 기준)",
+   "keywords": [
+    "기업가치",
+    "납기",
+    "항공우주 산업",
+    "투자자"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Daily+Memo%3A+Think+Your+Company+Deserves+A+Premium%3F+You+Better+Deliver%22",
+   "brief": true
+  }
+ ]
+}
