@@ -1,0 +1,568 @@
+{
+ "id": "2026-12-17",
+ "date": "2026-12-17",
+ "title": "국방·항공·우주 뉴스레터 2026.12.17",
+ "headline": "한미, 전작권 목표연도 발표 예고",
+ "key_theme": "한미 국방장관이 펜타곤 회담 공동성명에서 2027년 초 SCM에서 전작권 전환 목표연도를 발표하기로 했고, 미국은 자율 수상선 보급과 산업기반 정책금융을 시험했음. 항공 쪽에선 센티넬 비용 급증, 튀르키예 칸 전투기, 트렌트 XWB-97·리프·GTF 등 엔진 내구성·정비가 화두였음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "전작권 전환 일정이 사업 일정을 끌어당긴다",
+   "body": "공동성명은 2027년 초 SCM에서 전작권 전환 목표연도를 발표한다고 못박았고, 한국은 2027년 역대 최대 국방예산을 예고했음. 목표연도가 정해지면 독자 감시정찰·지휘통제(정찰위성, 공중조기경보통제기, 무인기)와 KF-21 전력화 일정이 그에 맞춰 재조정될 가능성이 커, KAI 등 국내 업체에는 사업 일정이 앞당겨지는 압력과 기회가 함께 생김."
+  },
+  {
+   "sector": "국방",
+   "title": "대형 전략·전투기 사업의 비용·일정 리스크",
+   "body": "센티넬 ICBM 비용 추정치가 1,850억 달러까지 오르며 미 공군 다른 사업의 예산 여력을 압박하고 있음. 한편 튀르키예는 칸 시제기로 중요한 비행을 준비하고 있어, 신흥국 전투기 수출시장에서 KF-21과의 경쟁이 다가오고 있음."
+  },
+  {
+   "sector": "항공",
+   "title": "엔진 정비가 여전히 공급력의 병목",
+   "body": "트렌트 XWB-97 장착수명 2배 개량, IAI의 V2500 허브 자체 검사 승인, 중국남방항공의 리프-1A 라이선스, GTF·리프 지상 대기 데이터까지 엔진 내구성과 정비 역량이 하루 기사의 중심이었음. 정비 수요가 아시아·중동으로 퍼지는 만큼 국내 엔진 MRO 역량 확충 논의에도 참고가 됨."
+  },
+  {
+   "sector": "국방",
+   "title": "무인 보급과 정책금융으로 버티는 '지속력'",
+   "body": "미 육군은 자율 수상선으로 중남미 전구 재보급을 시험하고, 전략자본실은 금형·부품 제조사에 11억 달러대 대출을 약정했음. 전장 군수와 산업기반 병목을 기술과 금융으로 동시에 풀려는 접근임."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "id": "20261217-1",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "보도자료",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "한미동맹",
+   "title": "Joint Statement Between Secretary of War Pete Hegseth and Republic of Korea Minister of National Defense Kang Shin-chul",
+   "title_kr": "한미 국방장관 공동성명: 2027년 초 SCM서 전작권 전환 목표연도 발표",
+   "summary": "헤그세스 전쟁부 장관과 강신철 한국 국방부 장관이 12월 15일 펜타곤에서 만나 한반도·역내 안보 정세를 논의하고 동맹을 현재 위협에 맞게 유지하기로 했음. 양측은 2027년 초 미국에서 열릴 제58차 한미안보협의회의(SCM)에서 동맹 현대화를 논의하고 전시작전통제권 전환 목표연도를 발표하기로 했음. 전작권 전환 일정이 확정되면 한국군 독자 감시정찰·지휘통제 전력(정찰위성, 공중조기경보, 무인기 등) 확보 일정도 함께 앞당겨질 가능성이 큼.",
+   "keywords": [
+    "전작권 전환",
+    "SCM",
+    "한미동맹",
+    "헤그세스",
+    "강신철"
+   ],
+   "url": "https://www.war.gov/News/Releases/Release/Article/4679776/joint-statement-between-secretary-of-war-pete-hegseth-and-republic-of-korea-min/",
+   "brief": false
+  },
+  {
+   "id": "20261217-2",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "한미동맹",
+   "title": "Hegseth Hosts South Korean Counterpart at Pentagon",
+   "title_kr": "헤그세스, 펜타곤서 강신철 국방장관 맞아 '국방비 증액' 평가",
+   "summary": "헤그세스 장관은 이재명 대통령이 밝힌 2027년 국방비 8.2% 증액 등 한국의 군사력 강화 노력을 높이 평가하며 동맹이 매우 견고하다고 강조했음. 강 장관은 내년 국방예산이 역대 최대가 될 것이며 첨단기술·과학혁신을 군에 반영하겠다고 밝혔음. 두 장관의 공식 회담은 10월 필리핀 세부 회의에 이은 두 번째임. 예산 확대는 KF-21 양산, 무인·AI 체계 등 국내 항공·방산 사업의 재원 여건을 개선하는 요인임.",
+   "keywords": [
+    "한미 국방장관회담",
+    "국방예산",
+    "헤그세스",
+    "강신철",
+    "동맹 현대화"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4679661/hegseth-hosts-south-korean-counterpart-at-pentagon/",
+   "brief": false
+  },
+  {
+   "id": "20261217-3",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "해상 무인체계",
+   "title": "Army Launches First Theater Resupply Autonomous Surface Vessel",
+   "title_kr": "미 육군, 첫 자율 수상함 활용 전구 재보급 임무 착수",
+   "summary": "미 육군 서반구사령부가 찰스턴항에서 90일간의 해상 보급 임무를 시작하며 자율 수상선(ASV)을 전구 재보급에 처음 실전 투입했음. 6차례 항해로 식량·피복·건설자재·수리부품을 온두라스 소토카노, 관타나모, 파나마 인근 항구로 나르며, 4명이 교대로 탑승하고 육상 원격운용센터가 감시함. 비용·신뢰성·처리량 데이터는 2027~2028회계연도 교리와 획득 결정에 반영될 예정임.",
+   "keywords": [
+    "자율 수상선",
+    "USV",
+    "전구 보급",
+    "경합 군수",
+    "서반구사령부"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel/",
+   "brief": false
+  },
+  {
+   "id": "20261217-4",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "보도자료",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "방산 기반·공급망",
+   "title": "Department of War's Office of Strategic Capital Signs Conditional Loan Commitment of up to $1.125 Billion With Atomic Industries, Inc.",
+   "title_kr": "전략자본실(OSC), 금형·부품 제조사 아토믹 인더스트리스에 최대 11억 2,500만 달러 조건부 대출",
+   "summary": "전쟁부 전략자본실이 미시간주의 정밀 사출금형·부품 제조사 아토믹 인더스트리스에 최대 11억 2,500만 달러의 조건부 대출을 약정했음. 같은 규모의 민간자본과 합쳐 총 22억 5,000만 달러로 금형 설계·제작, 사출성형, 고압 다이캐스팅을 아우르는 국내 제조 캠퍼스를 짓는 구상임. 신규 무기 양산의 병목인 금형·치공구 역량을 정책금융으로 되살리려는 시도로, 증산 압박을 받는 국내 방산 협력업체 생태계에도 참고할 만한 모델임.",
+   "keywords": [
+    "전략자본실",
+    "OSC",
+    "금형",
+    "산업 기반",
+    "정책금융"
+   ],
+   "url": "https://www.war.gov/News/Releases/Release/Article/4679701/department-of-wars-office-of-strategic-capital-signs-conditional-loan-commitmen/",
+   "brief": false
+  },
+  {
+   "id": "20261217-5",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "장병 복지",
+   "title": "MyPay Mobile App Rolls Out, Seen as 'Boon' for Workforce",
+   "title_kr": "국방재정회계청, 급여 조회 'myPay' 모바일 앱 출시",
+   "summary": "국방재정회계청(DFAS)이 인사관리처와 함께 개발한 myPay 모바일 앱을 내놓아 장병·군무원·퇴역자가 급여명세, 세금 서류 등을 휴대폰에서 바로 확인할 수 있게 됐음. 기존 계정으로 로그인한 뒤 얼굴인식 등 생체인증 패스키를 쓸 수 있고, 향후 웹사이트 기능을 단계적으로 옮길 계획임. 헤그세스 장관이 내세운 급여체계 현대화 과제의 일환임.",
+   "keywords": [
+    "myPay",
+    "DFAS",
+    "모바일 앱",
+    "생체인증",
+    "급여 현대화"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4678324/mypay-mobile-app-rolls-out-seen-as-boon-for-workforce/",
+   "brief": false
+  },
+  {
+   "id": "20261217-6",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "전자전",
+   "title": "Contracts for Dec. 15, 2026 — AN/ALQ-99 Low Band Consolidated transmitters for EA-18G (Cobham)",
+   "title_kr": "코범, EA-18G 그라울러용 ALQ-99 저대역 송신기 13대 1,970만 달러",
+   "summary": "코범 어드밴스드 일렉트로닉 솔루션스가 EA-18G 그라울러의 AN/ALQ-99 전술재밍체계용 저대역 통합 송신기 13대를 조달하는 약 1,970만 달러 옵션을 받았음. 차세대 재머(NGJ) 도입이 진행 중이지만 기존 전자공격 능력의 가동률을 유지하려는 조치임. 한국 공군의 전자전기 확보 논의에서도 재머 세대 전환기 운용 공백 관리가 과제임을 보여 줌.",
+   "keywords": [
+    "ALQ-99",
+    "EA-18G",
+    "전자공격",
+    "재머",
+    "코범"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4678308/contracts-for-dec-15-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261217-7",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "회전익",
+   "title": "Contracts for Dec. 15, 2026 — V-22 hydraulic drive unit component repair (Woodward HRT)",
+   "title_kr": "우드워드 HRT, V-22 유압계통 구동장치 부품 119개 수리 910만 달러",
+   "summary": "우드워드 HRT가 V-22 오스프리 유압계통 구동장치 부품 119개를 수리하는 약 910만 달러 납품지시를 해군 보급체계사령부로부터 수의계약으로 받았음. 2028년 10월까지 캘리포니아 샌타클래리타에서 수행함. 틸트로터 기단의 가동률 확보를 위한 부품 수리 수요가 꾸준함을 보여 줌.",
+   "keywords": [
+    "V-22",
+    "오스프리",
+    "유압계통",
+    "부품 수리",
+    "우드워드"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4678308/contracts-for-dec-15-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261217-8",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "우주"
+   ],
+   "topic_kr": "미사일 방어",
+   "title": "Contracts for Dec. 16, 2026 — SMDC Design, Development, Demonstration and Integration II Domain 2 (5 awardees)",
+   "title_kr": "육군 우주·미사일방어사령부, 설계·개발·시연·통합(D3I) II 도메인2 9억 6,700만 달러 복수계약",
+   "summary": "헌츠빌의 포톤 어플럭스, 인트레피드, 시그니처 데이터 솔루션스, 코다 테크놀로지스, 피플텍 5개사가 육군 우주·미사일방어사령부(SMDC)의 D3I II 도메인2 사업 과제를 놓고 경쟁할 약 9억 6,700만 달러 계약을 받았음. 총 누적 액면가는 약 20억 5,000만 달러이며 18개사가 응찰했고 2034년 말까지 이어짐. 우주·미사일방어 기술 시제·통합을 중소기업 풀에 맡기는 방식으로, 국내 L-SAM·KAMD 체계 개발에서도 참고할 만한 조달 구조임.",
+   "keywords": [
+    "SMDC",
+    "미사일 방어",
+    "D3I",
+    "헌츠빌",
+    "복수계약"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4679649/contracts-for-dec-16-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261217-9",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "항공무장",
+   "title": "Contracts for Dec. 16, 2026 — GAU-21 .50-caliber machine guns quantity increase (FN Herstal)",
+   "title_kr": "FN 에르스탈, GAU-21 12.7mm 기관총 최대수량 1,340정으로 확대 2,060만 달러",
+   "summary": "벨기에 FN 에르스탈이 해군항공시스템사령부(NAVAIR) 계약의 GAU-21 기관총 최대 수량을 700정에서 1,340정으로, 중형 피벗 거치대를 50개에서 130개로 늘리는 약 2,060만 달러 수정계약을 받았음. 해군과 대외군사판매(FMS) 수요를 함께 반영했으며 2029년 12월까지 수행함. GAU-21은 헬기 도어건 등에 쓰여 회전익 무장 수요 증가를 보여 줌.",
+   "keywords": [
+    "GAU-21",
+    "FN 에르스탈",
+    "NAVAIR",
+    "도어건",
+    "FMS"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4679649/contracts-for-dec-16-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261217-10",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공엔진·추진",
+   "title": "Rolls Trent XWB-97 Durability Upgrade Set For Flight Tests In 2027",
+   "title_kr": "롤스로이스 트렌트 XWB-97 내구성 개량형, 2027년 비행시험",
+   "summary": "롤스로이스는 개량형 트렌트 XWB-97로 2,500사이클 시험을 마쳤고, 그 결과 중동 같은 고온·사막 환경에서도 장착수명을 두 배로 늘릴 수 있다고 밝혔음. 비행시험은 2027년에 진행할 예정임. A350-1000 운영사의 정비 부담과 엔진 가용성 문제를 줄이는 것이 목표로, Aerospace·Aero Engines·MRO 다이제스트에 모두 실렸음.",
+   "keywords": [
+    "트렌트 XWB-97",
+    "롤스로이스",
+    "장착수명",
+    "A350-1000",
+    "내구성"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Rolls+Trent+XWB-97+Durability+Upgrade+Set+For+Flight+Tests+In+2027%22",
+   "brief": false
+  },
+  {
+   "id": "20261217-11",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "eVTOL·UAM",
+   "title": "Horizon Aircraft Pushes Cavorite X7 Certification Target To 2030",
+   "title_kr": "호라이즌 에어크래프트, 하이브리드 eVTOL '캐버라이트 X7' 인증 목표 2030년으로 연기",
+   "summary": "캐나다 호라이즌 에어크래프트가 하이브리드 전기 수직이착륙기 캐버라이트 X7의 형식인증 목표 시점을 2030년으로 늦췄음. 신생 eVTOL 업체들의 인증 일정 지연이 이어지는 흐름을 보여 줌. (헤드라인 기준)",
+   "keywords": [
+    "캐버라이트 X7",
+    "호라이즌 에어크래프트",
+    "eVTOL",
+    "형식인증",
+    "하이브리드"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Horizon+Aircraft+Pushes+Cavorite+X7+Certification+Target+To+2030%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-12",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "해외 공군 획득",
+   "title": "Vietnam Acquires C-130J Aircraft, S-92 Helicopters From U.S.",
+   "title_kr": "베트남, 미국서 C-130J 수송기·S-92 헬기 도입",
+   "summary": "베트남이 미국으로부터 C-130J 전술수송기와 S-92 헬기를 들여오기로 했음. 러시아제 중심이던 베트남 군 장비 조달선이 미국으로 넓어지는 신호로 볼 수 있음. 동남아 수송기·회전익 시장에서 한국 수리온·C-390 협력 등과의 경쟁 구도도 살펴볼 만함. (헤드라인 기준)",
+   "keywords": [
+    "베트남",
+    "C-130J",
+    "S-92",
+    "대외군사판매",
+    "동남아"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Vietnam+Acquires+C-130J+Aircraft%2C+S-92+Helicopters+From+U.S.%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-13",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "전투기 개발",
+   "title": "TAI Prepares Kaan Prototype For Milestone Flight",
+   "title_kr": "튀르키예 TAI, 칸(Kaan) 전투기 시제기 주요 비행 준비",
+   "summary": "튀르키예항공우주산업(TAI)이 5세대급 전투기 칸의 시제기로 개발상 중요한 비행을 준비하고 있음. 칸은 KF-21과 비슷한 시기에 개발되는 신흥국 전투기로, 중동·동남아 수출시장에서 KF-21과 직접 경쟁할 수 있어 개발 진척을 주시할 필요가 있음. (헤드라인 기준)",
+   "keywords": [
+    "칸",
+    "Kaan",
+    "TAI",
+    "튀르키예",
+    "5세대 전투기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22TAI+Prepares+Kaan+Prototype+For+Milestone+Flight%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-14",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "해외 공군 획득",
+   "title": "Air Forces In Focus: Spain's Modernization Is In Full Swing",
+   "title_kr": "[각국 공군] 스페인 공군 현대화 본격화",
+   "summary": "AWIN 분석 시리즈가 스페인 공군의 전력 현대화 현황을 다뤘음. 유로파이터 후속, 훈련기 교체 등 여러 사업이 동시에 진행되는 국면임. 스페인은 고등훈련기 교체 수요가 있는 국가라 T-50 계열 수출 측면에서도 동향을 볼 만함. (헤드라인 기준)",
+   "keywords": [
+    "스페인 공군",
+    "전력 현대화",
+    "유로파이터",
+    "훈련기",
+    "AWIN"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Air+Forces+In+Focus%3A+Spain%27s+Modernization+Is+In+Full+Swing%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-15",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "핵억제·전략군",
+   "title": "Sentinel Cost Estimate Soars To $185 Billion After Overrun Review",
+   "title_kr": "센티넬 ICBM 비용 추정치, 초과 검토 후 1,850억 달러로 급증",
+   "summary": "미 공군의 차세대 대륙간탄도미사일 센티넬(LGM-35A) 사업 비용 추정치가 비용초과 재검토 이후 1,850억 달러까지 불어났음. 미 핵전력 현대화 예산이 다른 공군 사업을 압박할 수 있는 요인임. (헤드라인 기준)",
+   "keywords": [
+    "센티넬",
+    "ICBM",
+    "LGM-35A",
+    "비용초과",
+    "핵 현대화"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Sentinel+Cost+Estimate+Soars+To+%24185+Billion+After+Overrun+Review%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-16",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "자율비행",
+   "title": "20 Twenties Winner Helping Make Autonomous Flight Safer",
+   "title_kr": "[20 Twenties] 위스크 에어로의 자율비행 안전 엔지니어",
+   "summary": "Aviation Week의 젊은 인재 시상 '20 Twenties' 수상자로, 위스크 에어로에서 자율비행 기술 개발에 참여하는 리키 로이를 소개함. 기술적 엄밀성과 멘토링·후배 지원 활동을 함께 해 온 점이 조명됐음. 무인 여객 항공기 인증에 필요한 안전 검증 인력의 중요성을 보여 줌.",
+   "keywords": [
+    "20 Twenties",
+    "위스크 에어로",
+    "자율비행",
+    "인재",
+    "UAM"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%2220+Twenties+Winner+Helping+Make+Autonomous+Flight+Safer%22",
+   "brief": false
+  },
+  {
+   "id": "20261217-17",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "IAI Cleared To Inspect V2500 Turbine Hubs In-House",
+   "title_kr": "IAI, V2500 터빈 허브 자체 검사 승인 획득",
+   "summary": "이스라엘항공우주산업(IAI)이 텔아비브 정비공장에서 V2500 엔진 터빈 허브를 직접 검사할 수 있는 승인을 받아, 외부 의뢰에 따른 정비 소요기간을 줄일 수 있게 됐음. 구형 A320 기단을 지탱하는 V2500 정비 수요가 여전히 크다는 점을 보여 줌.",
+   "keywords": [
+    "IAI",
+    "V2500",
+    "터빈 허브",
+    "엔진 정비",
+    "소요기간"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22IAI+Cleared+To+Inspect+V2500+Turbine+Hubs+In-House%22",
+   "brief": false
+  },
+  {
+   "id": "20261217-18",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "AerFin Grows 737 MAX Parts Inventory",
+   "title_kr": "에어핀, 737 MAX 부품 재고 확대",
+   "summary": "영국 항공기 부품 유통사 에어핀이 737 MAX용 부품 재고를 늘렸음. 신형 협동체 기단이 커지면서 애프터마켓 부품 확보 경쟁도 본격화되는 흐름임. (헤드라인 기준)",
+   "keywords": [
+    "에어핀",
+    "737 MAX",
+    "부품 재고",
+    "애프터마켓",
+    "USM"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22AerFin+Grows+737+MAX+Parts+Inventory%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-19",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "공급망",
+   "title": "Daily Memo: Can Europe Find Alternative Raw Material Sources Fast Enough?",
+   "title_kr": "[데일리 메모] 유럽, 원자재 대체 공급처를 제때 찾을 수 있나",
+   "summary": "유럽 항공우주 산업이 특정국 의존 원자재의 대체 공급원을 충분히 빨리 확보할 수 있을지를 짚는 칼럼임. 티타늄·희토류 등 전략 소재 공급망 리스크는 KF-21 양산 등 국내 항공 제조에도 공통 과제임. (헤드라인 기준)",
+   "keywords": [
+    "원자재",
+    "공급망",
+    "유럽",
+    "티타늄",
+    "희토류"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Daily+Memo%3A+Can+Europe+Find+Alternative+Raw+Material+Sources+Fast+Enough%3F%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-20",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 생산",
+   "title": "Airbus Expanding North Carolina A350 Production Site",
+   "title_kr": "에어버스, 노스캐롤라이나 A350 생산시설 확장",
+   "summary": "에어버스가 미국 노스캐롤라이나의 A350 관련 생산 거점을 넓히고 있음. 광동체 증산과 미국 내 생산 확대 흐름이 맞물린 조치로 보임. (헤드라인 기준)",
+   "keywords": [
+    "에어버스",
+    "A350",
+    "노스캐롤라이나",
+    "증산",
+    "광동체"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Airbus+Expanding+North+Carolina+A350+Production+Site%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-21",
+   "source": "Aviation Week",
+   "digest": "Aero Engines Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "Podcast: Sanad’s Next Steps In Leap And GTF MRO",
+   "title_kr": "[팟캐스트] UAE 사나드의 리프·GTF 엔진 정비 확장 계획",
+   "summary": "UAE 엔진 정비업체 사나드가 신세대 협동체 엔진인 CFM 리프와 프랫앤휘트니 GTF 정비 역량을 어떻게 키울지 다룬 팟캐스트임. 중동 MRO 업체들이 신형 엔진 정비 시장에 적극 진입하는 흐름을 보여 줌. (헤드라인 기준)",
+   "keywords": [
+    "사나드",
+    "리프",
+    "GTF",
+    "엔진 정비",
+    "중동"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Podcast%3A+Sanad%E2%80%99s+Next+Steps+In+Leap+And+GTF+MRO%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-22",
+   "source": "Aviation Week",
+   "digest": "Aero Engines Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "China Southern Gains Leap-1A MRO Premier License",
+   "title_kr": "중국남방항공, 리프-1A 엔진 프리미어 정비 라이선스 획득",
+   "summary": "중국남방항공이 CFM으로부터 리프-1A 엔진의 프리미어 MRO 라이선스를 받았음. 중국 항공사가 신형 엔진 정비를 자체 역량으로 끌어오는 사례로, 아시아 엔진 정비 시장 경쟁이 거세지고 있음을 보여 줌. (헤드라인 기준)",
+   "keywords": [
+    "중국남방항공",
+    "리프-1A",
+    "CFM",
+    "프리미어 라이선스",
+    "엔진 정비"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22China+Southern+Gains+Leap-1A+MRO+Premier+License%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-23",
+   "source": "Aviation Week",
+   "digest": "Aero Engines Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "LTTS, Rolls-Royce Industrialize New Seal Segment Repair In Ireland",
+   "title_kr": "LTTS·롤스로이스, 아일랜드서 신규 실 세그먼트 수리기술 양산 적용",
+   "summary": "인도 L&T 테크놀로지 서비스(LTTS)와 롤스로이스가 엔진 실 세그먼트에 대한 새 수리 공법을 아일랜드에서 산업화했음. 부품 교체 대신 수리로 정비비와 부품 부족을 줄이려는 흐름의 일환임. (헤드라인 기준)",
+   "keywords": [
+    "LTTS",
+    "롤스로이스",
+    "실 세그먼트",
+    "부품 수리",
+    "아일랜드"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22LTTS%2C+Rolls-Royce+Industrialize+New+Seal+Segment+Repair+In+Ireland%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-24",
+   "source": "Aviation Week",
+   "digest": "Aero Engines Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "Data: Ground Days Update For GTF And Leap-Powered Narrowbodies Through November",
+   "title_kr": "[데이터] 11월까지 GTF·리프 탑재 협동체 지상 대기일 현황",
+   "summary": "AWIN이 11월까지 GTF·리프 엔진을 단 협동체 항공기의 지상 대기일수 추이를 업데이트했음. 엔진 내구성 문제로 인한 운항 중단 규모가 여전히 항공사 공급력에 부담을 주고 있는지 가늠할 수 있는 지표임. (헤드라인 기준)",
+   "keywords": [
+    "GTF",
+    "리프",
+    "지상 대기",
+    "협동체",
+    "AWIN"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Data%3A+Ground+Days+Update+For+GTF+And+Leap-Powered+Narrowbodies+Through+November%22",
+   "brief": true
+  },
+  {
+   "id": "20261217-25",
+   "source": "Aviation Week",
+   "digest": "Aero Engines Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "무역·관세",
+   "title": "Daily Memo: Don’t Believe Trump Tariffs On Aircraft, No One Else Does",
+   "title_kr": "[데일리 메모] 트럼프 항공기 관세, 아무도 믿지 않는다",
+   "summary": "트럼프 행정부가 거론한 항공기 관세가 실제로 시행될 것이라고 보는 업계 관계자는 거의 없다는 칼럼임. 항공 부품 교역 관세 리스크는 보잉·에어버스 기체 구조물을 수출하는 KAI 등 국내 업체에도 영향을 줄 수 있는 변수임. (헤드라인 기준)",
+   "keywords": [
+    "관세",
+    "트럼프",
+    "항공기 교역",
+    "데일리 메모",
+    "무역"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Daily+Memo%3A+Don%E2%80%99t+Believe+Trump+Tariffs+On+Aircraft%2C+No+One+Else+Does%22",
+   "brief": true
+  }
+ ]
+}

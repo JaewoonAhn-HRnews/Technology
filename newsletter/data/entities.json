@@ -564,6 +564,42 @@
    "type": "tech",
    "name": "중고부품(USM)",
    "rx": "USM|중고부품|사용가능부품"
+  },
+  {
+   "id": "o-rollsroyce",
+   "type": "org",
+   "name": "롤스로이스",
+   "rx": "Rolls-Royce|Rolls Trent|롤스로이스|Trent XWB|트렌트"
+  },
+  {
+   "id": "p-sentinel",
+   "type": "program",
+   "name": "센티넬 ICBM",
+   "rx": "Sentinel|센티넬|LGM-35"
+  },
+  {
+   "id": "p-kaan",
+   "type": "program",
+   "name": "칸(Kaan) 전투기",
+   "rx": "Kaan|칸\\(Kaan\\)|TAI Prepares"
+  },
+  {
+   "id": "t-opcon",
+   "type": "tech",
+   "name": "전작권 전환·한미동맹",
+   "rx": "전작권|OPCON|한미동맹|SCM"
+  },
+  {
+   "id": "t-ew",
+   "type": "tech",
+   "name": "전자전",
+   "rx": "전자전|전자공격|재머|jammer|Jamming|ALQ-99|NGJ|그라울러|Growler"
+  },
+  {
+   "id": "p-gtf",
+   "type": "program",
+   "name": "GTF 엔진",
+   "rx": "\\bGTF\\b|기어드 터보팬|PW1000"
   }
  ]
 }
