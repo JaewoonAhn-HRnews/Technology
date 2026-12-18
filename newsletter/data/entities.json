@@ -600,6 +600,36 @@
    "type": "program",
    "name": "GTF 엔진",
    "rx": "\\bGTF\\b|기어드 터보팬|PW1000"
+  },
+  {
+   "id": "p-patriot",
+   "type": "program",
+   "name": "패트리엇",
+   "rx": "패트리엇|PATRIOT|Patriot"
+  },
+  {
+   "id": "p-sls",
+   "type": "program",
+   "name": "SLS",
+   "rx": "\\bSLS\\b|Space Launch System"
+  },
+  {
+   "id": "o-esa",
+   "type": "org",
+   "name": "유럽우주국(ESA)",
+   "rx": "\\bESA\\b|유럽우주국"
+  },
+  {
+   "id": "p-f100",
+   "type": "program",
+   "name": "F100 엔진",
+   "rx": "\\bF100\\b"
+  },
+  {
+   "id": "o-sanad",
+   "type": "org",
+   "name": "사나드",
+   "rx": "Sanad|사나드"
   }
  ]
 }

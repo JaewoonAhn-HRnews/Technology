@@ -1,0 +1,556 @@
+{
+ "id": "2026-12-18",
+ "date": "2026-12-18",
+ "title": "국방·항공·우주 뉴스레터 2026.12.18",
+ "headline": "획득 개혁, 다년 수요신호에 방점",
+ "key_theme": "미 전쟁부는 다년 수요신호로 산업기반을 안정시키는 획득 개혁을 내세웠고, 5억 달러 대드론 IDIQ·카타르 패트리엇 지원 등 계약이 이어졌음. 우주에선 팰컨9 둔화에 따른 국방 발사 대체 계획, ESA 유인비행·SLS 개조가, 항공에선 영국 훈련기 경쟁과 걸프 지역 엔진 MRO 확대가 눈에 띄었음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "수요 예고가 곧 증산 능력",
+   "body": "전쟁부와 맥킨지 조사 모두 설비보다 계약·수요 불확실성이 증산의 병목이라고 짚었음. 한국도 K-방산 수출 물량을 협력사 투자로 연결하려면 정부·체계업체가 다년 수요를 미리 알려 주는 계약 구조가 필요함."
+  },
+  {
+   "sector": "우주",
+   "title": "발사 수단 단일 의존의 위험",
+   "body": "팰컨9 발사 속도가 떨어지자 미 국방부조차 대체 발사 계획을 시험하게 됐음. 군 정찰위성을 해외 발사체에 의존해 온 한국은 누리호 반복 발사와 민간 소형발사체 육성 등 우주항공청 차원의 발사 주권 확보를 서둘러야 함."
+  },
+  {
+   "sector": "항공",
+   "title": "훈련기·수송기 경쟁의 열쇠는 현지 후속지원",
+   "body": "레오나르도는 밥콕과, 엠브라에르는 덴마크 MRO 합작사와 손잡는 등 기체 성능보다 현지 정비·훈련 운영 파트너가 수주를 좌우하고 있음. T-50·FA-50 수출을 넓히려는 KAI도 대상국 현지 MRO 파트너십을 제안 패키지의 핵심으로 삼아야 함."
+  },
+  {
+   "sector": "항공",
+   "title": "걸프 지역, 엔진 MRO 허브로 부상",
+   "body": "사나드가 GE와 25년 GEnx 독점 수리 계약을 맺으며 중동이 광동체 엔진 정비 거점으로 자리잡고 있음. OEM 장기 라이선스가 시장 진입 조건이 되는 만큼 국내 엔진 MRO 육성에도 OEM과의 전략적 제휴가 필수임."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "id": "20261218-1",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "방산 기반·공급망",
+   "title": "DOW Seeks Acquisition Reform to Provide Industrial Base Stability",
+   "title_kr": "전쟁부, 다년 수요신호로 방산 산업기반 안정화하는 획득 개혁 추진",
+   "summary": "헤그세스 장관이 업계 간담회에서 현장 장병과 엔지니어가 함께 체계를 개발하고, 첫 계약 이후에도 이어지는 수요를 예고해 업체가 공장·인력에 투자할 수 있게 하겠다는 획득 방식 전환을 밝혔음. 맥킨지의 방산 공급사 150곳 조사는 물리적 설비보다 계약·재무·정보 장벽이 증산을 막고 있으며 응답 업체의 60%가 다년 수요 예측 부재를 꼽았다고 분석했고, NATO도 2035년까지의 역량 수요를 업계에 통합 제시했음. 한국 방산도 수출 물량 확대에 맞춰 정부의 다년 수요 신호와 계약 기간 연장이 협력사 투자 유인으로 작동하는지 점검할 필요가 있음.",
+   "keywords": [
+    "획득 개혁",
+    "다년 수요신호",
+    "방산 산업기반",
+    "맥킨지",
+    "NATO",
+    "헤그세스"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4680789/dow-seeks-acquisition-reform-to-provide-industrial-base-stability/",
+   "brief": false
+  },
+  {
+   "id": "20261218-2",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "전투기 유지",
+   "title": "U.S., Japanese Maintainers Team Up From Roll Call to Recovery",
+   "title_kr": "미사와 기지 미·일 F-35 무장 정비요원, 일상 정비 업무 공동 수행",
+   "summary": "일본 항공자위대 제3항공단 무장 정비요원들이 미사와 기지에서 미 공군 제35전투비행단 제13항공기정비대와 이틀간 출근 점호부터 교대까지 일과 전체를 함께하며 점검·장비 재고 확인·이착륙 지원을 수행했음. 양측은 같은 F-35를 정비하면서 직무 편성 차이(일본은 무장·탄약·EOD를 한 부서에 통합)를 비교했고, 장기적으로 서로의 항공기에 무장을 탑재하는 교차 운용까지 염두에 두고 있음. F-35A를 운용하는 한국 공군도 주한미군과의 정비·무장 교차지원 절차를 다듬을 여지가 있다는 점을 보여 줌.",
+   "keywords": [
+    "F-35",
+    "항공자위대",
+    "미사와",
+    "무장 정비",
+    "상호운용성"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4680951/us-japanese-maintainers-team-up-from-roll-call-to-recovery/",
+   "brief": false
+  },
+  {
+   "id": "20261218-3",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "전략 커뮤니케이션",
+   "title": "New Director Seeks to Build Upon War Media Agency's Information Advantage",
+   "title_kr": "전쟁부 미디어청 신임 청장, 'Aimpoint 2035'로 초지능 결합 정보우위 추진",
+   "summary": "성조지·미군방송(AFN)·국방정보학교 등을 거느린 전쟁부 미디어청(WMA)에 예비역 육군 대령 리처드 맥노턴이 11월 30일 청장으로 취임했음. 그는 다년 전략 'Aimpoint 2035'를 통해 초지능(SI)을 통합한 운용으로 공보 인력의 대응 속도와 메시지 맞춤도를 높이되, 신뢰 유지를 위한 안전장치를 두겠다고 밝혔음.",
+   "keywords": [
+    "전쟁부 미디어청",
+    "Aimpoint 2035",
+    "정보우위",
+    "초지능",
+    "AFN"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4680787/new-director-seeks-to-build-upon-war-media-agencys-information-advantage/",
+   "brief": false
+  },
+  {
+   "id": "20261218-4",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "정책·예산",
+   "title": "Year in Review 2026",
+   "title_kr": "전쟁부 2026년 결산: 전사정신·산업기반·억지력 재건",
+   "summary": "전쟁부가 2026년 한 해 성과를 정리한 특집을 공개했음. 전사정신 회복, 방산 산업기반을 키운 군 재건, 억지력 재확립이라는 세 축에 맞춰 주요 성과를 묶었음. (소개문 기준)",
+   "keywords": [
+    "연간 결산",
+    "전쟁부",
+    "억지력",
+    "산업기반"
+   ],
+   "url": "https://www.war.gov/Topics/Year-in-Review-2026/",
+   "brief": true
+  },
+  {
+   "id": "20261218-5",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "대드론",
+   "title": "Contracts for Dec. 17, 2026 — Commercial counter-UAS / counter-sUAS capabilities IDIQ (Dzyne Technologies)",
+   "title_kr": "다인 테크놀로지스, 육군 상용 대드론 역량 IDIQ 5억 달러",
+   "summary": "다인 테크놀로지스가 상용 대무인기·대소형무인기 역량을 공급하는 5억 달러 규모의 육군 확정가 IDIQ 계약을 따냈음. 76개 업체가 응찰할 만큼 경쟁이 치열했고 2029년 말까지 주문별로 납품함. 상용 기술 기반 대드론 체계를 대량·신속 조달하는 미 육군 흐름은 한국군 대드론 전력화 방식에도 참고가 됨.",
+   "keywords": [
+    "대드론",
+    "C-UAS",
+    "다인 테크놀로지스",
+    "IDIQ",
+    "미 육군"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4680880/contracts-for-dec-17-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261218-6",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "미사일 방어",
+   "title": "Contracts for Dec. 17, 2026 — PATRIOT depot operations and training for Qatar (Raytheon)",
+   "title_kr": "레이시온, 카타르 패트리엇 창정비·기술지원 1억3,400만 달러",
+   "summary": "레이시온이 카타르 도하에서 패트리엇 체계의 창정비 운영, 기술 지원, 신규 장비 교육을 수행하는 1억3,400만 달러(누적 약 3억3,800만 달러) 대외군사판매 계약을 받았음. 중동 위기 속 걸프 국가의 방공망 가동률 유지 수요를 보여 주며, 한국 천궁-II를 도입한 중동 국가들에서도 후속 군수지원이 핵심 경쟁력이 될 것임을 시사함.",
+   "keywords": [
+    "패트리엇",
+    "PATRIOT",
+    "카타르",
+    "레이시온",
+    "FMS",
+    "창정비"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4680880/contracts-for-dec-17-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261218-7",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "전투기 유지",
+   "title": "Contracts for Dec. 17, 2026 — F100-PW-220/229 engine parts repair and manufacture (EthosEnergy); F100 augmentor liners (ACMT)",
+   "title_kr": "F-15·F-16용 F100 엔진 부품 정비·제작 계약, 한국 등 FMS 포함",
+   "summary": "에토스에너지가 F-15·F-16에 쓰이는 F100-PW-220/229 엔진 부품의 수리·오버홀·재제작·신규 제작을 맡는 최대 240만 달러, 10년 IDIQ를 받았고, ACMT는 F100 후기연소기 연소기 라이너 980만 달러 계약을 받았음. 에토스에너지 계약은 한국을 포함한 29개국 대외군사판매 물량이 포함돼, F-15K·KF-16 엔진 부품 수급과도 연결됨.",
+   "keywords": [
+    "F100",
+    "F-15",
+    "F-16",
+    "엔진 부품",
+    "FMS",
+    "KF-16"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4680880/contracts-for-dec-17-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261218-8",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Debrief: Fast Five Q&A With U.S. Air Force Secretary Troy Meink",
+   "title_kr": "트로이 민크 미 공군장관 5문 5답",
+   "summary": "트로이 민크 공군장관이 지난주 플로리다 올랜도 우주군협회 '스페이스파워' 콘퍼런스 기조연설에서 강조한 두 가지 핵심 메시지를 바탕으로 한 짧은 인터뷰임. 공군·우주군 예산과 우주 전력 우선순위에 대한 공군 수뇌부의 시각을 확인할 수 있음.",
+   "keywords": [
+    "트로이 민크",
+    "미 공군장관",
+    "우주군",
+    "스페이스파워"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Debrief%3A+Fast+Five+Q%26A+With+U.S.+Air+Force+Secretary+Troy+Meink%22",
+   "brief": false
+  },
+  {
+   "id": "20261218-9",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "유인우주",
+   "title": "ESA Secures Green Light For European Human Spaceflight Push",
+   "title_kr": "ESA, 유럽 독자 유인 우주비행 추진 승인 확보",
+   "summary": "유럽우주국(ESA)이 유럽 차원의 유인 우주비행 역량 확보를 추진할 수 있는 승인을 받았음. 미국·중국 의존을 줄이려는 유럽의 우주 자율성 흐름을 보여 줌. (헤드라인 기준)",
+   "keywords": [
+    "ESA",
+    "유럽우주국",
+    "유인 우주비행",
+    "우주 자율성"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22ESA+Secures+Green+Light+For+European+Human+Spaceflight+Push%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-10",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사체",
+   "title": "NASA Mulls Another SLS Modification For Lunar Landings",
+   "title_kr": "NASA, 달 착륙 위해 SLS 추가 개조 검토",
+   "summary": "NASA가 달 착륙 임무를 위해 대형 발사체 SLS를 한 번 더 개조하는 방안을 저울질하고 있음. 아르테미스 착륙 일정과 구성 재조정 가능성을 시사함. (헤드라인 기준)",
+   "keywords": [
+    "SLS",
+    "NASA",
+    "아르테미스",
+    "달 착륙"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22NASA+Mulls+Another+SLS+Modification+For+Lunar+Landings%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-11",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "방산업체 경영",
+   "title": "ArianeGroup Reshuffles Rocket Executive Ranks",
+   "title_kr": "아리안그룹, 발사체 부문 경영진 개편",
+   "summary": "아리안6를 만드는 아리안그룹이 로켓 사업 경영진을 재편했음. 유럽 발사 수요 확대와 경쟁 심화 속 조직 정비로 풀이됨. (헤드라인 기준)",
+   "keywords": [
+    "아리안그룹",
+    "아리안6",
+    "경영진",
+    "유럽 발사체"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22ArianeGroup+Reshuffles+Rocket+Executive+Ranks%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-12",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사체",
+   "title": "Italy Backs Iceye Bid For Avio After Leonardo Stake Increase: Minister",
+   "title_kr": "이탈리아 정부, 레오나르도 지분 확대 후 아이스아이의 아비오 인수 지지",
+   "summary": "이탈리아 장관이 레오나르도의 지분 확대 이후 핀란드 SAR 위성업체 아이스아이(Iceye)가 베가 발사체 제조사 아비오 인수에 나서는 것을 지지한다고 밝혔음. 위성 운용사와 발사체 기업이 결합하는 수직계열화 흐름으로, 한화에어로스페이스 등 국내 위성·발사체 통합 전략과도 비교해 볼 만함. (헤드라인 기준)",
+   "keywords": [
+    "아이스아이",
+    "Iceye",
+    "아비오",
+    "레오나르도",
+    "베가"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Italy+Backs+Iceye+Bid+For+Avio+After+Leonardo+Stake+Increase%3A+Minister%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-13",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Virgin Galactic, Abu Dhabi Revive Spaceflight Studies",
+   "title_kr": "버진 갤럭틱·아부다비, 우주비행 공동연구 재개",
+   "summary": "버진 갤럭틱과 아부다비가 한동안 멈췄던 우주비행 관련 연구 협력을 다시 시작했음. 중동 국가들의 우주관광·우주공항 투자 관심이 이어지고 있음을 보여 줌. (헤드라인 기준)",
+   "keywords": [
+    "버진 갤럭틱",
+    "아부다비",
+    "UAE",
+    "준궤도 비행"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Virgin+Galactic%2C+Abu+Dhabi+Revive+Spaceflight+Studies%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-14",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "발사 수급",
+   "title": "SpaceX Falcon 9 Slowdown Tests Pentagon’s Launch Backup Plans",
+   "title_kr": "팰컨9 발사 둔화로 시험대 오른 미 국방부 대체 발사 계획",
+   "summary": "스페이스X 팰컨9 발사 속도가 떨어지면서 국방 위성 발사를 대체 발사체로 돌리는 미 국방부의 비상 계획이 시험받고 있음. 군 정찰위성 다수를 팰컨9으로 올려 온 한국도 발사 수단 다변화와 누리호 활용 확대를 서둘러야 한다는 점을 보여 줌. (헤드라인 기준)",
+   "keywords": [
+    "팰컨9",
+    "스페이스X",
+    "국가안보 발사",
+    "발사 다변화"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22SpaceX+Falcon+9+Slowdown+Tests+Pentagon%E2%80%99s+Launch+Backup+Plans%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-15",
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Gallery: Nancy Grace Roman Space Telescope’s First Images",
+   "title_kr": "낸시 그레이스 로먼 우주망원경 첫 영상 모음",
+   "summary": "NASA가 로먼 우주망원경의 첫 영상을 공개했음. 허블에 버금가는 선명도에 시야는 약 100배 넓어 광역 천문 관측의 새 기준이 될 것으로 보임.",
+   "keywords": [
+    "로먼 우주망원경",
+    "NASA",
+    "천문 관측",
+    "광시야"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Gallery%3A+Nancy+Grace+Roman+Space+Telescope%E2%80%99s+First+Images%22",
+   "brief": false
+  },
+  {
+   "id": "20261218-16",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "산업 전망",
+   "title": "Podcast: Flubs & Forecasts 2026-27 Edition",
+   "title_kr": "체크6 팟캐스트: 2026년 예측 복기와 2027년 전망",
+   "summary": "조 앤슬모 편집장과 에디터들이 연례 특집에서 2026년에 내놓았던 예측이 얼마나 맞았는지 돌아보고 2027년 항공우주·방산 시장에 대한 과감한 전망을 내놓았음.",
+   "keywords": [
+    "체크6",
+    "산업 전망",
+    "2027년",
+    "팟캐스트"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Podcast%3A+Flubs+%26+Forecasts+2026-27+Edition%22",
+   "brief": false
+  },
+  {
+   "id": "20261218-17",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "AI·디지털",
+   "title": "Challenge Issued: Can AI Enable The One-Person Aircraft Company?",
+   "title_kr": "도전 과제: AI로 1인 항공기 회사가 가능할까",
+   "summary": "인공지능이 설계·인증·생산 업무를 대신해 한 사람이 항공기 회사를 운영할 수 있는지를 묻는 과제가 제시됐음. 항공기 개발의 인력·비용 구조를 AI가 얼마나 바꿀지에 대한 논의임. (헤드라인 기준)",
+   "keywords": [
+    "인공지능",
+    "항공기 개발",
+    "1인 기업",
+    "설계 자동화"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Challenge+Issued%3A+Can+AI+Enable+The+One-Person+Aircraft+Company%3F%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-18",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "훈련기",
+   "title": "Leonardo Teams With Babcock For UK Jet Training Contest",
+   "title_kr": "레오나르도, 영국 제트 훈련기 경쟁에 밥콕과 손잡아",
+   "summary": "레오나르도가 영국 공군의 차세대 제트 훈련 사업 경쟁에 밥콕과 팀을 꾸렸음. 호크 후속 시장을 놓고 M-346 진영이 현지 정비·훈련 운영 파트너를 확보한 것으로, T-50 계열로 유럽 훈련기 시장을 노리는 KAI에는 현지 파트너십의 중요성을 보여 줌. (헤드라인 기준)",
+   "keywords": [
+    "레오나르도",
+    "밥콕",
+    "M-346",
+    "영국 공군",
+    "훈련기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Leonardo+Teams+With+Babcock+For+UK+Jet+Training+Contest%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-19",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "정책·예산",
+   "title": "Budget Brief: Is Global Defense Spending Growth Finally Slowing?",
+   "title_kr": "예산 브리프: 세계 국방비 증가세 마침내 둔화하나",
+   "summary": "가파르게 늘던 세계 국방비 증가 속도가 꺾이는지 점검하는 분석임. 증가율 둔화가 현실화되면 K-방산 수출 수요 전망에도 영향을 줄 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "국방비",
+    "예산",
+    "방산 수요",
+    "세계 시장"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Budget+Brief%3A+Is+Global+Defense+Spending+Growth+Finally+Slowing%3F%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-20",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Data: The Growing Trend Of LCCs Installing Business-Class Seats",
+   "title_kr": "데이터: 비즈니스석 들이는 저비용항공사 늘어",
+   "summary": "저비용항공사(LCC)들이 수익성 개선을 위해 비즈니스석을 도입하는 사례가 늘고 있다는 데이터 분석임. LCC와 대형항공사 간 상품 경계가 흐려지는 흐름을 보여 줌. (헤드라인 기준)",
+   "keywords": [
+    "저비용항공사",
+    "비즈니스석",
+    "객실",
+    "항공사 전략"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Data%3A+The+Growing+Trend+Of+LCCs+Installing+Business-Class+Seats%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-21",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 기단",
+   "title": "Flight Friday: The Shifting Dynamics Of The 737NG To The 737 MAX",
+   "title_kr": "플라이트 프라이데이: 737NG에서 737 MAX로 옮겨 가는 운항 구성",
+   "summary": "최근 몇 년간 737NG와 737 MAX의 운항 비중 변화를 짚은 분석임. 신형기 인도 지연 속에서도 MAX 비중이 커지며 기단 세대교체가 어떻게 진행되는지 보여 줌.",
+   "keywords": [
+    "737 MAX",
+    "737NG",
+    "보잉",
+    "기단 교체"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Flight+Friday%3A+The+Shifting+Dynamics+Of+The+737NG+To+The+737+MAX%22",
+   "brief": false
+  },
+  {
+   "id": "20261218-22",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "UAE’s Sanad Expands GEnx MRO Repairs",
+   "title_kr": "UAE 사나드, GE와 25년 계약으로 GEnx 정비 확대",
+   "summary": "사나드 그룹이 GE에어로스페이스와 25년 계약을 맺고 중동·북아프리카 지역의 GEnx 엔진 고급 수리를 독점 수행하게 됐음. 걸프 지역이 광동체 엔진 MRO 거점으로 자리잡는 흐름으로, 엔진 정비 사업을 키우려는 국내 업체에도 OEM 장기 라이선스 확보가 관건임을 보여 줌.",
+   "keywords": [
+    "사나드",
+    "GEnx",
+    "GE에어로스페이스",
+    "엔진 MRO",
+    "UAE"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22UAE%E2%80%99s+Sanad+Expands+GEnx+MRO+Repairs%22",
+   "brief": false
+  },
+  {
+   "id": "20261218-23",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공교통·인증",
+   "title": "New Charter Formalizes FAA ARAC Restart",
+   "title_kr": "FAA 항공규칙제정자문위원회(ARAC), 새 헌장으로 재가동 공식화",
+   "summary": "FAA가 새 헌장을 마련해 업계 의견을 규정 제정에 반영하는 항공규칙제정자문위원회(ARAC)의 재가동을 공식화했음. 정비·인증 규정 논의 창구가 다시 열린다는 의미임. (헤드라인 기준)",
+   "keywords": [
+    "FAA",
+    "ARAC",
+    "규정 제정",
+    "자문위원회"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22New+Charter+Formalizes+FAA+ARAC+Restart%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-24",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 시장",
+   "title": "Daily Memo: Middle East Crisis Puts A Dent In Asia-Pacific Growth Story",
+   "title_kr": "데일리 메모: 중동 위기, 아시아태평양 항공 성장세에 타격",
+   "summary": "중동 위기가 아시아태평양 항공시장의 성장 전망을 끌어내리고 있다는 분석임. 유가와 항로 우회 부담이 역내 항공사 실적에 영향을 줄 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "중동 위기",
+    "아시아태평양",
+    "항공 수요",
+    "유가"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Daily+Memo%3A+Middle+East+Crisis+Puts+A+Dent+In+Asia-Pacific+Growth+Story%22",
+   "brief": true
+  },
+  {
+   "id": "20261218-25",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "수송기",
+   "title": "Embraer Bolsters C-390 Push In Denmark With Local MRO JV Talks",
+   "title_kr": "엠브라에르, 덴마크 C-390 수주 위해 현지 MRO 합작사와 협의",
+   "summary": "엠브라에르가 덴마크 C-390 수송기 사업을 겨냥해 테르마·콩스베르그의 MRO 합작법인과 후속 정비 지원을 논의하기 시작했음. 현지 정비 생태계를 묶어 수주 경쟁력을 높이려는 전략으로, C-390을 도입하는 한국 역시 국내 업체 참여형 후속 지원 구조가 중요하다는 점을 보여 줌.",
+   "keywords": [
+    "엠브라에르",
+    "C-390",
+    "덴마크",
+    "테르마",
+    "콩스베르그"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Embraer+Bolsters+C-390+Push+In+Denmark+With+Local+MRO+JV+Talks%22",
+   "brief": false
+  }
+ ]
+}
