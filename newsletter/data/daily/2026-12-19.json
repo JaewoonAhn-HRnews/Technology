@@ -1,0 +1,131 @@
+{
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "title": "국방·항공·우주 뉴스레터 2026.12.19",
+  "headline": "헬멧 현대화·F110 엔진 증산 착수",
+  "key_theme": "미 육군이 하이컷 헬멧으로 개인 보호장비 현대화를 결정했고, 전쟁부는 고위급 군사교육 개혁 태스크포스 보고서를 공개했음. 계약에선 F-15EX용 F110 엔진 생산 수율·공급망 보강, 아파치 재제작, F-35 장기선행품, GPS IIIF M-코드 안테나, 국내 반도체 파운드리 접근 계약 등 공급망·우주 항법 투자가 두드러졌음.",
+  "insights": [
+    {
+      "sector": "국방",
+      "title": "증산의 병목은 단일 공급원",
+      "body": "GE의 F110 계약은 엔진 수량보다 생산 수율과 단일 실패 지점 제거에 초점을 맞췄고, 반도체 신뢰 파운드리 계약도 국내 공급원 다변화가 목적임. KF-21 양산과 FA-50 수출 물량이 늘어나는 한국도 엔진·핵심 부품의 이중 공급원 확보를 양산 계획에 함께 담아야 함."
+    },
+    {
+      "sector": "우주",
+      "title": "항재밍 위성항법과 미사일 경보 위성 투자 지속",
+      "body": "GPS IIIF에 M-코드 전용 안테나를 붙이고 차세대 OPIR 극궤도 위성의 시험 기반을 넓히는 등 미 우주군은 교란에 강한 항법과 미사일 조기경보를 계속 보강하고 있음. 한국형 위성항법시스템(KPS)과 군 감시위성을 추진하는 우주항공청·국방부도 항재밍 설계를 초기부터 요구조건에 반영할 필요가 있음."
+    },
+    {
+      "sector": "국방",
+      "title": "원정 기지 복구가 곧 항공 전력",
+      "body": "20년 넘게 방치된 푸에르토리코 루스벨트 로즈 기지를 공병이 재건한 사례는 분산 운용(ACE) 개념이 활주로보다 전력·보안시설·냉방 같은 지상 기반에 달려 있음을 보여 줌. 한반도 유사시 예비 비행장 활용 계획에도 공병·전력 패키지 준비가 함께 가야 함."
+    }
+  ],
+  "sources": ["미 전쟁부(war.gov)"],
+  "articles": [
+    {
+      "id": "20261219-1",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "보도자료",
+      "sector": ["국방"],
+      "topic_kr": "군사교육 개혁",
+      "title": "Teaching Victory: The Full Report of America's Senior Service College Task Force",
+      "title_kr": "전쟁부, 고위급 군사교육기관 개혁 태스크포스 보고서 전문 공개",
+      "summary": "헤그세스 장관이 11월 해군대학원에서 33개 개혁안을 발표한 데 이어, 그 근거가 된 90일간의 고위급 군사교육기관(SSC) 태스크포스 보고서 전문이 의회와 대중에 공개됐음. 예비역 대령 3명이 모든 군 대학을 방문해 교과·교수진을 점검했으며, 워게임 숙련도 평가, 현행 작전 기밀 교육, 예산 보강 등을 전 기관에 확산할 우수 사례로 제시했음.",
+      "keywords": ["군사교육", "SSC", "워게임", "헤그세스", "해군대학원"],
+      "url": "https://www.war.gov/News/Releases/Release/Article/4681605/teaching-victory-the-full-report-of-americas-senior-service-college-task-force/",
+      "brief": false
+    },
+    {
+      "id": "20261219-2",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "뉴스",
+      "sector": ["국방"],
+      "topic_kr": "개인전투장비",
+      "title": "Army Advances High-Cut Helmet Modernization to Better Protect, Connect Soldiers",
+      "title_kr": "미 육군, 하이컷 헬멧 채택해 보호·통신 장비 통합",
+      "summary": "미 육군이 귀 부분을 깎아낸 하이컷형 헬멧을 차기 표준 두부 보호장비로 정했음. 기존 IHPS·NG-IHPS보다 폭발 과압 대응을 고려했고, 통신 헤드셋·야간투시경 등 병사 체계를 따로 덧대지 않고 통합해 하중을 줄이도록 설계됐음. 현재 계약된 3개 업체가 생산 라인을 곧바로 전환하며, 승무원용 개량 경로도 함께 마련함.",
+      "keywords": ["하이컷 헬멧", "IHPS", "개인전투체계", "미 육군", "과압"],
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4682097/army-advances-high-cut-helmet-modernization-to-better-protect-connect-soldiers/",
+      "brief": false
+    },
+    {
+      "id": "20261219-3",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "뉴스",
+      "sector": ["국방", "항공"],
+      "topic_kr": "기지 인프라",
+      "title": "Civil Engineers Rebuild Dormant Puerto Rican Base",
+      "title_kr": "미 공군 공병, 24년 방치된 푸에르토리코 기지 재건",
+      "summary": "제346원정기지대대 공병들이 20여 년 쓰지 않던 루스벨트 로즈 해군기지를 남부사령부 항공작전 거점으로 되살리고 있음. 매설 배관·전선 추적, 정글 제거, 기밀 작전실 구축, 원정용 발전 설비 설치 등을 진행했고, 고온다습한 환경에서 냉방이 임무 장비 보호의 핵심이 됐음. 신속 기지 개설을 전제로 한 공군 분산 운용(ACE) 개념의 실전 사례임.",
+      "keywords": ["루스벨트 로즈", "푸에르토리코", "ACE", "공병", "남부사령부"],
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4682154/civil-engineers-rebuild-dormant-puerto-rican-base/",
+      "brief": false
+    },
+    {
+      "id": "20261219-4",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["국방", "항공"],
+      "topic_kr": "항공엔진·추진",
+      "title": "Contracts for Dec. 18, 2026 — F-15EX engine production yield and supply chain resiliency surge (GE Aerospace)",
+      "title_kr": "GE 에어로스페이스, F-15EX용 F110 엔진 증산·공급망 보강 4,477만 달러",
+      "summary": "GE 에어로스페이스가 F-15EX 엔진 생산능력 확대와 수율 개선, F110 생산 라인의 단일 실패 지점 제거를 위한 미정산 계약(상한 약 4,477만 달러)을 수의계약으로 받았음. 신시내티에서 2028년 말까지 수행함. KF-21의 F414 엔진처럼 국산 전투기도 해외 엔진 공급망에 묶여 있어, 미국의 엔진 공급망 보강 움직임을 눈여겨볼 필요가 있음.",
+      "keywords": ["F110", "F-15EX", "GE 에어로스페이스", "공급망", "생산 수율"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/",
+      "brief": false
+    },
+    {
+      "id": "20261219-5",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["국방", "항공"],
+      "topic_kr": "회전익",
+      "title": "Contracts for Dec. 18, 2026 — Six remanufactured Apache attack helicopters (Boeing)",
+      "title_kr": "보잉, 아파치 공격헬기 6대 재제작 2억 5,500만 달러 추가",
+      "summary": "보잉이 아파치 공격헬기 6대를 재제작하는 2억 5,500만 달러 수정계약을 받아 해당 계약 누적액이 약 46억 9천만 달러로 늘었음. 작업은 애리조나주 메사에서 2031년 말까지 이어짐. 기존 기체를 최신형으로 재제작하는 방식은 수리온·LAH 등 국산 회전익의 성능개량 사업에도 참고할 만함.",
+      "keywords": ["아파치", "AH-64", "보잉", "재제작", "공격헬기"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/",
+      "brief": false
+    },
+    {
+      "id": "20261219-6",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["국방", "항공"],
+      "topic_kr": "전투기 생산",
+      "title": "Contracts for Dec. 18, 2026 — Long-lead materials for 33 F-35 aircraft in Lots 20 and 22 (Lockheed Martin)",
+      "title_kr": "록히드마틴, F-35 33대분 장기선행품 2억 7,630만 달러",
+      "summary": "록히드마틴이 20·22차 생산분 F-35 33대에 들어갈 장기선행 자재·부품 조달용 2억 7,630만 달러 수정계약을 받았음. 해병대와 해외판매(FMS) 고객용이며 자금 대부분이 FMS 고객 부담임. 작업은 포트워스를 중심으로 영국·이탈리아 등에서도 이뤄짐. 추가 도입을 진행 중인 한국 공군 F-35A 물량 일정과도 맞물리는 흐름임.",
+      "keywords": ["F-35", "록히드마틴", "장기선행품", "FMS", "Lot 20"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/",
+      "brief": false
+    },
+    {
+      "id": "20261219-7",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["우주", "국방"],
+      "topic_kr": "위성항법",
+      "title": "Contracts for Dec. 18, 2026 — GPS IIIF Magneto M-Code antenna (Lockheed Martin Space); Next-Gen OPIR Polar testbed upgrades (Northrop Grumman)",
+      "title_kr": "GPS IIIF M-코드 안테나·차세대 OPIR 극궤도 시험설비 계약",
+      "summary": "록히드마틴 스페이스가 GPS IIIF 위성에 자기전기 쌍극자 배열 방식 M-코드 안테나를 적용하는 약 3,178만 달러 변경계약을 받았음. 노스롭그루먼은 차세대 OPIR 극궤도 위성의 시험망 구축과 우주체 시험대 개량에 약 1,966만 달러를 추가로 받았음. 항재밍 군용 항법 신호와 미사일 조기경보 위성을 동시에 보강하는 흐름으로, KPS 개발에도 참고가 됨.",
+      "keywords": ["GPS IIIF", "M-코드", "차세대 OPIR", "미사일 경보", "우주군"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/",
+      "brief": false
+    },
+    {
+      "id": "20261219-8",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["국방"],
+      "topic_kr": "방산 기반·공급망",
+      "title": "Contracts for Dec. 18, 2026 — Rapid Assured Access domestic semiconductor foundry IDIQs (Defense Microelectronics Activity)",
+      "title_kr": "국방마이크로전자국, 국내 반도체 파운드리 접근 IDIQ 6곳 선정",
+      "summary": "국방마이크로전자국(DMEA)이 HRL, 인텔 페더럴, 스카이워터 등 6개사와 국내 상용 반도체 파운드리 기술·시제·생산 서비스를 조달하는 IDIQ를 맺었음. 기본 주문기간 5년, 사업 상한 5억 달러로 신뢰 접근 프로그램 사무소 고객을 지원함. 무기체계용 반도체를 자국 공급원으로 확보하려는 시도로, 국산 항전장비 반도체 국산화 논의에도 시사점이 있음.",
+      "keywords": ["반도체", "파운드리", "DMEA", "신뢰 접근", "스카이워터"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/",
+      "brief": false
+    }
+  ]
+}
