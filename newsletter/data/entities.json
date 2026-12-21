@@ -630,6 +630,18 @@
    "type": "org",
    "name": "사나드",
    "rx": "Sanad|사나드"
+  },
+  {
+   "id": "p-gripen",
+   "type": "program",
+   "name": "그리펜 전투기",
+   "rx": "Gripen|그리펜"
+  },
+  {
+   "id": "o-tusas",
+   "type": "org",
+   "name": "터키항공우주(TUSAS)",
+   "rx": "Turkish Aerospace|TUSAS|터키항공우주"
   }
  ]
 }

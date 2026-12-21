@@ -1,0 +1,238 @@
+{
+ "id": "2026-12-21",
+ "date": "2026-12-21",
+ "title": "국방·항공·우주 뉴스레터 2026.12.21",
+ "headline": "브라질 그리펜 52대로 확대",
+ "key_theme": "주말을 지나 Aviation Week 두 다이제스트만 들어온 날로, 브라질의 그리펜 E 16대 추가 발주와 싱가포르 첫 F-35B 출고 등 해외 전투기 획득 소식이 중심이었음. 민항 쪽에선 GTF 엔진 지상 대기 분석, 중동 항공사 자체 정비 확충, A321P2F 항속 연장 승인 등 정비·개조 시장 이슈가 이어졌음.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "현지화 패키지가 전투기 수출을 굳힌다",
+   "body": "브라질은 현지 조립·기술이전을 묶은 그리펜 계약을 추가 발주로 확대하며 사브와의 장기 협력을 택했음. 중남미·동남아에서 FA-50과 KF-21을 내세우는 KAI도 기체 성능만큼 현지 생산·정비 거점 제안이 재구매를 끌어내는 열쇠임."
+  },
+  {
+   "sector": "항공",
+   "title": "후발 헬기 제조국의 추격",
+   "body": "TUSAS가 2027년 회전익 이정표를 내건 것은 자국산 헬기 계열을 빠르게 수출 상품으로 키우겠다는 신호임. 수리온·LAH의 해외 판로를 찾는 한국은 가격·납기뿐 아니라 운용국 맞춤 개조와 후속 지원 체계에서 차별점을 마련해야 함."
+  },
+  {
+   "sector": "항공",
+   "title": "엔진 결함이 바꾼 정비 시장 지형",
+   "body": "GTF 지상 대기일수가 기종마다 다르게 나타나고, 항공사들이 자체 정비 역량을 키우는 흐름은 2026년 애프터마켓의 핵심 키워드였음. 엔진 MRO 공급 부족은 국내 정비 업체에도 해외 물량을 끌어올 기회가 될 수 있음."
+  }
+ ],
+ "sources": [
+  "Aviation Week"
+ ],
+ "articles": [
+  {
+   "id": "20261221-1",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "해외 공군 획득",
+   "title": "New Order To Raise Brazil’s Gripen Fleet To 52 Aircraft",
+   "title_kr": "브라질, 그리펜 E 16대 추가 발주…공군 보유 계획 52대로 확대",
+   "summary": "사브에 따르면 브라질은 12월 18일 그리펜 E 전투기 16대를 추가로 주문해, 브라질 공군의 장래 그리펜 전력을 52대 규모로 늘리게 됐음. 현지 조립·기술이전을 앞세운 사브의 중남미 거점이 한층 굳어지는 모양새임. 중남미 경전투기 시장에서 FA-50·KF-21 수출을 노리는 KAI로서는 산업협력 조건이 승부를 가르는 경쟁 구도를 다시 확인한 셈임.",
+   "keywords": [
+    "그리펜 E",
+    "브라질 공군",
+    "사브",
+    "전투기 추가 발주",
+    "FA-50"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22New+Order+To+Raise+Brazil%E2%80%99s+Gripen+Fleet+To+52+Aircraft%22",
+   "brief": false
+  },
+  {
+   "id": "20261221-2",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "해외 공군 획득",
+   "title": "Lockheed Martin Rolls Out Singapore’s First F-35B",
+   "title_kr": "록히드마틴, 싱가포르 공군 첫 F-35B 출고",
+   "summary": "록히드마틴이 싱가포르 공군용 첫 F-35B 단거리이착륙형 전투기를 출고했다는 소식임. 싱가포르는 F-16 후속으로 F-35B와 F-35A를 함께 도입하는 계획을 진행 중임. (헤드라인 기준)",
+   "keywords": [
+    "F-35B",
+    "싱가포르 공군",
+    "록히드마틴",
+    "출고식",
+    "STOVL"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Lockheed+Martin+Rolls+Out+Singapore%E2%80%99s+First+F-35B%22",
+   "brief": true
+  },
+  {
+   "id": "20261221-3",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공",
+    "국방"
+   ],
+   "topic_kr": "회전익",
+   "title": "Turkish Aerospace Eyes 2027 Rotorcraft Milestones",
+   "title_kr": "터키항공우주(TUSAS), 2027년 회전익 사업 주요 이정표 제시",
+   "summary": "튀르키예 항공우주산업(TUSAS)이 2027년에 달성할 헬기 개발·생산 이정표를 내다보고 있다는 내용임. 자국산 헬기 계열 확대를 추진하는 TUSAS는 수리온·LAH로 수출 시장을 노리는 KAI와 중동·아시아 시장에서 맞붙을 수 있는 경쟁자임. (헤드라인 기준)",
+   "keywords": [
+    "터키항공우주",
+    "TUSAS",
+    "헬기 개발",
+    "튀르키예",
+    "수리온"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Turkish+Aerospace+Eyes+2027+Rotorcraft+Milestones%22",
+   "brief": true
+  },
+  {
+   "id": "20261221-4",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "ITA Airways Navigates Through Fleet Challenges",
+   "title_kr": "ITA 항공, 기단 운영 난제 속 항로 모색",
+   "summary": "이탈리아 국적사 ITA 항공이 기단 운영상의 여러 난제를 어떻게 풀어 가고 있는지 다룬 AWIN 기사임. (헤드라인 기준)",
+   "keywords": [
+    "ITA 항공",
+    "기단 계획",
+    "이탈리아",
+    "항공사 경영"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22ITA+Airways+Navigates+Through+Fleet+Challenges%22",
+   "brief": true
+  },
+  {
+   "id": "20261221-5",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "Data: How GTF 'Ground Days' Are Differing By Aircraft Type",
+   "title_kr": "데이터: 기종별로 다른 GTF 엔진 '지상 대기일수'",
+   "summary": "프랫앤드휘트니 GTF 엔진 결함 점검으로 생긴 항공기 지상 대기일수가 A320neo 계열, A220, E2 등 기종에 따라 어떻게 다르게 나타나는지 AWIN 데이터로 비교한 분석임. (헤드라인 기준)",
+   "keywords": [
+    "GTF",
+    "지상 대기",
+    "프랫앤드휘트니",
+    "A320neo",
+    "AWIN 데이터"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Data%3A+How+GTF+%27Ground+Days%27+Are+Differing+By+Aircraft+Type%22",
+   "brief": true
+  },
+  {
+   "id": "20261221-6",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "Daily Memo: How Will Vasu Raja Shape Loyalty At United Airlines?",
+   "title_kr": "데일리 메모: 바수 라자가 유나이티드항공 마일리지 전략을 어떻게 바꿀까",
+   "summary": "아메리칸항공의 전 영업 책임자 바수 라자가 유나이티드항공에 합류하면서 로열티(마일리지) 프로그램 운영 방향이 어떻게 달라질지 짚은 AWIN 메모임. (헤드라인 기준)",
+   "keywords": [
+    "유나이티드항공",
+    "바수 라자",
+    "로열티 프로그램",
+    "마일리지"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Daily+Memo%3A+How+Will+Vasu+Raja+Shape+Loyalty+At+United+Airlines%3F%22",
+   "brief": true
+  },
+  {
+   "id": "20261221-7",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "Podcast: What Shaped The Aviation Aftermarket In 2026?",
+   "title_kr": "팟캐스트: 2026년 항공 애프터마켓을 움직인 것들",
+   "summary": "Aviation Week MRO 담당 편집진이 올 한 해 정비·애프터마켓 업계의 가장 큰 사건들을 되짚고 2027년 전망을 내놓는 연말 결산 팟캐스트임. 엔진 정비 적체와 부품 공급난이 이어진 한 해였던 만큼, 민항 정비(MRO) 사업을 키우는 KAI의 자회사 KAEMS 등에도 참고가 될 만한 흐름 정리임.",
+   "keywords": [
+    "애프터마켓",
+    "MRO 결산",
+    "2027 전망",
+    "팟캐스트",
+    "KAEMS"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Podcast%3A+What+Shaped+The+Aviation+Aftermarket+In+2026%3F%22",
+   "brief": false
+  },
+  {
+   "id": "20261221-8",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "Jazeera Airways Builds MRO Capacity Amid Fleet Growth",
+   "title_kr": "자지라항공, 기단 확장 맞춰 자체 정비 역량 확충",
+   "summary": "쿠웨이트 저비용항공사 자지라항공이 기단 규모를 늘리는 데 맞춰 자체 정비 능력을 키우고 있다는 소식임. (헤드라인 기준)",
+   "keywords": [
+    "자지라항공",
+    "쿠웨이트",
+    "자체 정비",
+    "저비용항공사"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Jazeera+Airways+Builds+MRO+Capacity+Amid+Fleet+Growth%22",
+   "brief": true
+  },
+  {
+   "id": "20261221-9",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO",
+   "title": "DMX Makes Workforce Investments To Support Line Maintenance Growth",
+   "title_kr": "DMX, 운항정비 확대 위해 정비 인력 투자",
+   "summary": "정비업체 DMX가 늘어나는 운항(라인) 정비 수요에 대응하려고 인력 채용·교육에 투자하고 있다는 내용임. (헤드라인 기준)",
+   "keywords": [
+    "DMX",
+    "라인 정비",
+    "정비 인력",
+    "인력 양성"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22DMX+Makes+Workforce+Investments+To+Support+Line+Maintenance+Growth%22",
+   "brief": true
+  },
+  {
+   "id": "20261221-10",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "화물기 개조",
+   "title": "EFW Gets Nod For Extended-Range Fit-Out",
+   "title_kr": "EFW, A321P2F 항속거리 연장 개조 승인 획득",
+   "summary": "엘베 플루크초이크베르케(EFW)가 A321P2F 개조 화물기에 보조 연료탱크를 추가 장착하는 개조를 EASA로부터 승인받았음. 이로써 이 화물기의 항속거리는 25% 넘게 늘어나 중거리 화물 노선 투입 폭이 넓어짐.",
+   "keywords": [
+    "EFW",
+    "A321P2F",
+    "화물기 개조",
+    "보조 연료탱크",
+    "EASA"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22EFW+Gets+Nod+For+Extended-Range+Fit-Out%22",
+   "brief": false
+  }
+ ]
+}
