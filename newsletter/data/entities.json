@@ -642,6 +642,36 @@
    "type": "org",
    "name": "터키항공우주(TUSAS)",
    "rx": "Turkish Aerospace|TUSAS|터키항공우주"
+  },
+  {
+   "id": "o-ge",
+   "type": "org",
+   "name": "GE 에어로스페이스",
+   "rx": "GE Aerospace|GE 에어로스페이스|General Electric|Edison Works|에디슨 웍스"
+  },
+  {
+   "id": "p-ngap",
+   "type": "program",
+   "name": "차세대 적응형 추진(NGAP)",
+   "rx": "NGAP|차세대 적응형 추진|적응형 엔진"
+  },
+  {
+   "id": "o-raytheon",
+   "type": "org",
+   "name": "레이시온(RTX)",
+   "rx": "Raytheon|레이시온|\\bRTX\\b"
+  },
+  {
+   "id": "p-nasams",
+   "type": "program",
+   "name": "NASAMS 방공체계",
+   "rx": "NASAMS|국가첨단지대공미사일"
+  },
+  {
+   "id": "o-koreanair",
+   "type": "org",
+   "name": "대한항공",
+   "rx": "Korean Air|대한항공|Asiana|아시아나"
   }
  ]
 }

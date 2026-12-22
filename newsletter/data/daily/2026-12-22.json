@@ -1,0 +1,389 @@
+{
+ "id": "2026-12-22",
+ "date": "2026-12-22",
+ "title": "국방·항공·우주 뉴스레터 2026.12.22",
+ "headline": "중국, 신형 경량 스텔스기 비행",
+ "key_theme": "중국의 신형 경량 스텔스 전투기 비행과 세계 국방비 지속 성장 전망이 겹친 가운데, 미국은 CCA·NGAP 엔진 투자와 방산 공급망 위협 신고 체계로 산업 기반을 다졌음. 민항에서는 777-9 엔진 문제와 GTF 여파, 대한항공-아시아나 기단 통합 과제가 부각됨.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "경량 스텔스기 경쟁, KF-21 수출 셈법을 바꾼다",
+   "body": "중국이 경량급 스텔스 전투기를 내놓으면서 중견국 시장에 '저가 스텔스' 선택지가 생길 수 있음. 국방비 증가 전망까지 겹쳐 수요는 크지만, KF-21은 스텔스 성능 개량 일정과 FA-50과의 패키지 전략을 더 분명히 할 필요가 있음."
+  },
+  {
+   "sector": "항공",
+   "title": "유무인 복합 시대의 엔진 투자",
+   "body": "GE가 NGAP와 CCA 엔진을 겨냥해 에디슨 웍스에 대규모 투자를 하고, 해군은 MQ-25에 전투체계를 붙이고 있음. 무인 편대기용 소형·저비용 추진기관과 임무체계가 다음 경쟁 영역이라는 신호로, 국내 무인 편대기 사업의 엔진 국산화 계획도 함께 점검할 시점임."
+  },
+  {
+   "sector": "국방",
+   "title": "공급망 보안이 계약 조건이 된다",
+   "body": "전쟁부의 DIB TIPS 개설과 DMEA의 신뢰 반도체 계약은 지분·부품 출처·사이버 사고까지 공급망 전 단계를 들여다보겠다는 뜻임. 미 프로그램에 부품을 대는 한국 업체는 출처 추적과 해외 지분 관리 체계를 갖추는 것이 사실상 진입 요건이 될 것임."
+  },
+  {
+   "sector": "항공",
+   "title": "통합 대한항공, 기단 단순화가 정비 물량을 움직인다",
+   "body": "아시아나 합병 이후 기종·엔진 구성이 복잡해진 대한항공은 기단 정리와 정비 체계 통합이 불가피함. 이 과정에서 국내 MRO 물량이 재배분될 수 있어 KAI의 민항 MRO 사업에는 기회와 경쟁이 동시에 생김."
+  }
+ ],
+ "sources": [
+  "Aviation Week",
+  "미 전쟁부(war.gov)"
+ ],
+ "articles": [
+  {
+   "id": "20261222-1",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "전투기 개발",
+   "title": "China Flies New Light Stealth Fighter",
+   "title_kr": "중국, 신형 경량 스텔스 전투기 비행",
+   "summary": "중국이 새로운 경량급 스텔스 전투기를 비행시킨 것으로 전해짐. 중대형 스텔스기 위주였던 중국 전투기 라인업이 경량급으로 넓어지며 수출형 제품군 확대 가능성도 거론됨. 주변국 5세대기 다변화는 KF-21 블록 개량과 수출 마케팅에서 비교 대상이 늘어난다는 뜻이기도 함. (헤드라인 기준)",
+   "keywords": [
+    "중국",
+    "경량 스텔스 전투기",
+    "5세대 전투기",
+    "KF-21"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22China+Flies+New+Light+Stealth+Fighter%22",
+   "brief": true
+  },
+  {
+   "id": "20261222-2",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "정책·예산",
+   "title": "Global Defense Outlays Are Poised For Sustained Growth",
+   "title_kr": "세계 국방비, 지속 성장 국면 전망",
+   "summary": "Aviation Week 인텔리전스 네트워크(AWIN)가 전 세계 국방 지출이 당분간 꾸준히 늘어날 것이라는 전망을 내놨음. 유럽 재무장과 인도·태평양 긴장이 수요를 받치는 구조로 보임. FA-50·KF-21 수출과 K-방산 전반에는 우호적인 시장 환경이지만 경쟁도 함께 심해질 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "국방비",
+    "방산 시장",
+    "AWIN",
+    "수출"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Global+Defense+Outlays+Are+Poised+For+Sustained+Growth%22",
+   "brief": true
+  },
+  {
+   "id": "20261222-3",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "항공엔진·추진",
+   "title": "GE Aerospace $350M Edison Works Buildup Seen For NGAP, CCAs",
+   "title_kr": "GE 에어로스페이스, 3.5억달러 에디슨 웍스 확충…NGAP·CCA 엔진 겨냥",
+   "summary": "GE 에어로스페이스가 군용 첨단기술 조직인 에디슨 웍스에 3억5000만 달러 규모 투자를 추진하며, 차세대 적응형 추진(NGAP)과 협동전투기(CCA)용 엔진 수요에 대비하는 것으로 분석됨. 유무인 복합 전력용 소형 추진기관이 엔진 업계의 새 격전지로 떠오르는 흐름임. (헤드라인 기준)",
+   "keywords": [
+    "GE 에어로스페이스",
+    "NGAP",
+    "협동전투기",
+    "CCA",
+    "적응형 엔진"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22GE+Aerospace+%24350M+Edison+Works+Buildup+Seen+For+NGAP%2C+CCAs%22",
+   "brief": true
+  },
+  {
+   "id": "20261222-4",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항기 개발",
+   "title": "FAA Approves More 777-9 Testing Amid Unresolved Engine Issue",
+   "title_kr": "FAA, 엔진 문제 미해결 속 777-9 추가 시험 승인",
+   "summary": "미 연방항공청(FAA)이 보잉 777-9의 시험 비행 범위를 넓히는 것을 승인했으나, 엔진 관련 문제는 아직 해소되지 않은 상태로 전해짐. 형식증명과 인도 일정에 계속 부담이 될 수 있는 사안임. (헤드라인 기준)",
+   "keywords": [
+    "777-9",
+    "777X",
+    "FAA",
+    "형식증명",
+    "GE9X"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22FAA+Approves+More+777-9+Testing+Amid+Unresolved+Engine+Issue%22",
+   "brief": true
+  },
+  {
+   "id": "20261222-5",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "산업 전망",
+   "title": "From The Editor: A New Year Is Arriving—Hold The Celebrations",
+   "title_kr": "편집장 칼럼: 새해는 오지만 축배는 이르다",
+   "summary": "조 안셀모 편집장은 예상 밖 사건이 많았던 2026년을 돌아보며 2027년은 불확실성이 큰 해가 될 것이라고 진단함. 공급망·정책·수요 변수가 겹친 만큼 업계가 낙관을 경계해야 한다는 취지의 칼럼임.",
+   "keywords": [
+    "2027 전망",
+    "항공우주 산업",
+    "불확실성",
+    "편집장 칼럼"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22From+The+Editor%3A+A+New+Year+Is+Arriving%E2%80%94Hold+The+Celebrations%22",
+   "brief": false
+  },
+  {
+   "id": "20261222-6",
+   "source": "Aviation Week",
+   "digest": "Aerospace Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공안전",
+   "title": "Daily Memo: The Air India 787 Accident Probe And The Value Of Transparency",
+   "title_kr": "데일리 메모: 에어인디아 787 사고 조사와 투명성의 가치",
+   "summary": "에어인디아 787 사고 조사를 계기로 사고 조사 과정의 정보 공개가 왜 중요한지 짚은 분석 메모임. 조사 지연과 불투명성이 업계 신뢰와 안전 개선에 미치는 영향을 다룬 것으로 보임. (헤드라인 기준)",
+   "keywords": [
+    "에어인디아",
+    "보잉 787",
+    "사고 조사",
+    "항공안전"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Daily+Memo%3A+The+Air+India+787+Accident+Probe+And+The+Value+Of+Transparency%22",
+   "brief": true
+  },
+  {
+   "id": "20261222-7",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "민항 기단",
+   "title": "Data: Asiana Merger Adds Fleet Complexity For Korean Air",
+   "title_kr": "데이터: 아시아나 합병으로 대한항공 기단 복잡성 확대",
+   "summary": "아시아나항공 통합으로 대한항공이 운용하는 기종·엔진 구성이 한층 복잡해졌다는 데이터 분석임. 기단 단순화와 정비 체계 통합이 통합 항공사의 핵심 과제로 꼽힘. 국내 MRO 물량 재편과 맞물려 KAI 등 국내 민항 정비 사업에도 영향을 줄 수 있음. (헤드라인 기준)",
+   "keywords": [
+    "대한항공",
+    "아시아나항공",
+    "항공사 합병",
+    "기단 관리",
+    "MRO"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Data%3A+Asiana+Merger+Adds+Fleet+Complexity+For+Korean+Air%22",
+   "brief": true
+  },
+  {
+   "id": "20261222-8",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "항공사",
+   "title": "United Readies For First CRJ450 Flights From Its Chicago Hub",
+   "title_kr": "유나이티드, 시카고 허브서 CRJ450 첫 운항 준비",
+   "summary": "유나이티드항공이 CRJ200을 41석 프리미엄 사양으로 개조한 CRJ450을 시카고 오헤어–사우스벤드 노선에 투입하며 첫 상업 운항을 시작함. 50석급 지역 항공기를 좌석 수를 줄여 프리미엄화하는 방식으로 조종사 계약상 제약과 수요 변화를 함께 겨냥한 시도임.",
+   "keywords": [
+    "유나이티드항공",
+    "CRJ450",
+    "CRJ200 개조",
+    "지역 항공기"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22United+Readies+For+First+CRJ450+Flights+From+Its+Chicago+Hub%22",
+   "brief": false
+  },
+  {
+   "id": "20261222-9",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "엔진 MRO",
+   "title": "China’s Juneyao Shores Up A320neo Operations With GTF Spares",
+   "title_kr": "중국 준야오항공, GTF 예비엔진 확보로 A320neo 운항 안정화",
+   "summary": "중국 준야오항공이 프랫앤휘트니 GTF 엔진의 예비 물량을 확보해 A320neo 계열 기단의 지상 대기 문제를 줄이려 하고 있음. GTF 분말금속 결함 점검 여파가 아시아 항공사 운항에도 계속 부담을 주고 있음을 보여줌. (헤드라인 기준)",
+   "keywords": [
+    "준야오항공",
+    "GTF",
+    "A320neo",
+    "예비엔진",
+    "프랫앤휘트니"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22China%E2%80%99s+Juneyao+Shores+Up+A320neo+Operations+With+GTF+Spares%22",
+   "brief": true
+  },
+  {
+   "id": "20261222-10",
+   "source": "Aviation Week",
+   "digest": "MRO Digest",
+   "sector": [
+    "항공"
+   ],
+   "topic_kr": "MRO 시장",
+   "title": "Airhub Prepares To Break Ground On New Facility",
+   "title_kr": "에어허브, 빌뉴스 신규 정비시설 착공 준비",
+   "summary": "리투아니아 에어허브 항공이 빌뉴스 공항에 2500만 유로 규모의 MRO 시설을 짓기 위해 2027년 상반기 착공을 계획하고 있음. 동유럽이 저비용 정비 거점으로 커지는 흐름을 보여줌.",
+   "keywords": [
+    "에어허브",
+    "리투아니아",
+    "빌뉴스",
+    "MRO 시설"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Airhub+Prepares+To+Break+Ground+On+New+Facility%22",
+   "brief": false
+  },
+  {
+   "id": "20261222-11",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "보도자료",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "방산 기반·공급망",
+   "title": "Department of War Launches Defense Industrial Base Threats to Industrial & Production Security in LYNX to Enhance Risk Reporting",
+   "title_kr": "전쟁부, 공급망 위협 신고 창구 'DIB TIPS'를 LYNX에 개설",
+   "summary": "전쟁부 산업기반정책실이 공급업체 플랫폼 LYNX 안에 방산 기반 위협 신고·지원 기능인 DIB TIPS를 열었음. 공급업체 지분 변경, 핵심 부품 수급 차질, 이례적인 해외 기술 관심, 생산에 영향을 준 사이버 사고, 위조 부품 같은 징후를 기업이 직접 알리고 대응 경로를 안내받는 구조임. 미 공급망에 참여하는 KAI 등 한국 협력사도 1260H 목록·해외 지분 관련 심사가 촘촘해지는 흐름을 챙겨야 함.",
+   "keywords": [
+    "DIB TIPS",
+    "LYNX",
+    "방산 공급망",
+    "산업기반정책실",
+    "1260H"
+   ],
+   "url": "https://www.war.gov/News/Releases/Release/Article/4683022/department-of-war-launches-defense-industrial-base-threats-to-industrial-produc/",
+   "brief": false
+  },
+  {
+   "id": "20261222-12",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "한미동맹",
+   "title": "U.S. Aviation Brigade Integrates Air Assault Into South Korean Exercise",
+   "title_kr": "미 2전투항공여단, 한국군 17사단 전투준비 훈련에 공중강습 통합",
+   "summary": "한미연합사단 예하 미 2전투항공여단이 12월 15일 한국 육군 17사단의 워파이터 연습을 지원하며 CH-47·UH-60·AH-64를 동원한 공중강습 작전을 수행함. 한미 장병 1000여 명이 참가해 항공과 지상 기동의 동기화, 연합 상호운용성을 점검함. 수리온·LAH 등 국산 회전익의 연합 공중강습 운용 개념 정립에도 참고할 만한 사례임.",
+   "keywords": [
+    "한미연합사단",
+    "2전투항공여단",
+    "공중강습",
+    "17사단",
+    "AH-64"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4683035/us-aviation-brigade-integrates-air-assault-into-south-korean-exercise/",
+   "brief": false
+  },
+  {
+   "id": "20261222-13",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "잠수함",
+   "title": "Home for the Holidays: USS Oregon Returns from Maiden Deployment",
+   "title_kr": "버지니아급 잠수함 오리건함, 첫 작전 배치 마치고 귀항",
+   "summary": "미 해군의 20번째 버지니아급 공격원잠 오리건함이 12월 18일 노퍽 해군기지로 돌아오며 첫 작전 배치를 마쳤음. 배치 기간 해양안보 작전과 전구 수중전 임무를 수행했으며, 승조원 약 140명이 연말을 앞두고 귀환함.",
+   "keywords": [
+    "USS 오리건",
+    "버지니아급",
+    "공격원잠",
+    "수중전"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4683078/home-for-the-holidays-uss-oregon-returns-from-maiden-deployment/",
+   "brief": false
+  },
+  {
+   "id": "20261222-14",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "미사일 방어",
+   "title": "Contracts for Dec. 21, 2026 — Raytheon NASAMS Fire Units (Egypt FMS)",
+   "title_kr": "레이시온, 이집트向 NASAMS 사격포대 4개 6.9억달러 계약",
+   "summary": "미 육군이 레이시온과 국가첨단지대공미사일체계(NASAMS) 사격 유닛 4개를 이집트 대외군사판매(FMS)로 조달하는 약 6억9200만 달러 규모의 미확정 계약 수정을 체결함. 2031년 1월까지 수행하며, 중동 방공 수요가 계속 커지는 흐름을 보여줌. 천궁-II 등 한국산 방공체계의 중동 수출 경쟁 환경과도 맞닿아 있음.",
+   "keywords": [
+    "NASAMS",
+    "레이시온",
+    "이집트",
+    "FMS",
+    "방공"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4683322/contracts-for-dec-21-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261222-15",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "무인기 동향",
+   "title": "Contracts for Dec. 21, 2026 — Lockheed Martin MQ-25 Multi-Domain Combat Systems",
+   "title_kr": "록히드마틴, MQ-25용 다영역 전투체계 2기 조달 계약",
+   "summary": "해군항공시스템사령부가 록히드마틴 에어로노틱스와 MQ-25 스팅레이 사업용 다영역 전투체계(MDCS) 변형 D 2기를 조달하는 최대 2340만 달러 규모의 계약 수정을 맺음. 함재 무인급유기에 임무 체계를 얹는 작업으로 2028년 6월 완료 예정임.",
+   "keywords": [
+    "MQ-25",
+    "록히드마틴",
+    "다영역 전투체계",
+    "함재 무인기"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4683322/contracts-for-dec-21-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261222-16",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "방산 기반·공급망",
+   "title": "Contracts for Dec. 21, 2026 — BAE Systems Rapid Assured Access Semiconductor Contract",
+   "title_kr": "BAE 시스템스, 국방 신뢰반도체 접근 계약(상한 5억달러) 수주",
+   "summary": "국방마이크로전자국(DMEA)이 BAE 시스템스에 미국 내 상용 반도체 파운드리 기술·시제품·생산 서비스를 공급하는 'Rapid Assured Access' 복수 낙찰 계약을 줬음. 5년 기본 기간에 상한 5억 달러이며, 신뢰 접근 프로그램 사무국과 그 고객을 지원함. 국방 반도체 공급망을 국내로 묶는 흐름의 연장선임.",
+   "keywords": [
+    "BAE 시스템스",
+    "DMEA",
+    "신뢰 반도체",
+    "파운드리",
+    "공급망"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4683322/contracts-for-dec-21-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261222-17",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": [
+    "국방",
+    "항공"
+   ],
+   "topic_kr": "기지 인프라",
+   "title": "Contracts for Dec. 21, 2026 — Arnold AFB Test Operations and Sustainment",
+   "title_kr": "아널드 공군기지 시험 운영·유지 계약 3.7억달러 증액",
+   "summary": "공군시험센터가 비욘드뉴호라이즌스와의 아널드 공군기지 시험 운영·유지 계약을 3억7300만 달러 늘려 누적 규모를 약 45억7000만 달러로 키웠음. 풍동·엔진 시험 설비를 운용하는 핵심 기지로, 극초음속·차세대 엔진 시험 수요 증가를 반영한 것으로 보임. 2037년까지 이어짐.",
+   "keywords": [
+    "아널드 공군기지",
+    "시험 인프라",
+    "풍동",
+    "공군시험센터"
+   ],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4683322/contracts-for-dec-21-2026/",
+   "brief": false
+  }
+ ]
+}
