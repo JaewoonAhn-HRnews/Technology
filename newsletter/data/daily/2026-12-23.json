@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-23",
+ "date": "2026-12-23",
+ "title": "국방·항공·우주 뉴스레터 2026.12.23",
+ "headline": "미, 핵공격 귀속 대응 훈련 완료",
+ "key_theme": "연말 휴지기로 Aviation Week 발행이 멈춘 가운데 미 전쟁부 발표가 중심이 됨. 핵공격 주체를 신속히 가려내는 범정부 훈련 NOBLE FALCON 26 완료, F-35 블록4 개조 지원과 특수전사령부 회전익 군수지원 등 대형 계약, 해군연구소의 선체 방오 도료 연구가 이어짐.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "억제의 전제는 '누가 했는지' 밝히는 능력",
+   "body": "NOBLE FALCON 26은 핵 포렌식과 대통령 결심 절차를 한 번에 묶어 연습했다는 점에서, 귀속 능력 자체를 억제 수단으로 다루고 있음을 보여줌. 북핵 위협을 받는 한국도 확장억제 협의에서 탐지·분석·귀속 단계의 정보 공유와 공동 절차를 구체화할 필요가 있음."
+  },
+  {
+   "sector": "항공",
+   "title": "F-35 블록4 개조 물량은 장기 사업",
+   "body": "블록4와 수명 한계 개조 키트, 레이저 쇼크 피닝 지원까지 2033년까지 이어지는 계약은 F-35 운용국에 장기 개조 일정이 따라붙는다는 뜻임. F-35A를 운용하는 한국 공군도 개조 일정과 가동률 관리, 국내 정비 참여 범위를 미리 조율해야 함."
+  },
+  {
+   "sector": "국방",
+   "title": "소형 헬기 FMS, 수리온 수출 경쟁의 기준점",
+   "body": "미 육군이 보스니아·헤르체고비나에 AW119 6대를 기체·부품·지상장비·교육 일괄로 FMS 판매함. 동유럽 등 중소국 헬기 시장이 미 정부 보증 패키지 방식으로 움직이는 만큼, 수리온·LAH 수출도 후속 지원과 교육을 묶은 제안이 필요함."
+  }
+ ],
+ "sources": ["미 전쟁부(war.gov)"],
+ "articles": [
+  {
+   "id": "20261223-1",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "보도자료",
+   "sector": ["국방"],
+   "topic_kr": "핵억제·전략군",
+   "title": "Department of War Completes Exercise to Bolster U.S. Government Preparedness to Attribute Nuclear Attacks",
+   "title_kr": "미 전쟁부·NNSA, 핵공격 주체 규명 대비 범정부 훈련 'NOBLE FALCON 26' 완료",
+   "summary": "전쟁부 핵문제 담당 부차관보실이 에너지부 국가핵안보청(NNSA)과 함께 국내외 핵폭발 발생 시 대통령 결심을 지원하고 공격 주체를 신속히 가려내는 절차를 모의한 훈련을 마침. 합참, 육군 20 CBRNE 사령부, 공군기술응용센터, DTRA, 북부·유럽사령부와 국무·법무·국토안보부, 정보기관, 국립연구소가 참여함. 핵 포렌식에 기반한 신뢰성 있는 귀속을 억제의 핵심으로 내세운 점이 특징으로, 한미 확장억제 협의에서도 귀속 정보 공유 절차가 논의될 만한 대목임.",
+   "keywords": ["NOBLE FALCON 26", "핵 포렌식", "핵 귀속", "NNSA", "핵억제", "DTRA"],
+   "url": "https://www.war.gov/News/Releases/Release/Article/4684423/department-of-war-completes-exercise-to-bolster-us-government-preparedness-to-a/",
+   "brief": false
+  },
+  {
+   "id": "20261223-2",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": ["국방"],
+   "topic_kr": "함정 기술",
+   "title": "Navy Researchers Discover Bacterial Resistance, Work to Improve Ship Coatings",
+   "title_kr": "미 해군연구소, 해양 세균의 구리 내성 확인… 차세대 선체 방오 도료 연구",
+   "summary": "미 해군연구소(NRL)가 구리계 방오 도료를 칠한 표면과 일반 PVC 표면에 생긴 세균 군집을 비교한 결과, 두 곳 모두 구리 내성이 높게 나타나 기존 방오 방식의 한계가 드러남. 연구진은 세균을 없애기보다 성능을 해치지 않는 생물막을 유도하는 도료 설계와, 선체 시료로 부착 위험을 예측하는 유전자 기반 도구를 목표로 플로리다·캘리포니아·하와이·싱가포르에서 2028년까지 현장 시험을 이어감. 항력·연료·정비 부담을 줄여 함정 가동률을 높이려는 연구임.",
+   "keywords": ["방오 도료", "생물막", "구리 내성", "미 해군연구소(NRL)", "함정 정비"],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4684407/navy-researchers-discover-bacterial-resistance-work-to-improve-ship-coatings/",
+   "brief": false
+  },
+  {
+   "id": "20261223-3",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["항공", "국방"],
+   "topic_kr": "전투기 유지",
+   "title": "Contracts for Dec. 22, 2026 — Lockheed Martin F-35 Modification, Retrofit and Block 4 Upgrades",
+   "title_kr": "록히드마틴, F-35 개조·소급 적용 및 블록4 개량 지원 1억 9280만 달러 계약 수정",
+   "summary": "해군항공시스템사령부가 록히드마틴 에어로노틱스에 F-35의 개조·소급 적용 작업(사업관리, 비반복 공학, 기체 입고, 야전·창정비 개조 설치, 레이저 쇼크 피닝 지원)과 수명 한계·블록4 성능 개량용 개조 키트·특수공구·시험장비 조달을 추가함. 미 3군과 국제 참여국, FMS 고객 자금이 함께 투입되며 2033년 6월 완료 예정임. F-35A를 운용하는 한국 공군도 블록4 개조 일정과 가동률 관리를 함께 따져볼 사안임.",
+   "keywords": ["F-35", "블록4", "록히드마틴", "개조·소급 적용", "FMS"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261223-4",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방", "항공"],
+   "topic_kr": "회전익",
+   "title": "Contracts for Dec. 22, 2026 — Boeing Sikorsky Aircraft Support USSOCOM Logistics",
+   "title_kr": "보잉·시코르스키 합작사, 특수전사령부 군수지원 9억 1300만 달러 IDIQ 수주",
+   "summary": "미 특수전사령부(USSOCOM)가 포트 캠벨의 보잉 시코르스키 에어크래프트 서포트에 계약자 군수지원(CLS)용 약 9억 1300만 달러 규모의 무기한 납품 계약을 맺음. 첫 주문은 FMS 자금으로 집행되며 2027년 1월부터 2030년 말까지 주로 포트 캠벨에서 수행됨. 특수전 회전익 운용을 민간 군수지원으로 뒷받침하는 장기 계약임.",
+   "keywords": ["USSOCOM", "보잉", "시코르스키", "계약자 군수지원", "특수전 헬기"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261223-5",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["항공", "국방"],
+   "topic_kr": "회전익 시장",
+   "title": "Contracts for Dec. 22, 2026 — Leonardo AW-119 Helicopters for Bosnia and Herzegovina (FMS)",
+   "title_kr": "레오나르도, 보스니아·헤르체고비나 FMS용 AW119 헬기 6대 7390만 달러 계약",
+   "summary": "미 육군 계약사령부가 레오나르도 헬리콥터 US에 AW119 회전익기 6대와 초도 예비부품, 지상지원장비, 교육을 묶어 약 7390만 달러에 발주함. 전액 보스니아·헤르체고비나 FMS 자금이며 필라델피아에서 제작됨. 동유럽 중소국 헬기 수요가 미 정부 보증 패키지로 충족되는 사례로, 수리온·LAH 수출 전략에 참고가 됨.",
+   "keywords": ["AW119", "레오나르도", "보스니아·헤르체고비나", "FMS", "경헬기"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261223-6",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["항공", "국방"],
+   "topic_kr": "항공엔진·추진",
+   "title": "Contracts for Dec. 22, 2026 — GE T408 Propulsion Component Improvement for CH-53K",
+   "title_kr": "GE, CH-53K용 T408 엔진 부품 개량 2010만 달러 납품 주문",
+   "summary": "해군항공시스템사령부가 GE에 CH-53K 대형 헬기의 T408 추진계통 부품 개량 사업을 맡김. 새 부품의 설계·시제·인증과 해석 공학을 통해 안전성·신뢰성·가동률·경제성을 높이는 내용으로, 미 해군과 FMS 고객을 지원하며 2027년 12월 완료 예정임.",
+   "keywords": ["T408", "CH-53K", "GE 에어로스페이스", "부품 개량(CIP)", "회전익 엔진"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261223-7",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방"],
+   "topic_kr": "함정 전투체계",
+   "title": "Contracts for Dec. 22, 2026 — Lockheed Martin AEGIS Test Sites and Baseline 10 Sustainment",
+   "title_kr": "록히드마틴, 이지스 개발·시험시설 운영과 베이스라인 10 유지 계약 수정",
+   "summary": "록히드마틴 RMS가 무어스타운의 이지스 전투체계 개발 시설과 SPY-1A 시험시설 운영·유지 옵션(약 5840만 달러, 일부 일본 FMS 포함)과 현역 이지스 체계의 베이스라인 10 통합·문서화 지원(약 2010만 달러)을 함께 따냄. 이지스 구축함을 운용하는 한국 해군에도 체계 업그레이드 경로와 시험 인프라 동향을 보여주는 계약임.",
+   "keywords": ["이지스", "베이스라인 10", "SPY-1", "록히드마틴", "일본 FMS"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/",
+   "brief": false
+  }
+ ]
+}

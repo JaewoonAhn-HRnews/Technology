@@ -672,6 +672,18 @@
    "type": "org",
    "name": "대한항공",
    "rx": "Korean Air|대한항공|Asiana|아시아나"
+  },
+  {
+   "id": "p-ch53k",
+   "type": "program",
+   "name": "CH-53K",
+   "rx": "CH-53K|킹 스탤리언|King Stallion|T408"
+  },
+  {
+   "id": "t-nucforensic",
+   "type": "tech",
+   "name": "핵 포렌식·귀속",
+   "rx": "핵 포렌식|핵 귀속|nuclear forensic|attribut|NOBLE FALCON"
   }
  ]
 }
