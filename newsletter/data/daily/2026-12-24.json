@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-24",
+ "date": "2026-12-24",
+ "title": "국방·항공·우주 뉴스레터 2026.12.24",
+ "headline": "대드론·정밀시각에 계약 집중",
+ "key_theme": "성탄 연휴 직전이라 메일은 미 전쟁부 소식뿐이었음. 육군의 상용 대드론 IDIQ, 해군 관측소 원자시계, 수중전 훈련장 케이블 등 '보이지 않는 기반' 계약이 이어졌고, 블랙호크의 아르헨티나 신속 인도와 하와이 주방위군 산불 진화 작전이 회전익의 다목적 수요를 보여줌.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "대드론은 '상용품 다수 경쟁' 조달로",
+   "body": "육군이 76개 업체가 응찰한 1억 달러 규모 상용 대드론 IDIQ를 CX2에 맡긴 것은 대드론을 장기 개발이 아닌 빠른 상용 구매 영역으로 본다는 신호임. 한국도 국지 방공·기지 방호용 대드론을 신속획득과 상용품 경쟁 방식으로 확보하는 방안을 넓혀 볼 만함."
+  },
+  {
+   "sector": "항공",
+   "title": "FMS 블랙호크 41일 인도가 보여준 중남미 회전익 시장",
+   "body": "아르헨티나가 계약 후 41일 만에 UH-60L을 받아 노후 UH-1H 교체에 착수함. 미국이 중고·재생 블랙호크와 주방위군 정비 지원을 묶어 빠르게 공급하는 구조는 수리온 등 신규 기체로 중남미 시장을 노리는 경쟁자에게 가격·납기 모두에서 높은 장벽임."
+  },
+  {
+   "sector": "우주",
+   "title": "PNT의 바탕, 정밀시각 인프라 투자",
+   "body": "해군관측소가 수소 메이저·세슘 원자시계 확보에 최대 9,500만 달러 규모 계약을 맺어 GPS 등 위성항법이 의존하는 기준 시각 체계를 보강함. 한국형 위성항법(KPS) 구축에서도 위성 본체만큼 지상 시각 기준과 장비 공급망 확보가 중요하다는 점을 상기시킴."
+  }
+ ],
+ "sources": ["미 전쟁부(war.gov)"],
+ "articles": [
+  {
+   "id": "20261224-1",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": ["항공", "국방"],
+   "topic_kr": "회전익",
+   "title": "Georgia National Guard, Argentina Mark 10-Year Partnership With Black Hawk Delivery",
+   "title_kr": "아르헨티나 육군, FMS로 UH-60L 블랙호크 첫 인수…조지아 주방위군과 협력 10년",
+   "summary": "아르헨티나가 대외군사판매(FMS)로 UH-60L 블랙호크 2대를 12월 17일 부에노스아이레스에서 인수해 육군 블랙호크 사업을 시작함. 계약 서명 후 41일 만의 인도로 통상 2~4년 걸리는 절차를 크게 단축했고, 총 4대(약 1억 4천만 달러) 구매 중 일부임. 조지아 주방위군 78항공부대가 로터 조립 검증·안전점검·시험비행을 맡았으며, 노후 UH-1H 대체가 목적임. 중남미 다목적 헬기 시장에서 미국의 신속 공급 모델은 수리온 수출 경쟁에 참고할 대목임.",
+   "keywords": ["UH-60 블랙호크", "아르헨티나", "FMS", "주방위군 주파트너십", "UH-1H 대체", "중남미"],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/",
+   "brief": false
+  },
+  {
+   "id": "20261224-2",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": ["항공", "국방"],
+   "topic_kr": "회전익",
+   "title": "Hawaii National Guard Concludes Operation Ho'opauahi 2026",
+   "title_kr": "하와이 주방위군, 산불 대응 '호오파우아히 2026' 작전 종료",
+   "summary": "하와이 주방위군이 산불철 내내 UH-60 블랙호크와 CH-47 치누크, 승무원을 대기시켜 카운티 소방을 지원하는 연례 작전을 두 번째로 마침. 올해 71회의 물 버킷 투하로 4만 5천 갤런 이상을 뿌렸고, 8월 새들로드 화재에는 요청 2시간 안에 출동함. 사전 합동훈련과 지역 기관과의 관계가 대응 속도를 좌우했다는 평가이며 2027년에도 이어갈 계획임.",
+   "keywords": ["산불 진화", "UH-60 블랙호크", "CH-47 치누크", "주방위군", "재난 대응"],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4685402/hawaii-national-guard-concludes-operation-hoopauahi-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261224-3",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방"],
+   "topic_kr": "대드론",
+   "title": "Contracts for Dec. 23, 2026 — CX2 Commercial Counter-UAS Capabilities",
+   "title_kr": "미 육군, CX2에 1억 달러 규모 상용 대드론(C-UAS·C-sUAS) IDIQ",
+   "summary": "육군계약사령부 디트로이트가 엘세군도의 CX2와 상용 대드론·소형 대드론 역량 조달을 위한 1억 달러 한도 확정가 IDIQ 계약을 맺음. 76개 업체가 응찰한 공개 경쟁이었고 작업 장소와 예산은 주문마다 정하며 2029년 12월까지 이어짐. 소형 드론 위협을 상용 기술의 빠른 구매로 메우려는 흐름으로, 한국군의 기지 방호용 대드론 신속획득에도 참고가 됨.",
+   "keywords": ["대드론", "CX2", "미 육군", "IDIQ", "상용 기술"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261224-4",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["우주", "국방"],
+   "topic_kr": "위성항법",
+   "title": "Contracts for Dec. 23, 2026 — Microchip Atomic Clocks for U.S. Naval Observatory",
+   "title_kr": "미 해군관측소, 마이크로칩에 수소 메이저·세슘 원자시계 공급 계약(최대 9,500만 달러)",
+   "summary": "해군이 미국 표준 시각을 유지·배포하는 해군관측소(USNO)를 위해 마이크로칩 테크놀로지와 수소 메이저, 세슘 원자시계, 보조 출력 발생기와 부품·정비를 묶은 8,760만 달러 IDIQ를 수의계약으로 체결함. 옵션 행사 시 약 9,520만 달러이며 워싱턴·플래그스태프·콜로라도스프링스 등에서 2031년까지 수행됨. 위성항법(PNT)의 근간인 기준 시각 인프라 투자로, 한국형 위성항법(KPS)의 지상 시각 체계 구축에도 시사점이 있음.",
+   "keywords": ["원자시계", "해군관측소(USNO)", "위성항법(PNT)", "마이크로칩", "정밀시각"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261224-5",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방"],
+   "topic_kr": "훈련 지원",
+   "title": "Contracts for Dec. 23, 2026 — L3 Undersea Warfare Training Range Cables",
+   "title_kr": "L3, 샌클레멘테섬·남캘리포니아 대잠 훈련장 수중 케이블 4,930만 달러 옵션",
+   "summary": "해군 항공전센터 훈련체계부가 L3 테크놀로지스와의 기존 계약에서 4,930만 달러 옵션을 행사해 샌클레멘테섬에 새 천해 훈련장을 만들고(2단계), 남캘리포니아 대잠전 훈련장의 심해 구간을 교체(3단계)하는 데 쓸 간선·노드 케이블과 수중 하위체계를 조달함. 항공기·수상함·잠수함의 수중전 숙련도를 천해·심해 모두에서 평가하려는 목적으로 2031년 5월 완료 예정임.",
+   "keywords": ["수중전 훈련장", "대잠전", "L3", "미 해군", "수중 케이블"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261224-6",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["항공", "국방"],
+   "topic_kr": "회전익",
+   "title": "Contracts for Dec. 23, 2026 — Sikorsky CH-53K Integrated Logistics Support",
+   "title_kr": "시코르스키, 해군 CH-53K 킹스탤리언 통합군수지원 4,310만 달러",
+   "summary": "해군항공체계사령부가 시코르스키에 CH-53K 킹스탤리언 대형 헬기 유지를 위한 통합군수지원 용역 4,310만 달러 납품명령을 냈음. 작업은 스트랫퍼드(77%)와 노스캐롤라이나 잭슨빌 등에서 2027년 12월까지 이뤄짐. 같은 날 벨·보잉 합동사무소도 해병대 MV-22 나셀 개량용 파일론 지지 조립체 5세트(1,760만 달러)를 받아 해병대 수직이착륙 전력의 유지·개량 투자가 이어짐.",
+   "keywords": ["CH-53K", "시코르스키", "통합군수지원", "MV-22", "미 해병대"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261224-7",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["항공", "국방"],
+   "topic_kr": "항공엔진·추진",
+   "title": "Contracts for Dec. 23, 2026 — Pratt & Whitney F100 Turbine Blade Sets",
+   "title_kr": "프랫앤휘트니, F-15·F-16용 F100-PW-229 터빈 블레이드 세트 1,380만 달러",
+   "summary": "공군 유지센터(틴커 기지)가 프랫앤휘트니에 F-15·F-16에 쓰이는 F100-PW-229 엔진의 터빈 블레이드 세트 제작을 1,380만 달러에 수의 발주함. 작업은 이스트하트퍼드에서 2029년 11월까지 진행됨. 같은 날 해군도 해밀턴선드스트랜드 마스트리흐트와 T-64 엔진 연료제어 장치 수리 계약(3,250만 달러)을 맺음. F100-PW-229는 KF-16에도 탑재되는 엔진이어서 핵심 부품 수급 동향을 눈여겨볼 만함.",
+   "keywords": ["F100 엔진", "프랫앤휘트니", "터빈 블레이드", "F-16", "KF-16", "엔진 부품"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+   "brief": false
+  }
+ ]
+}
