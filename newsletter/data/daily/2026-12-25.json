@@ -1,0 +1,199 @@
+{
+ "id": "2026-12-25",
+ "date": "2026-12-25",
+ "title": "국방·항공·우주 뉴스레터 2026.12.25",
+ "headline": "미 사이버 전략·우주 결산",
+ "key_theme": "성탄일이라 메일은 적었지만, 미 전쟁부가 사이버를 국가 권력의 전략 수단으로 격상한 2026 사이버 전략을 내놨고, Aviation Week 우주 다이제스트는 스타십 두 단 동시 회수와 ITAR 우주기술 통제 완화, 중국의 우주감시 조직 신설 등 한 해를 마무리하는 소식을 전함.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "사이버, '대응'에서 '억제 지렛대'로",
+   "body": "미국은 사이버를 사이버 공격 대응용이 아니라 재래식 침공까지 억제하는 국가 권력 수단으로 규정하고, 모든 작전에 사이버 지원을 붙이는 것을 표준으로 삼겠다고 밝힘. 한미 연합작전에서 사이버 요소 통합 요구가 커질 것이므로 한국군도 사이버 특기 전문화와 무기체계 OT 보안을 함께 준비해야 함."
+  },
+  {
+   "sector": "우주",
+   "title": "완전 재사용 시대 앞당긴 스타십, 쫓아오는 중국",
+   "body": "스타십·슈퍼헤비 동시 회수와 중국 갤럭틱에너지의 재사용 진전은 발사 단가 경쟁이 재사용 여부로 갈리는 국면을 보여줌. 차세대발사체를 재사용형으로 전환하려는 우주항공청 계획은 일정·투자 면에서 더 속도를 낼 필요가 있음."
+  },
+  {
+   "sector": "우주",
+   "title": "ITAR 완화는 한국 우주산업의 기회",
+   "body": "미 국무부의 일부 우주기술 ITAR 완화는 미국산 부품 조달과 한미 공동개발의 행정 부담을 덜 수 있음. 반면 중국은 우주감시 조직을 늘리며 궤도 감시를 제도화하고 있어, 한국도 우주상황인식 체계와 동맹 간 데이터 공유 틀을 서둘러 다질 시점임."
+  }
+ ],
+ "sources": [
+  "미 전쟁부(war.gov)",
+  "Aviation Week"
+ ],
+ "articles": [
+  {
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": [
+    "국방"
+   ],
+   "topic_kr": "사이버",
+   "title": "New Strategy Positions Cyber as Tool for National Power",
+   "title_kr": "미 전쟁부 「2026 사이버 전략」 발표…사이버를 국가 권력의 전략 수단으로",
+   "summary": "미 전쟁부가 2026 사이버 전략(기밀본과 비밀해제 요약본)을 공개함. 서튼 사이버정책 차관보는 사이버를 대응 수단을 넘어 재래식 침공까지 억제하는 전략적 지렛대로 쓰겠다며, 작전 횟수가 아닌 합동군 지원 성과로 평가하겠다고 밝힘. 전 영역 통합, 평시 이하 단계의 위협 대응, 전문화된 인력 조직(사이버사령부 2.0) 세 축으로 구성되며 클라우드·초지능·운영기술(OT) 등 특기 분야 육성을 강조함. 한국군도 사이버작전사령부의 전문 특기 체계와 방산업체 OT 보안 기준을 이 흐름에 맞춰 점검할 필요가 있음.",
+   "keywords": [
+    "사이버 전략",
+    "사이버사령부 2.0",
+    "사이버 억제",
+    "운영기술(OT) 보안",
+    "초지능",
+    "합동군 통합"
+   ],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4685805/new-strategy-positions-cyber-as-tool-for-national-power/",
+   "brief": false,
+   "id": "20261225-1"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주 동향",
+   "title": "Gallery: 2026 In Review—Space",
+   "title_kr": "2026년 우주 분야 결산 화보",
+   "summary": "발사체 업계에는 어려운 한 해였지만 유럽·인도 스타트업이 의미 있는 첫 성과를 냈고, 과학·탐사와 우주 무기화 이슈도 크게 부각됐다는 연말 결산임. 민간 발사체 생태계가 다극화되는 흐름은 누리호 이후 민간 발사 서비스를 키우려는 우주항공청 정책과도 맞닿아 있음.",
+   "keywords": [
+    "2026 결산",
+    "발사체 산업",
+    "유럽 스타트업",
+    "인도 스타트업",
+    "우주 무기화"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Gallery%3A+2026+In+Review%E2%80%94Space%22",
+   "brief": false,
+   "id": "20261225-2"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사체",
+   "title": "SpaceX Nails First Double Catch Of Starship And Super Heavy",
+   "title_kr": "스페이스X, 스타십·슈퍼헤비 두 단 모두 첫 회수(포획) 성공",
+   "summary": "스페이스X가 스타십 상단과 슈퍼헤비 부스터를 모두 발사탑 팔로 붙잡아 회수하는 데 처음 성공했다는 소식임. 완전 재사용 대형 발사체 실현에 한 걸음 다가선 것으로 평가됨. (헤드라인 기준)",
+   "keywords": [
+    "스페이스X",
+    "스타십",
+    "슈퍼헤비",
+    "완전 재사용",
+    "발사탑 회수"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22SpaceX+Nails+First+Double+Catch+Of+Starship+And+Super+Heavy%22",
+   "brief": true,
+   "id": "20261225-3"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사 수급",
+   "title": "Debrief: Will 2027 Uncork The Launch Bottleneck?",
+   "title_kr": "[디브리프] 2027년엔 발사 병목이 풀릴까",
+   "summary": "신형 발사체 지연으로 쌓인 발사 수요 적체가 2027년에 해소될 수 있을지를 짚는 분석 기사임. 발사 슬롯 부족은 해외 발사에 의존하는 한국 위성 사업 일정에도 직접 영향을 주는 변수임. (헤드라인 기준)",
+   "keywords": [
+    "발사 병목",
+    "발사 수요",
+    "2027 전망",
+    "신형 발사체"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22Debrief%3A+Will+2027+Uncork+The+Launch+Bottleneck%3F%22",
+   "brief": true,
+   "id": "20261225-4"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "우주탐사",
+   "title": "ESA Assessing BepiColombo Sunshield Release Failure",
+   "title_kr": "ESA, 베피콜롬보 차양막 분리 실패 원인 분석 중",
+   "summary": "유럽우주국(ESA)이 수성 탐사선 베피콜롬보의 차양막 분리 과정에서 생긴 이상을 평가하고 있다는 소식임. 수성 궤도 투입을 앞둔 단계에서의 문제라 임무 영향이 주목됨. (헤드라인 기준)",
+   "keywords": [
+    "ESA",
+    "베피콜롬보",
+    "수성 탐사",
+    "차양막",
+    "이상 조사"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22ESA+Assessing+BepiColombo+Sunshield+Release+Failure%22",
+   "brief": true,
+   "id": "20261225-5"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주"
+   ],
+   "topic_kr": "발사체",
+   "title": "China’s Galactic Energy Demos Progress To Pallas-1 Reusability",
+   "title_kr": "중국 갤럭틱에너지, 팔라스-1 재사용 기술 진전 시연",
+   "summary": "중국 민간 발사체 기업 갤럭틱에너지가 액체연료 로켓 팔라스-1의 재사용을 향한 기술 진전을 보여줬다는 내용임. 중국 민간 기업들의 재사용 발사체 경쟁이 빨라지고 있음을 보여줌. (헤드라인 기준)",
+   "keywords": [
+    "갤럭틱에너지",
+    "팔라스-1",
+    "재사용 발사체",
+    "중국 민간 우주"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22China%E2%80%99s+Galactic+Energy+Demos+Progress+To+Pallas-1+Reusability%22",
+   "brief": true,
+   "id": "20261225-6"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "수출통제",
+   "title": "U.S. State Dept. Loosens ITAR Controls For Certain Space Technologies",
+   "title_kr": "미 국무부, 일부 우주기술에 대한 ITAR 수출통제 완화",
+   "summary": "미 국무부가 국제무기거래규정(ITAR) 적용 대상 가운데 일부 우주기술의 통제를 풀었다는 AWIN 기사임. 위성 부품·서브시스템을 미국에서 들여오거나 공동 개발하는 한국 위성·발사체 기업에는 조달과 협력 문턱이 낮아질 가능성이 있어 세부 품목 확인이 필요함. (헤드라인 기준)",
+   "keywords": [
+    "ITAR",
+    "수출통제",
+    "미 국무부",
+    "우주기술",
+    "AWIN"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22U.S.+State+Dept.+Loosens+ITAR+Controls+For+Certain+Space+Technologies%22",
+   "brief": true,
+   "id": "20261225-7"
+  },
+  {
+   "source": "Aviation Week",
+   "digest": "Space Digest",
+   "sector": [
+    "우주",
+    "국방"
+   ],
+   "topic_kr": "우주상황인식",
+   "title": "China Stands Up Two Space Safety And Surveillance Offices",
+   "title_kr": "중국, 우주 안전·감시 전담 기관 2곳 신설",
+   "summary": "중국이 우주 안전과 감시를 맡는 조직 두 곳을 새로 세웠다는 AWIN 기사임. 궤도 감시·우주교통관리 역량을 제도적으로 강화하는 움직임으로 읽힘. (헤드라인 기준)",
+   "keywords": [
+    "중국",
+    "우주감시",
+    "우주상황인식",
+    "우주교통관리",
+    "AWIN"
+   ],
+   "url": "https://www.google.com/search?q=site%3Aaviationweek.com+%22China+Stands+Up+Two+Space+Safety+And+Surveillance+Offices%22",
+   "brief": true,
+   "id": "20261225-8"
+  }
+ ]
+}

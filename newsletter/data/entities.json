@@ -684,6 +684,12 @@
    "type": "tech",
    "name": "핵 포렌식·귀속",
    "rx": "핵 포렌식|핵 귀속|nuclear forensic|attribut|NOBLE FALCON"
+  },
+  {
+   "id": "p-itar",
+   "type": "program",
+   "name": "ITAR 수출통제",
+   "rx": "ITAR|수출통제|export control"
   }
  ]
 }
