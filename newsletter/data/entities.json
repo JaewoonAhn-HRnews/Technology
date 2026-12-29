@@ -395,7 +395,7 @@
    "id": "r-latam",
    "type": "region",
    "name": "중남미",
-   "rx": "중남미|서반구|베네수엘라|Venezuela|파나마|Panama|카르텔|Cartel"
+   "rx": "중남미|서반구|베네수엘라|Venezuela|파나마|Panama|카르텔|Cartel|쿠바|Cuba|아바나|Havana|관타나모|Guantanamo"
   },
   {
    "id": "t-dib",
@@ -690,6 +690,24 @@
    "type": "program",
    "name": "ITAR 수출통제",
    "rx": "ITAR|수출통제|export control"
+  },
+  {
+   "id": "p-f414",
+   "type": "program",
+   "name": "F414 엔진",
+   "rx": "F414"
+  },
+  {
+   "id": "p-odin",
+   "type": "program",
+   "name": "ODIN(F-35 정비체계)",
+   "rx": "ODIN|ALIS|Operational Data Integrated Network"
+  },
+  {
+   "id": "o-kratos",
+   "type": "org",
+   "name": "크레이토스",
+   "rx": "크레이토스|Kratos|XQ-58|발키리|BQM-167"
   }
  ]
 }

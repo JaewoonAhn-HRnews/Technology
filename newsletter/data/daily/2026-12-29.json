@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-29",
+ "date": "2026-12-29",
+ "title": "국방·항공·우주 뉴스레터 2026.12.29",
+ "headline": "미군, 쿠바 드론기지 정밀타격",
+ "key_theme": "연말 휴지기로 Aviation Week 메일은 끊겼지만, 미 전쟁부는 쿠바 아바나항의 무인무기 시설을 정밀타격했다고 발표해 서반구 안보가 급격히 군사화되는 장면을 보여줌. 같은 날 계약 공시에는 F-35 정비 소프트웨어(ODIN) 현대화, KF-21에도 들어가는 F414 엔진 개량, CH-53K 지원장비, 표적기 증산 등 항공 유지·획득 사업이 이어짐.",
+ "insights": [
+  {
+   "sector": "국방",
+   "title": "드론 생산시설이 '선제 타격 표적'이 되는 시대",
+   "body": "미국은 공중·수상·수중 일방향 공격 드론을 만드는 시설 자체를 본토 위협으로 규정하고 선제 정밀타격을 감행함. 드론 전력의 위협을 발사 이후가 아니라 생산·보관 단계에서 제거하는 개념이 실전에 쓰인 사례로, 북한의 자폭 드론 양산에 대응하는 한국군의 감시·타격(킬체인) 표적 체계에도 드론 생산기반을 포함할 필요가 있음."
+  },
+  {
+   "sector": "항공",
+   "title": "F414 개량 투자는 KF-21 엔진 운용에 직결",
+   "body": "미 해군이 F414 부품개선프로그램(CIP)으로 안전성·신뢰성·운용비용 개선 설계를 이어가고 있어, F414-GE-400K를 쓰는 KF-21도 이 개량 성과를 정비 지침과 부품 교체에 반영할 수 있음. 한화에어로스페이스의 국내 면허생산 범위와 CIP 성과 공유 조건을 확인해 둘 시점임."
+  },
+  {
+   "sector": "국방",
+   "title": "전투기 유지의 무게중심은 '정비 데이터 플랫폼'",
+   "body": "F-35 운영데이터통합망(ODIN)에 1억 달러 규모 현대화 계약이 나오면서, 전투기 가동률 경쟁이 기체보다 정비 소프트웨어와 데이터로 옮겨가고 있음을 보여줌. KF-21 양산·운용 단계에서 KAI가 구축할 통합 군수지원 정보체계도 처음부터 클라우드형·개방형으로 설계해야 후속 개량 비용을 줄일 수 있음."
+  }
+ ],
+ "sources": ["미 전쟁부(war.gov)"],
+ "articles": [
+  {
+   "id": "20261229-1",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "뉴스",
+   "sector": ["국방"],
+   "topic_kr": "대드론",
+   "title": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat",
+   "title_kr": "트럼프 \"쿠바 무인무기 시설 정밀타격 성공\"…아바나항 표적 파괴",
+   "summary": "미군이 12월 28일 새벽 쿠바 아바나항에 있는 무인무기 개발·생산 관련 시설을 정밀타격했다고 트럼프 대통령이 발표함. 케인 합참의장은 쿠바의 무인무기 능력 제거, 관타나모 기지 방어, 대사관 인원 철수 대비를 작전 목표로 들었고, 민간 피해를 줄이려 악천후의 주말 심야에 수행했다고 설명함. 헤그세스 장관은 공중·수상·수중 일방향 공격 드론이 플로리다 해협을 위협한다고 강조했으며, 관타나모에는 추가 전력이 배치됨. 드론 위협을 생산 단계에서 제거한 사례로, 북한 자폭 드론 대응을 고민하는 한국군의 표적 체계 설계에도 참고가 됨.",
+   "keywords": ["쿠바", "정밀타격", "일방향 공격 드론", "관타나모", "서반구 안보", "남부사령부"],
+   "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/",
+   "brief": false
+  },
+  {
+   "id": "20261229-2",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방", "항공"],
+   "topic_kr": "전투기 유지",
+   "title": "Contracts for Dec. 28, 2026 — Lockheed Martin F-35 Operational Data Integrated Network",
+   "title_kr": "록히드마틴, F-35 정비 정보체계 ODIN 현대화 1억달러 계약",
+   "summary": "미 해군항공시스템사령부가 록히드마틴 에어로노틱스와 F-35 운영데이터통합망(ODIN)의 개발·현대화 서비스를 위한 1억 달러 규모 IDIQ 계약을 수의로 맺음. 기존 체계를 바탕으로 F-35 정비를 뒷받침하는 소프트웨어와 기반 기술을 새로 바꾸는 작업이며 2031년 12월까지 올랜도에서 수행함. 옛 ALIS를 대체한 ODIN의 완성도는 한국 공군 F-35A 가동률과도 직결됨.",
+   "keywords": ["F-35", "ODIN", "ALIS", "정비 소프트웨어", "록히드마틴", "가동률"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261229-3",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["항공", "국방"],
+   "topic_kr": "항공엔진·추진",
+   "title": "Contracts for Dec. 28, 2026 — GE F414 Component Improvement Program",
+   "title_kr": "GE, F414 엔진 부품개선프로그램(CIP) 1,446만달러 주문",
+   "summary": "미 해군이 GE와 F414 부품개선프로그램(CIP)에 따른 설계·시제·신규 부품 인증·공학 분석을 맡기는 약 1446만 달러 규모의 주문을 체결함. 엔진 안전성·신뢰성·준비태세·경제성을 높이는 것이 목적이며 F/A-18E/F, EA-18G 등 미 해군·해병대와 대외군사판매 고객의 추진체계를 지원함. F414-GE-400K를 탑재하는 KF-21도 CIP 개량 성과를 정비·부품 관리에 반영할 수 있어 눈여겨볼 사업임.",
+   "keywords": ["F414", "부품개선프로그램(CIP)", "GE 에어로스페이스", "F/A-18E/F", "KF-21"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261229-4",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["항공", "국방"],
+   "topic_kr": "회전익",
+   "title": "Contracts for Dec. 28, 2026 — Sikorsky CH-53K Air Transport Support Equipment",
+   "title_kr": "시코르스키, CH-53K 공수용 지원장비 5,772만달러 주문",
+   "summary": "미 해군항공전센터가 시코르스키와 CH-53K 킹 스탤리언을 수송기로 옮길 때 쓰는 전용 지원장비와 기술자료 패키지를 조달하는 약 5772만 달러 규모의 주문을 맺음. 메인·테일 로터 스탠드, 착륙장치 니링 액추에이터, 엔진 지지대 등 각 64세트와 저상형 잭 192세트가 포함되며 2031년 9월까지 납품함. 대형 헬기의 원정 배치에 필요한 지원장비 체계를 갖추는 사례로, 수리온 계열 해외 운용 지원 패키지 구성에도 참고가 됨.",
+   "keywords": ["CH-53K", "시코르스키", "지원장비", "공수 수송", "미 해병대"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+   "brief": false
+  },
+  {
+   "id": "20261229-5",
+   "source": "미 전쟁부(war.gov)",
+   "digest": "계약",
+   "sector": ["국방", "항공"],
+   "topic_kr": "무인기 동향",
+   "title": "Contracts for Dec. 28, 2026 — Kratos BQM-167A Subscale Aerial Targets",
+   "title_kr": "크레이토스, BQM-167A 아음속 표적기 생산 상한 8,461만달러 증액",
+   "summary": "미 공군수명주기관리센터가 크레이토스 무인항공시스템의 BQM-167A 축소형 공중표적기 계약 상한을 약 8461만 달러 늘려 22~24차 생산분과 보관·군수지원·수리 등을 반영함. 누적 계약 규모는 약 4억5866만 달러가 되며 2032년 8월까지 이어짐. 무기시험·조종사 훈련용 표적기 수요가 꾸준히 늘고 있음을 보여주며, 국산 표적기와 소모성 무인기 사업에도 시장 기회가 있음.",
+   "keywords": ["BQM-167A", "표적기", "크레이토스", "무기시험", "미 공군"],
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+   "brief": false
+  }
+ ]
+}
