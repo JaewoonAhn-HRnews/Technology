@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "title": "국방·항공·우주 뉴스레터 2026.12.30",
+  "headline": "미 국방부, 2026 중국군사력 보고서 공개",
+  "key_theme": "연말 휴지기로 Aviation Week·국방 AI 뉴스레터는 없었고, 미 전쟁부가 의회 제출용 2026년 중국 군사력 보고서를 공개함. 이와 함께 삼성SDI와 손잡은 배터리 업체에 대한 전략자본국 대출, KC-46 붐 현지 교체, F/A-18·V-22·AH-64 성능기반군수(PBL)·정비 계약 등 '유지·공급망' 중심의 소식이 이어짐.",
+  "insights": [
+    {"sector": "국방", "title": "중국 군사력 보고서는 한국 전력기획의 기준 문서", "body": "미 국방부가 매년 의회에 내는 중국 군사력 보고서는 미 측이 보는 위협 평가의 공식 기준선 역할을 함. 한국군의 중장기 전력 소요와 한미 연합 작전계획 논의도 이 평가 변화에 맞춰 조정되는 만큼, 핵·미사일·해공군 전력 전망 부분을 국내 사업 우선순위와 대조해 볼 필요가 있음."},
+    {"sector": "국방", "title": "배터리는 이제 '전략 방산 소재'", "body": "미 전쟁부 전략자본국(OSC)이 드론·전술통신용 리튬이온 셀 공장 증설에 2억5천만 달러 조건부 대출을 약속하며 배터리를 국가안보 공급망으로 다루고 있음. 삼성SDI가 장비·운영 노하우를 제공하는 구조여서, 한국 배터리 기업이 미 방산 공급망에 들어가는 우회로이자 국내 무인기 사업의 셀 조달 협력 모델로 참고할 만함."},
+    {"sector": "항공", "title": "가동률 경쟁은 '현장 정비 역량'과 PBL 계약에서 갈림", "body": "KC-46 붐을 전개지에서 30시간 만에 교체해 기체 교체 비용과 수백 시간의 공백을 줄인 사례, 그리고 F/A-18 레이더경보수신기·AH-64 표적획득장비의 성능기반군수 계약은 모두 가동률을 계약·현장 역량으로 보장하는 흐름임. KC-330 대체·추가 공중급유기 사업과 KF-21 후속 군수지원에도 전방 정비 능력과 PBL 설계를 함께 반영해야 함."}
+  ],
+  "sources": ["미 전쟁부(war.gov)"],
+  "articles": [
+    {
+      "id": "20261230-1",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "보도자료",
+      "sector": ["국방"],
+      "topic_kr": "정책·예산",
+      "title": "2026 China Military Power Report",
+      "title_kr": "미 국방부, 2026년 중국 군사력 보고서 의회 제출·공개",
+      "summary": "미 전쟁부가 중국의 군사·안보 동향을 정리한 2026년판 연례 의회 보고서를 공개함. 메일에는 보고서 성격만 짧게 소개되어 있어 세부 평가는 원문 PDF로 확인해야 함. 한반도 주변 중국 해공군·미사일 전력 평가는 한국군 전력기획과 한미 협의에 직접 참고되는 자료임. (헤드라인 기준)",
+      "keywords": ["중국 군사력 보고서", "의회 보고서", "중국", "인민해방군", "위협 평가"],
+      "url": "https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF",
+      "brief": true
+    },
+    {
+      "id": "20261230-2",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "보도자료",
+      "sector": ["국방"],
+      "topic_kr": "방산 기반·공급망",
+      "title": "The Office of Strategic Capital Signs $250 Million Conditional Loan Commitment With Forge Nano to Strengthen American Battery Manufacturing",
+      "title_kr": "미 전략자본국, 배터리 업체 포지나노에 2억5천만달러 조건부 대출",
+      "summary": "미 전쟁부 전략자본국(OSC)이 노스캐롤라이나의 리튬이온 셀 공장을 증설하는 포지나노에 2억5천만 달러 조건부 대출을 약속함. 민간 자본과 합쳐 연 3GWh 이상의 국내 셀 생산능력을 만들 계획이며, 전술통신·무인기·항공우주·자율 방산체계용 고성능 셀이 주 대상임. 원자층증착 기술에 삼성SDI의 제조 장비·운영 노하우를 결합하는 구조로, 한국 배터리 기업이 미 방산 공급망에 참여하는 사례로 볼 수 있음.",
+      "keywords": ["전략자본국(OSC)", "포지나노", "리튬이온 배터리", "삼성SDI", "공급망", "온쇼어링"],
+      "url": "https://www.war.gov/News/Releases/Release/Article/4687280/the-office-of-strategic-capital-signs-250-million-conditional-loan-commitment-w/",
+      "brief": false
+    },
+    {
+      "id": "20261230-3",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "뉴스",
+      "sector": ["항공", "국방"],
+      "topic_kr": "MRO",
+      "title": "Deployed Maintainers Complete Expeditionary Refueling Boom Replacement",
+      "title_kr": "중부사령부 전개 정비팀, KC-46 급유붐 현지 교체 첫 성공",
+      "summary": "미 공군 정비요원 17명이 중부사령부 작전지역에서 KC-46A 급유붐 조립체를 약 30시간 만에 교체·조정·점검해 기체를 복귀시킴. 기체를 바꿔 보내는 대신 현지에서 고쳐 정비 90시간과 항공기 공백 500시간 이상, 40만 달러 이상의 비용을 아낀 것으로 집계됨. 해당 지역 첫 사례로 향후 전방 대형부품 교체의 기준이 될 전망이며, 공중급유기 추가 도입을 검토하는 한국 공군에도 전개지 정비 능력 확보의 참고가 됨.",
+      "keywords": ["KC-46", "공중급유기", "급유붐", "전방 정비", "미 공군", "가동률"],
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4686763/deployed-maintainers-complete-expeditionary-refueling-boom-replacement/",
+      "brief": false
+    },
+    {
+      "id": "20261230-4",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["국방", "항공"],
+      "topic_kr": "전투기 유지",
+      "title": "Contracts for Dec. 29, 2026 — Raytheon ALR-67(V)3 Radar Warning Receiver PBL",
+      "title_kr": "레이시온, F/A-18 레이더경보수신기 ALR-67(V)3 성능기반군수 계약",
+      "summary": "미 해군 보급체계사령부가 레이시온과 F/A-18에 탑재된 ALR-67(V)3 레이더경보수신기의 성능기반군수(PBL) 지원을 위한 최대 1억3,744만 달러 규모 수의 계약을 맺음. 수리·개량·교체부터 가용도 보장, 형상·재고·단종 관리까지 묶어 2031년 12월까지 수행함. 생존성 장비를 가용도 목표로 통째 맡기는 방식은 KF-21 전자전 장비의 후속 지원 설계에도 참고가 됨.",
+      "keywords": ["ALR-67", "레이더경보수신기", "F/A-18", "성능기반군수(PBL)", "레이시온", "전자전"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687007/contracts-for-dec-29-2026/",
+      "brief": false
+    },
+    {
+      "id": "20261230-5",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["항공", "국방"],
+      "topic_kr": "회전익",
+      "title": "Contracts for Dec. 29, 2026 — V-22 Osprey Actuator Repair and Fleet Readiness",
+      "title_kr": "V-22 오스프리 작동기 수리·가동률 지원 계약 잇따라",
+      "summary": "트라이엄프 기어시스템스가 V-22 기계식 작동기 수리를 위한 3,356만 달러 주문을, 벨-보잉 합동사업사무소가 MV-22B·CMV-22·CV-22의 함대 준비태세 유지 소요 38건을 위한 1,804만 달러 주문을 각각 수의로 받음. 작동기 수리는 2027년 4월, 벨-보잉 물량은 2031년 8월까지 이어짐. 틸트로터 기단의 정비 부담이 계속 커지고 있음을 보여주는 계약임.",
+      "keywords": ["V-22 오스프리", "틸트로터", "작동기", "트라이엄프", "벨-보잉", "가동률"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687007/contracts-for-dec-29-2026/",
+      "brief": false
+    },
+    {
+      "id": "20261230-6",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["국방", "항공"],
+      "topic_kr": "회전익",
+      "title": "Contracts for Dec. 29, 2026 — Lockheed Martin AH-64 Apache M-TADS/PNVS PBL",
+      "title_kr": "록히드마틴, AH-64 아파치 표적획득·야간조종 센서 PBL 6,978만달러 수정계약",
+      "summary": "미 육군이 록히드마틴과 AH-64 아파치의 현대화 표적획득지시장치/조종사 야간투시센서(M-TADS/PNVS) 성능기반군수 지원에 6,978만 달러 수정계약을 맺어 누적 규모가 3억8,482만 달러가 됨. 작업은 올랜도에서 2027년 12월까지 진행됨. AH-64E를 운용하는 한국 육군도 같은 센서를 쓰므로, 미 육군 PBL 성과와 부품 수급 상황은 국내 가동률 관리에 영향을 줌.",
+      "keywords": ["AH-64 아파치", "M-TADS/PNVS", "성능기반군수(PBL)", "록히드마틴", "공격헬기"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687007/contracts-for-dec-29-2026/",
+      "brief": false
+    },
+    {
+      "id": "20261230-7",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["국방", "항공"],
+      "topic_kr": "훈련 지원",
+      "title": "Contracts for Dec. 29, 2026 — Aero Simulation Flight Simulator Logistics Support",
+      "title_kr": "에어로시뮬레이션, 다이스·엘스워스 기지 비행 시뮬레이터 운영·유지 계약",
+      "summary": "미 공군 수명주기관리센터가 에어로시뮬레이션에 비행 시뮬레이션 훈련체계의 운영·정비·유지를 맡기는 1,604만 달러 규모 수의 과업지시를 냄. B-1 폭격기 기지인 다이스와 엘스워스 공군기지 및 업체 시설에서 2027년 말까지 수행함. 시뮬레이터를 계약업체 군수지원(CLS)으로 운영하는 모델은 KAI가 공급하는 훈련체계의 장기 지원 사업화에도 참고가 됨.",
+      "keywords": ["비행 시뮬레이터", "계약업체 군수지원(CLS)", "에어로시뮬레이션", "B-1", "훈련체계"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687007/contracts-for-dec-29-2026/",
+      "brief": false
+    }
+  ]
+}

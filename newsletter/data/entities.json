@@ -708,6 +708,36 @@
    "type": "org",
    "name": "크레이토스",
    "rx": "크레이토스|Kratos|XQ-58|발키리|BQM-167"
+  },
+  {
+   "id": "p-v22",
+   "type": "program",
+   "name": "V-22 오스프리",
+   "rx": "V-22|MV-22|CV-22|CMV-22|오스프리|Osprey"
+  },
+  {
+   "id": "p-kc46",
+   "type": "program",
+   "name": "KC-46 페가수스",
+   "rx": "KC-46|페가수스|Pegasus"
+  },
+  {
+   "id": "p-ah64",
+   "type": "program",
+   "name": "AH-64 아파치",
+   "rx": "AH-64|아파치|Apache"
+  },
+  {
+   "id": "o-osc",
+   "type": "org",
+   "name": "전략자본국(OSC)",
+   "rx": "전략자본국|Office of Strategic Capital|\\bOSC\\b"
+  },
+  {
+   "id": "t-pbl",
+   "type": "tech",
+   "name": "성능기반군수(PBL)",
+   "rx": "성능기반군수|PBL|performance-based logistics"
   }
  ]
 }
