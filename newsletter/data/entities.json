@@ -738,6 +738,18 @@
    "type": "tech",
    "name": "성능기반군수(PBL)",
    "rx": "성능기반군수|PBL|performance-based logistics"
+  },
+  {
+   "id": "p-t7a",
+   "type": "program",
+   "name": "T-7A 레드호크",
+   "rx": "T-7A|T-7|레드호크|Red Hawk"
+  },
+  {
+   "id": "t-lvc",
+   "type": "tech",
+   "name": "LVC 합성훈련",
+   "rx": "LVC|시뮬레이터|simulator|합성훈련"
   }
  ]
 }

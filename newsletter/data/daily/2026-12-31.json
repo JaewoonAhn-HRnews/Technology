@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "title": "국방·항공·우주 뉴스레터 2026.12.31",
+  "headline": "T-7A, 시뮬레이터·실기 소프트웨어 단일화",
+  "key_theme": "연말 휴지기로 Aviation Week 편집 기사와 국방 AI 뉴스레터는 없었고, 미 전쟁부 소식만 들어옴. 미 공군 T-7A 레드호크가 실기와 지상 시뮬레이터에 같은 비행 소프트웨어를 쓰고 LVC 훈련까지 묶는 방식을 소개했고, 계약 공시에서는 EA-18G용 차세대 재머 중대역 양산, HH-60W 구조헬기 추가 구매, T700 엔진 부품, P-8A 임무 콘솔 등 항공 전력 관련 계약이 이어짐.",
+  "insights": [
+    {"sector": "항공", "title": "훈련기 경쟁력은 '지상훈련체계와 한 몸'인지에서 갈림", "body": "T-7A는 실기와 시뮬레이터가 동일한 비행 프로그램을 공유해 개량 시 두 환경이 동시에 바뀌고, 비행 중인 실기와 지상 시뮬레이터가 한 전장을 공유하는 LVC 훈련까지 지원함. T-50 계열·KF-21 수출에서도 기체 성능뿐 아니라 지상훈련체계의 형상 일치와 LVC 연동을 묶은 패키지가 핵심 경쟁 요소가 될 것이며, 2027년 8월 T-7A 초도작전능력 일정은 미 공군 훈련기 시장의 다음 이정표로 지켜볼 만함."},
+    {"sector": "국방", "title": "전자공격 역량은 동맹 공동 양산으로 확산", "body": "차세대 재머 중대역 확장형 6차 양산분 12세트 중 2세트가 호주 공군 몫이고 협력국 분담금이 별도로 잡혀, 미 해군과 호주가 공동 투자 구조로 EA-18G 전자공격 능력을 키우고 있음. 한국은 전용 전자전기가 없는 상황이라 KF-21 전자전 장비 고도화와 함께 동맹 공동개발·양산 참여 모델을 검토할 근거가 됨."},
+    {"sector": "항공", "title": "회전익은 기체 추가 구매와 엔진 부품 장기계약이 동시에", "body": "HH-60W 구조헬기 6대 추가 계약과 육군 T700 엔진 부품 장기 요구계약은 기체 도입과 엔진 군수를 함께 관리하는 흐름을 보여줌. T700 계열 엔진을 쓰는 수리온·LAH 운용에도 엔진 부품의 장기 확보·국산화 전략이 가동률을 좌우하는 요인임."}
+  ],
+  "sources": ["미 전쟁부(war.gov)"],
+  "articles": [
+    {
+      "id": "20261231-1",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "뉴스",
+      "sector": ["항공", "국방"],
+      "topic_kr": "훈련기",
+      "title": "T-7A Red Hawk Links Simulators, Jets With Shared Software",
+      "title_kr": "T-7A 레드호크, 실기와 시뮬레이터에 같은 소프트웨어 적용",
+      "summary": "미 공군 교육사령부가 T-7A 실기와 지상 시뮬레이터가 동일한 비행·임무 소프트웨어를 쓰도록 해, 개량이 이뤄지면 두 환경이 동시에 갱신되고 시뮬레이터 특유의 버릇이 몸에 배는 문제를 없앴다고 소개함. 비행 중인 실기와 지상 시뮬레이터를 데이터링크로 묶어 가상 윙맨·모의 위협·모의 무장을 함께 다루는 LVC 훈련도 가능하며, 초도작전능력은 2027년 8월이 목표임. T-50 계열 수출과 KF-21 훈련체계 설계에서도 실기·시뮬레이터 형상 일치와 LVC 연동이 경쟁 요소가 될 것임.",
+      "keywords": ["T-7A 레드호크", "고등훈련기", "시뮬레이터", "LVC 훈련", "미 공군 교육사령부", "보잉"],
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4687460/t-7a-red-hawk-links-simulators-jets-with-shared-software/",
+      "brief": false
+    },
+    {
+      "id": "20261231-2",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["국방", "항공"],
+      "topic_kr": "전자전",
+      "title": "Contracts for Dec. 30, 2026 — Raytheon Next Generation Jammer Mid-Band Extended Lot 6",
+      "title_kr": "레이시온, EA-18G용 차세대 재머 중대역 6차 양산 5억4,848만달러",
+      "summary": "미 해군 항공체계사령부가 레이시온에 차세대 재머 중대역 확장형(NGJ-MB) 6차 전량양산분 12세트(해군 10, 호주 공군 2)를 5억4,848만 달러에 맡김. 예비품·통합군수지원·기술자료를 포함하며 기존 ALQ-99를 보강해 EA-18G 그라울러의 전자공격 능력을 높이는 장비로, 2031년 7월까지 납품함. 협력국 분담금이 함께 집행되는 공동 양산 구조임.",
+      "keywords": ["차세대 재머(NGJ)", "EA-18G 그라울러", "전자공격", "레이시온", "호주 공군", "ALQ-99"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/",
+      "brief": false
+    },
+    {
+      "id": "20261231-3",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["항공", "국방"],
+      "topic_kr": "회전익",
+      "title": "Contracts for Dec. 30, 2026 — Sikorsky Combat Rescue Helicopter Lot 6",
+      "title_kr": "시코르스키, HH-60W 전투구조헬기 6대 추가 구매 계약",
+      "summary": "미 공군 수명주기관리센터가 시코르스키와 전투구조헬기(HH-60W) 6차 전량양산 옵션 6대와 체계공학·사업관리 지원을 위한 2억9,322만 달러 규모의 미확정 계약 수정을 맺음. 이로써 전체 계약 누적액은 약 67억7,500만 달러로 늘었고 작업은 2028년 10월까지임. 구조헬기 기단 현대화가 계속되고 있음을 보여주는 계약임.",
+      "keywords": ["HH-60W", "전투구조헬기", "시코르스키", "미 공군", "회전익"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/",
+      "brief": false
+    },
+    {
+      "id": "20261231-4",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["항공", "국방"],
+      "topic_kr": "항공엔진·추진",
+      "title": "Contracts for Dec. 30, 2026 — General Electric T700 Engine Supplies",
+      "title_kr": "GE, 미 육군 T700 헬기 엔진 부품 공급계약 1억6,987만달러 증액",
+      "summary": "국방군수국(DLA)이 GE와 맺은 T700 엔진 부품 요구계약을 약 1억6,987만 달러 규모로 수정해 2032년 3월까지 공급을 이어가게 함. T700은 블랙호크·아파치 등 미 육군 주력 헬기 엔진으로, 장기 부품 확보가 가동률의 기반이 됨. T700 계열 엔진을 쓰는 수리온 운용과 엔진 부품 국산화 전략에도 참고가 되는 계약임.",
+      "keywords": ["T700", "헬기 엔진", "GE 에어로스페이스", "국방군수국(DLA)", "군수 지원"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/",
+      "brief": false
+    },
+    {
+      "id": "20261231-5",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["국방", "항공"],
+      "topic_kr": "해상초계기",
+      "title": "Contracts for Dec. 30, 2026 — BAE Systems P-8A Combat System Mission Crew Workstations",
+      "title_kr": "BAE시스템스, P-8A 임무요원 콘솔 18대 공급",
+      "summary": "미 해군이 BAE시스템스에 P-8A 포세이돈의 전투체계 임무요원 워크스테이션 18대를 약 2,982만 달러에 수의로 발주함. 해상초계·정찰기 사업실(PMA-290)을 지원하는 물량으로 2029년 7월까지 납품됨. P-8A를 도입한 한국 해군도 같은 임무체계의 부품·개량 흐름을 함께 따라가게 됨.",
+      "keywords": ["P-8 포세이돈", "해상초계기", "BAE시스템스", "임무 콘솔", "미 해군"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/",
+      "brief": false
+    }
+  ]
+}
