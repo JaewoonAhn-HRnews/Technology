@@ -1,0 +1,67 @@
+{
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "title": "국방·항공·우주 뉴스레터 2027.01.01",
+  "headline": "미 해병 공중급유기, 북극권 혹한기 훈련",
+  "key_theme": "새해 첫날도 휴지기로 Aviation Week·국방 AI 뉴스레터는 없었고 미 전쟁부 소식만 들어옴. 해병 공중급유수송비행대가 캐나다군과 함께 그린란드 피투피크 우주기지까지 올라가 혹한기 항공작전을 연습했고, 계약 공시에서는 차기 항모 CVN 80용 전자기식 사출·제동장치 보완, 상용 우주인터넷 군사 활용 실험, 우주군 표준 우주훈련체계 유지 등 항공·우주 관련 계약이 나옴.",
+  "insights": [
+    {"sector": "국방", "title": "북극권은 '장비·절차 모두 다른 전장'", "body": "혹한에서는 제빙, 인원 보호, 극지 항법(자기 방위 대신 진방위 사용)까지 평소 절차가 모두 바뀌며, 미 해병은 캐나다군과 함께 이를 실제 비행으로 숙달함. 한국 공군도 북방 전구의 동계 작전과 수출형 항공기의 한랭지 운용 인증을 고려하면, 혹한기 정비·운용 절차를 기체 개발 단계부터 검증하는 체계가 필요함."},
+    {"sector": "우주", "title": "군 통신은 상용 저궤도 위성망 흡수 단계", "body": "미 공군연구소는 상용 우주인터넷을 군 통신에 붙여 쓰는 실험 사업에 계속 예산을 더하고 있음. 우주항공청과 군이 추진하는 저궤도 통신위성 사업에서도 독자망 구축과 상용망 임차·연동을 어떻게 섞을지가 비용·일정의 핵심 변수임."},
+    {"sector": "우주", "title": "우주 전력도 '훈련체계 유지'가 별도 사업", "body": "우주군은 표준 우주훈련 장비의 연간 유지와 현장 지원을 따로 계약해 운용자 숙련도를 관리함. 위성 운용 인력을 늘려야 하는 한국 공군 우주작전 조직도 위성 도입과 함께 시뮬레이터 기반 운용자 훈련체계를 묶어 기획할 필요가 있음."}
+  ],
+  "sources": ["미 전쟁부(war.gov)"],
+  "articles": [
+    {
+      "id": "20270101-1",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "뉴스",
+      "sector": ["국방", "항공"],
+      "topic_kr": "수송기",
+      "title": "Marine Transport Squadron Conducts Cold-Weather Training With Canadian Partners",
+      "title_kr": "미 해병 공중급유수송비행대, 캐나다군과 혹한기 훈련",
+      "summary": "미 해병 제252 공중급유수송비행대(VMGR-252)가 12월 7~18일 캐나다군과 함께 온타리오주 트렌턴 기지에서 적응 비행을 한 뒤 그린란드 피투피크 우주기지로 이동해 극한 저온 환경 훈련을 했음. 제빙 절차, 동상 예방, 자기 방위 대신 진방위를 쓰는 극지 항법을 익히고 강습 수송·공중투하·공중급유·전술 항법까지 수행했으며 한랭 손상자는 없었음. 한국 공군 수송·급유 전력과 수출 항공기의 한랭지 운용 검증에도 참고할 만한 사례임.",
+      "keywords": ["혹한기 훈련", "공중급유", "그린란드", "캐나다", "극지 항법", "미 해병대"],
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4687960/marine-transport-squadron-conducts-cold-weather-training-with-canadian-partners/",
+      "brief": false
+    },
+    {
+      "id": "20270101-2",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["국방", "항공"],
+      "topic_kr": "기지 인프라",
+      "title": "Contracts for Dec. 31, 2026 — General Atomics EMALS/AAG for Future USS Enterprise (CVN 80)",
+      "title_kr": "제너럴 아토믹스, 차기 항모 엔터프라이즈(CVN 80)용 전자기식 사출·제동장치 계약 수정",
+      "summary": "제너럴 아토믹스가 차기 항모 엔터프라이즈(CVN 80)용 전자기식 항공기 사출장치(EMALS)와 신형 제동장치(AAG) 생산 계약에 약 2,970만 달러 규모 수정을 받았음. 장비 장기 보관과 관련 기술지원, 단종된 제동장치 전력변환 부품 대응 설계, EMALS 전류변환기 전원부 재설계, 납품지 변경이 포함되며 2029년 12월 완료 예정임. 장기간 건조 사업에서 부품 단종 관리가 별도 비용으로 반복된다는 점을 보여줌.",
+      "keywords": ["EMALS", "AAG", "CVN 80", "항공모함", "제너럴 아토믹스", "부품 단종"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687982/contracts-for-dec-31-2026/",
+      "brief": false
+    },
+    {
+      "id": "20270101-3",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["우주", "국방"],
+      "topic_kr": "우주 동향",
+      "title": "Contracts for Dec. 31, 2026 — L3Harris Defense Experimentation Using Commercial Space Internet",
+      "title_kr": "L3해리스, 상용 우주인터넷 군사 활용 실험(DEUCSI) 사업 증액",
+      "summary": "L3해리스 자회사 L3 테크놀로지스가 미 공군연구소(AFRL)의 '상용 우주인터넷 활용 국방 실험(DEUCSI)' 사업에 약 1,810만 달러 수정 계약을 받아 누적 규모가 약 2억 3,100만 달러로 늘었음. 작업은 유타주 솔트레이크시티에서 2028년 2월까지 진행됨. 상용 저궤도 위성망을 군 통신에 연동하는 실험이 계속 확대되고 있어, 한국의 저궤도 통신위성 사업에서도 상용망 연동 방식을 함께 검토할 근거가 됨.",
+      "keywords": ["DEUCSI", "상용 우주인터넷", "저궤도 위성통신", "L3해리스", "AFRL"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687982/contracts-for-dec-31-2026/",
+      "brief": false
+    },
+    {
+      "id": "20270101-4",
+      "source": "미 전쟁부(war.gov)",
+      "digest": "계약",
+      "sector": ["우주", "국방"],
+      "topic_kr": "훈련 지원",
+      "title": "Contracts for Dec. 31, 2026 — Sonalysts Standard Space Trainer Sustainment",
+      "title_kr": "소날리스츠, 우주군 표준 우주훈련체계 2027년 유지 계약",
+      "summary": "소날리스츠가 우주시스템사령부로부터 표준 우주훈련체계(Standard Space Trainer)의 2027년 유지와 현장 지원을 위한 약 940만 달러 수정 계약을 받아 누적 규모가 약 2억 4,300만 달러가 됐음. 작업은 콜로라도스프링스에서 2027년 말까지 이뤄짐. 위성 운용자 훈련을 전용 시뮬레이터로 관리하는 방식으로, 한국 공군 우주작전 인력 양성 체계 설계에도 참고가 됨.",
+      "keywords": ["우주훈련체계", "시뮬레이터", "우주군", "우주시스템사령부", "운용자 훈련"],
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687982/contracts-for-dec-31-2026/",
+      "brief": false
+    }
+  ]
+}

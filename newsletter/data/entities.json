@@ -750,6 +750,24 @@
    "type": "tech",
    "name": "LVC 합성훈련",
    "rx": "LVC|시뮬레이터|simulator|합성훈련"
+  },
+  {
+   "id": "t-emals",
+   "type": "tech",
+   "name": "전자기식 사출장치(EMALS)",
+   "rx": "EMALS|전자기식 (항공기 )?사출|AAG|Advanced Arresting Gear"
+  },
+  {
+   "id": "t-comsatcom",
+   "type": "tech",
+   "name": "상용 위성통신 군사활용",
+   "rx": "상용 우주인터넷|Commercial Space Internet|DEUCSI|상용 저궤도|상용망"
+  },
+  {
+   "id": "r-arctic",
+   "type": "region",
+   "name": "북극권",
+   "rx": "북극|Arctic|High North|그린란드|Greenland|극지"
   }
  ]
 }
